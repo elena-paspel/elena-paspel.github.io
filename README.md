@@ -1,37 +1,52 @@
-# elena-paspel.github.io
+# Elena Paspel e-portfolio: Deco dusk redesign
 
-Personal research portfolio of **Elena Paspel**, independent researcher in evidence-informed adult education, AI and digital literacy, and digital health communication.
+Everything in this folder goes in the root of your GitHub Pages repository, replacing the old `index.html`.
 
-**Live site:** https://elena-paspel.github.io/
+## What's here
 
-- ORCID: https://orcid.org/0009-0008-9306-7058
-- Featured project: [Personal AI Mentor](https://github.com/elena-paspel/personal-ai-mentor)
-
-## What's in this repository
-
-| File | Purpose |
+| File | What it is |
 |---|---|
-| `index.html` | The whole website: content, styles and animations in one file |
-| `assets/elena-paspel.webp` | Portrait |
-| `assets/ep-logo.webp` / `ep-logo-still.png` | Animated and still "ep" logo (Eruditio et Potentia) |
-| `assets/workshop-feedback.mp4` + `-poster.jpg` | Workshop feedback video (participant names and photos covered) |
-| `.nojekyll` | Tells GitHub Pages to serve the files as they are |
+| `index.html` | The whole site: styles, the drawings and a small script are all inside this one file. |
+| `DESIGN.md` | The design rules: colours, type, layout, components and motion. Keep it in the repository so future changes stay consistent. |
+| `assets/profile-photo.webp` | The round photo in About (your studio portrait). |
+| `assets/profile-headshot.webp` | The other photo, ready if you want to switch later. |
+| `assets/social-card.jpg` | The preview image shown when the site is shared on LinkedIn or Bluesky. |
+| `favicon.ico`, `icon.svg`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `site.webmanifest` | The site icon set (option C, Lavender). |
 
-## Editing
+## Keep from your current repository
 
-All text lives in `index.html`. On GitHub, open the file, click the pencil icon, edit, then **Commit changes**. The live site updates within a minute or two.
+- `assets/workshop-feedback.mp4` and `assets/workshop-feedback-poster.jpg` (the Teaching video). They aren't in this folder because you already have them.
 
-## Colour palette
+## You can delete from your current repository
 
-| Role | Colour | Hex |
-|---|---|---|
-| Background | Midnight Navy | `#070E1F` |
-| Primary | Deep Sapphire | `#0F52BA` (light variant for text: `#6F9BFF`) |
-| Accent | Antique Gold | `#D4AF37` |
-| Secondary | Burnt Sienna | `#E97451` |
-| Text | Soft Beige | `#F5F5DC` |
-| Brand tint | Periwinkle (from the ep logo) | `#8993FD` |
+These are no longer used: `assets/ep-logo.webp`, `assets/ep-logo-still.png` and `assets/elena-paspel.webp`.
 
-Fonts: Fraunces (headings), Inter (body), JetBrains Mono (labels), via Google Fonts.
+## One change after the site is live
 
-© Elena Paspel. Site content all rights reserved.
+Social sites need the full address of the preview image. In `index.html`, find:
+
+```html
+<meta property="og:image" content="assets/social-card.jpg">
+```
+
+and replace the content with the full address, for example:
+
+```html
+<meta property="og:image" content="https://elena-paspel.github.io/REPOSITORY-NAME/assets/social-card.jpg">
+```
+
+## Switching the About photo
+
+In `index.html`, find this line:
+
+```html
+<img class="photo" src="assets/profile-photo.webp" alt="Elena Paspel" width="560" height="560" loading="lazy" decoding="async">
+```
+
+and replace it with:
+
+```html
+<img class="photo" src="assets/profile-headshot.webp" alt="Elena Paspel" width="560" height="560" loading="lazy" decoding="async">
+```
+
+Both photos are cut out and framed the same way, so nothing else needs to change. To use a new photo in future, save it as a square WebP with a transparent background, 560 × 560 px, with the head in the upper middle, and point `src` at it.
