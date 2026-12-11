@@ -1,27 +1,20 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Elena Paspel: Learning Experience Designer and Independent Researcher</title>
+<title>Elena Paspel · Learning Experience Designer & Independent Researcher</title>
 <meta name="description" content="Elena Paspel is a Learning Experience Designer (LXD) and independent researcher in evidence-informed adult education, AI and digital literacy, digital health and science communication. Author of the Socratically scaffolded Personal AI Mentor architecture.">
 <meta name="author" content="Elena Paspel">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#1A1430">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Elena Paspel: Learning Experience Designer and Independent Researcher">
+<meta property="og:title" content="Elena Paspel · Learning Experience Designer & Independent Researcher">
 <meta property="og:description" content="Evidence-informed adult learning for a postdigital world. Research, publications, projects and teaching.">
-<!-- Social preview: once the site is live, replace with the full address, e.g. https://elena-paspel.github.io/REPOSITORY/assets/social-card.jpg -->
-<meta property="og:image" content="assets/social-card.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.ico" sizes="32x32">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="manifest" href="site.webmanifest">
+<meta property="og:image" content="assets/elena-paspel.webp">
+<meta name="theme-color" content="#070E1F">
+<link rel="icon" type="image/png" href="assets/ep-logo-still.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&amp;family=Jost:wght@400;500;600&amp;display=swap">
-<script>document.documentElement.classList.add('js')</script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,560 +31,997 @@
 }
 </script>
 <style>
-/* Design tokens: see DESIGN.md */
 :root{
-  --deep:#1A1430; --paper:#F6F3FA; --violet:#5D3380; --lavender:#B8ACDB; --mist:#CFC6E6; --ink-grey:#4E4566;
-  --aqua:#85CED1; --amber:#F59D3D; --coral:#FF7E5F;
-  --hair-paper:rgba(93,51,128,.2); --hair-dark:rgba(184,172,219,.25);
-  --ombre:linear-gradient(90deg,#F59D3D,#FF7E5F);
-  --pearl:linear-gradient(115deg,#85CED1 0%,#B8ACDB 20%,#F2C4D8 38%,#F6DDB2 54%,#BDE9DC 72%,#85CED1 88%,#B8ACDB 100%);
-  --serif:'Bodoni Moda',Didot,'Bodoni 72',Georgia,serif;
-  --sans:Jost,'Century Gothic',Futura,system-ui,sans-serif;
-  --wrap:1240px; --gutter:clamp(20px,4vw,48px); --section:clamp(72px,9vw,104px);
-  color-scheme:light;
+  --bg:#070E1F;
+  --bg-2:#0B1730;
+  --bg-3:#10203F;
+  --surface:rgba(245,245,220,.035);
+  --surface-2:rgba(245,245,220,.06);
+  --line:rgba(245,245,220,.10);
+  --line-2:rgba(245,245,220,.18);
+  --sapphire:#0F52BA;
+  --sapphire-lt:#6F9BFF;
+  --gold:#D4AF37;
+  --gold-lt:#E8CB6A;
+  --sienna:#E97451;
+  --beige:#F5F5DC;
+  --muted:#AEB6C8;
+  --charcoal:#36454F;
+  --peri:#8993FD;
+  --radius:20px;
+  --serif:"Fraunces", Georgia, serif;
+  --sans:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, monospace;
+  --maxw:1180px;
 }
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-padding-top:84px;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-body{margin:0;background:var(--paper);color:var(--deep);font-family:var(--sans);font-size:18px;line-height:1.65;font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased}
-h1,h2,h3,h4,p,ul,ol,figure,blockquote{margin:0}
-img,svg,video{max-width:100%}
-p{text-wrap:pretty}
-.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
-.night{background:var(--deep);color:var(--paper);color-scheme:dark}
-.paper{background:var(--paper)}
-.section{padding-block:var(--section)}
-.paper + .paper{border-top:1px solid var(--hair-paper)}
-:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
-.night :focus-visible,.site-header :focus-visible{outline-color:var(--aqua)}
-.skip{position:absolute;left:-9999px;top:10px;z-index:40;background:var(--paper);color:var(--deep);padding:10px 16px;font-weight:500}
-.skip:focus{left:16px}
-.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-
-/* Type */
-.display{font-family:var(--serif);font-weight:400;font-size:clamp(56px,9vw,132px);line-height:.92;letter-spacing:-.015em}
-.headline{font-family:var(--serif);font-weight:400;font-size:clamp(38px,4.4vw,56px);line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
-.standfirst{font-family:var(--serif);font-style:italic;font-weight:400;font-size:24px;line-height:1.32;color:var(--violet);text-wrap:balance}
-.night .standfirst{color:var(--lavender)}
-.title{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.3}
-.lede{font-size:19px;line-height:1.6;color:var(--ink-grey);max-width:40em}
-.night .lede{color:var(--mist)}
-.measure{max-width:36em}
-.meta{font-size:15.5px;line-height:1.5;color:var(--ink-grey)}
-.night .meta{color:var(--mist)}
-.section-head{display:flex;flex-direction:column;gap:16px;margin-bottom:48px}
-
-/* Buttons and links */
-.actions{display:flex;flex-wrap:wrap;gap:14px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;font-family:var(--sans);font-size:16.5px;line-height:1.1;text-align:center;text-decoration:none;border:0;cursor:pointer}
-.btn-primary{background:var(--ombre);color:var(--deep);font-weight:600;transition:filter .2s ease}
-.btn-primary:hover{filter:brightness(1.07) saturate(1.05)}
-.btn-secondary{background:transparent;color:var(--violet);font-weight:500;box-shadow:inset 0 0 0 1.5px currentColor}
-.night .btn-secondary{color:var(--aqua)}
-.btn-secondary:hover,.btn-secondary:focus-visible{color:var(--deep);box-shadow:inset 0 0 0 1px rgba(255,255,255,.55);
-  background:radial-gradient(circle at var(--mx,30%) var(--my,45%),rgba(255,255,255,.72),rgba(255,255,255,0) 55%) 0 0/100% 100% no-repeat,var(--pearl) var(--mx,30%) var(--my,45%)/320% 320%}
-.link{--ul:rgba(93,51,128,.5);color:var(--violet);text-decoration:none;padding:0 2px;margin:0 -2px;border-radius:2px;
-  background-image:radial-gradient(circle at var(--mx,30%) var(--my,45%),rgba(255,255,255,.72),rgba(255,255,255,0) 55%),var(--pearl),linear-gradient(var(--ul),var(--ul));
-  background-repeat:no-repeat;background-size:100% 0%,320% 0%,100% 1.5px;background-position:0 100%,var(--mx,30%) 100%,0 100%;
-  -webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .3s ease,color .2s ease}
-.night .link{--ul:var(--aqua);color:var(--aqua)}
-.link:hover,.link:focus-visible{color:var(--deep);background-size:100% 100%,320% 320%,100% 1.5px;background-position:0 100%,var(--mx,30%) var(--my,45%),0 100%}
-.nowrap{white-space:nowrap}
-
-/* Header */
-.site-header{position:sticky;top:0;z-index:30;background:var(--deep);color:var(--paper);border-bottom:1px solid var(--hair-dark);color-scheme:dark}
-.site-header .wrap{display:flex;align-items:center;gap:24px;min-height:68px}
-.wordmark{margin-right:auto;font-family:var(--serif);font-size:24px;line-height:1;color:var(--paper);text-decoration:none}
-.nav-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 28px;font-size:15.5px}
-.nav-list a{display:inline-block;padding:12px 0;color:var(--mist);text-decoration:none}
-.nav-list a:hover{color:var(--paper)}
-.nav-list a[aria-current="true"]{color:var(--paper);box-shadow:inset 0 -1.5px 0 var(--aqua)}
-.menu-btn{display:none;align-items:center;justify-content:center;width:44px;height:44px;margin-right:-10px;background:none;border:0;color:var(--paper);cursor:pointer}
-@media (max-width:1020px){
-  .menu-btn{display:inline-flex}
-  .nav-list{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;padding:4px var(--gutter) 20px;background:var(--deep);border-bottom:1px solid var(--hair-dark)}
-  .nav-open .nav-list{display:flex}
-  .nav-list a{display:block;padding:12px 0;font-size:17px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  font-family:var(--sans);
+  background:var(--bg);
+  color:var(--beige);
+  line-height:1.65;
+  font-size:17px;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
 }
+img,video{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--gold);color:var(--bg)}
 
-/* Shared drawing behaviour */
-.replay{all:unset;display:block;width:100%;cursor:pointer}
-.replay:focus-visible{outline:2px solid var(--aqua);outline-offset:6px}
-.paper .replay:focus-visible{outline-color:var(--violet)}
-.irv{fill:none;stroke:#fff;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 2;stroke-dashoffset:1.01;animation-timing-function:cubic-bezier(.45,.05,.3,1);animation-fill-mode:both}
-.irv.pen{animation-timing-function:cubic-bezier(.42,0,.58,1)}
-.ir-a .irv{animation-name:ir-draw-a}.ir-b .irv{animation-name:ir-draw-b}
-@keyframes ir-draw-a{to{stroke-dashoffset:0}}@keyframes ir-draw-b{to{stroke-dashoffset:0}}
-@media (prefers-reduced-motion:reduce){.irv{animation:none!important;stroke-dashoffset:0}}
-.mdraw{stroke-dasharray:1 2;stroke-dashoffset:1.01;animation-timing-function:cubic-bezier(.45,.05,.3,1);animation-fill-mode:both}.mdraw.mlin{animation-timing-function:linear}
-.mfade{animation-timing-function:ease-out;animation-fill-mode:both}
-.mpen{stroke-dasharray:0 1;animation-timing-function:linear,ease;animation-fill-mode:both,both}
-.mx-a .mdraw{animation-name:m-draw-a}.mx-b .mdraw{animation-name:m-draw-b}.mx-a .mfade{animation-name:m-fade-a}.mx-b .mfade{animation-name:m-fade-b}.mx-a .mpen{animation-name:m-pen-a,m-out-a}.mx-b .mpen{animation-name:m-pen-b,m-out-b}
-@keyframes m-draw-a{from{stroke-dashoffset:1.01}to{stroke-dashoffset:0}}@keyframes m-draw-b{from{stroke-dashoffset:1.01}to{stroke-dashoffset:0}}@keyframes m-fade-a{from{opacity:0}to{opacity:1}}@keyframes m-fade-b{from{opacity:0}to{opacity:1}}
-@keyframes m-pen-a{from{stroke-dashoffset:0}to{stroke-dashoffset:-1}}@keyframes m-pen-b{from{stroke-dashoffset:0}to{stroke-dashoffset:-1}}@keyframes m-out-a{from{opacity:1}to{opacity:0}}@keyframes m-out-b{from{opacity:1}to{opacity:0}}
-@media (prefers-reduced-motion:reduce){.mdraw,.mfade,.mpen{animation:none!important}.mdraw{stroke-dashoffset:0}.mpen{opacity:0}}
-.js .await .irv,.js .await .mdraw,.js .await .mfade,.js .await .mpen{animation-play-state:paused}
+/* ---------- Ambient background ---------- */
+.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none;
+  background:radial-gradient(1200px 800px at 80% -10%, rgba(15,82,186,.35), transparent 60%),
+             radial-gradient(900px 700px at -10% 30%, rgba(15,82,186,.22), transparent 60%),
+             linear-gradient(180deg,var(--bg) 0%, var(--bg-2) 55%, var(--bg) 100%);}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.45;will-change:transform}
+.blob.b1{width:520px;height:520px;background:#0F52BA;top:-120px;right:-80px;animation:drift1 26s ease-in-out infinite}
+.blob.b2{width:420px;height:420px;background:#3B2F8F;bottom:10%;left:-140px;opacity:.35;animation:drift2 32s ease-in-out infinite}
+.blob.b3{width:300px;height:300px;background:#D4AF37;top:45%;right:8%;opacity:.10;animation:drift3 38s ease-in-out infinite}
+@keyframes drift1{50%{transform:translate(-120px,140px) scale(1.1)}}
+@keyframes drift2{50%{transform:translate(160px,-100px) scale(1.15)}}
+@keyframes drift3{50%{transform:translate(-200px,80px) scale(.9)}}
+.grain{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
 
-/* Hero */
-.hero{padding-block:clamp(32px,5vw,64px) clamp(64px,8vw,104px)}
-.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:48px 64px}
-.hero-text{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px}
-.hero-role{font-size:22px;line-height:1.45;color:var(--mist);max-width:30em;text-wrap:balance}
-.hero-intro{font-size:19px;line-height:1.6;max-width:34em}
-.hero .actions{margin-top:12px}
-.hero-art{flex:0 1 440px;max-width:100%;margin-inline:auto}
-@media (max-width:760px){
-  .hero-art{order:-1;flex:0 0 min(240px,62vw)}
-  .hero-text{text-align:center;align-items:center}
-  .hero-intro{text-align:left}
-  .hero .actions{width:100%}
-  .hero .actions .btn{flex:1 1 100%}
-}
+/* ---------- Layout ---------- */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+section{padding:104px 0;position:relative}
+.eyebrow{font-family:var(--mono);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);display:inline-flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-height:1.1}
+h2{font-size:clamp(2rem,3.6vw,2.8rem);font-weight:400;margin:16px 0 20px}
+h2 em,h1 em{font-style:italic;color:var(--gold)}
+h3{font-size:1.35rem;line-height:1.25}
+.lead{font-size:1.15rem;color:var(--muted);max-width:640px}
+.section-head{margin-bottom:56px}
 
-/* About */
-.about .wrap{display:flex;flex-wrap:wrap;align-items:flex-start;gap:64px 80px}
-.portrait{flex:0 1 400px;max-width:100%;margin-inline:auto;display:flex;flex-direction:column;align-items:center;gap:28px}
-.portrait-art{position:relative;width:100%;aspect-ratio:400/460}
-.portrait-iris{position:absolute;z-index:0;left:52.5%;top:0;width:42.5%;opacity:.92}
-.ring{position:absolute;z-index:1;aspect-ratio:1;border-radius:50%;pointer-events:none}
-.ring-outer{left:3%;top:33.04%;width:74%;border:1px solid rgba(93,51,128,.16)}
-.ring-inner{left:6.5%;top:36.09%;width:67%;border:1px solid rgba(93,51,128,.3)}
-.photo-ring{position:absolute;z-index:2;left:10%;top:39.13%;width:60%;aspect-ratio:1;padding:3px;border-radius:50%;background:linear-gradient(180deg,#FF7E5F,#F59D3D)}
-.photo-ring .photo{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;background:var(--lavender)}
-.portrait-base{position:absolute;z-index:1;left:0;right:0;top:96.5%;height:1px;background:rgba(93,51,128,.3)}
-.motto{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
-.motto-latin{font-family:var(--serif);font-style:italic;font-size:24px;line-height:1.3}
-.motto-gloss{font-size:15px;color:var(--ink-grey)}
-.about-text{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:16px}
-.about-text .standfirst{margin-bottom:12px}
+/* ---------- Nav ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .4s, border-color .4s, backdrop-filter .4s;border-bottom:1px solid transparent}
+.nav.scrolled{background:rgba(7,14,31,.72);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--serif);font-size:1.15rem}
+.brand img{width:40px;height:40px;object-fit:contain}
+.nav ul{display:flex;gap:6px;list-style:none}
+.nav ul a{font-size:.88rem;color:var(--muted);padding:8px 14px;border-radius:999px;transition:color .25s, background .25s}
+.nav ul a:hover,.nav ul a.active{color:var(--beige);background:var(--surface-2)}
+.menu-btn{display:none;background:none;border:1px solid var(--line-2);color:var(--beige);border-radius:12px;width:44px;height:44px;cursor:pointer}
+.menu-btn span{display:block;width:18px;height:1.5px;background:currentColor;margin:4px auto;transition:transform .3s, opacity .3s}
 
-/* My work */
-.threads{list-style:none;padding:0;border-top:1px solid var(--hair-paper)}
-.threads li{display:flex;flex-wrap:wrap;gap:8px 48px;padding:28px 0;border-bottom:1px solid var(--hair-paper)}
-.threads h3{flex:1 1 300px}
-.threads p{flex:999 1 420px;color:var(--ink-grey);max-width:36em}
-.areas{max-width:44em}
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:500;font-size:.95rem;transition:transform .25s, box-shadow .25s, background .25s, border-color .25s;cursor:pointer;border:1px solid transparent}
+.btn-primary{background:linear-gradient(135deg,var(--gold),#B8922A);color:#0A1225;box-shadow:0 10px 30px -10px rgba(212,175,55,.55)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(212,175,55,.7)}
+.btn-ghost{border-color:var(--line-2);color:var(--beige);background:var(--surface)}
+.btn-ghost:hover{border-color:var(--sapphire-lt);background:rgba(15,82,186,.18);transform:translateY(-2px)}
+.btn svg{width:16px;height:16px}
 
-/* AI Mentor */
-.mentor .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:64px 80px}
-.mentor-text{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:20px}
-.mentor-text .standfirst{margin-top:-6px}
-.parts{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:10px 32px;font-size:17px}
-.parts li{display:flex;align-items:center;gap:14px}
-.diamond{flex:0 0 auto;width:7px;height:7px;transform:rotate(45deg);box-shadow:inset 0 0 0 1.5px var(--lavender)}
-.paper .diamond{box-shadow:inset 0 0 0 1.5px var(--violet)}
-.mentor-figure{flex:0 1 460px;max-width:100%;margin-inline:auto;display:flex;flex-direction:column;align-items:center;gap:18px}
-.mentor-figure svg{cursor:pointer}
-.mentor-figure figcaption{font-size:15px;line-height:1.5;color:var(--mist);text-align:center;text-wrap:balance}
-.text-btn{background:none;border:0;padding:6px 2px;font:inherit;font-size:15px;cursor:pointer}
+/* ---------- Hero ---------- */
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;position:relative}
+#network{position:absolute;inset:0;width:100%;height:100%;z-index:-1;opacity:.55}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:.82rem;color:var(--muted);padding:8px 16px 8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);margin-bottom:28px}
+.pulse{width:8px;height:8px;border-radius:50%;background:#5BD6A0;box-shadow:0 0 0 0 rgba(91,214,160,.6);animation:pulse 2.2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(91,214,160,0)}100%{box-shadow:0 0 0 0 rgba(91,214,160,0)}}
+.hero h1{font-size:clamp(3.2rem,7.4vw,6.2rem);font-weight:300;letter-spacing:-.025em}
+.hero h1 .first{display:block}
+.hero h1 .last{display:block;font-style:italic;background:linear-gradient(100deg,var(--beige) 10%,var(--gold-lt) 50%,var(--sienna) 95%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rotator{margin:26px 0 18px;font-size:clamp(1.15rem,2vw,1.4rem);color:var(--muted);min-height:2.2em}
+.rotator .word{color:var(--gold-lt);font-family:var(--serif);font-style:italic}
+.rotator .caret{display:inline-block;width:2px;height:1.1em;background:var(--gold);vertical-align:-3px;margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero p.intro{color:var(--muted);max-width:560px;margin-bottom:36px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+.portrait{position:relative;justify-self:center;width:min(400px,80vw);aspect-ratio:4/5}
+.arch{position:absolute;inset:0;border-radius:999px 999px 28px 28px;overflow:hidden;
+  background:radial-gradient(120% 80% at 50% 100%, #1A4FB0 0%, #0F2E6E 45%, #0B1A3A 100%);
+  border:1px solid rgba(212,175,55,.35);box-shadow:0 40px 80px -30px rgba(0,0,0,.7), inset 0 0 60px rgba(15,82,186,.35)}
+.arch img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:112%;height:auto;max-width:none}
+.arch-outline{position:absolute;inset:-14px;border-radius:999px 999px 36px 36px;border:1px solid rgba(212,175,55,.25);pointer-events:none}
+.ring{position:absolute;width:132px;height:132px;left:-52px;top:10%;animation:spin 22s linear infinite}
+.ring text{font-family:var(--mono);font-size:9.6px;letter-spacing:.32em;fill:var(--gold);text-transform:uppercase}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chip-float{position:absolute;display:flex;align-items:center;gap:10px;padding:10px 16px;border-radius:14px;background:rgba(11,23,48,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line-2);font-size:.82rem;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);animation:bob 6s ease-in-out infinite}
+.chip-float b{font-family:var(--serif);font-weight:500;font-size:1.05rem;color:var(--gold)}
+.chip-float.c1{left:-56px;bottom:22%}
+.chip-float.c2{right:-30px;bottom:5%;animation-delay:-3s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.scroll-cue{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:10px}
+.scroll-cue i{width:1px;height:44px;background:linear-gradient(var(--gold),transparent);animation:cue 2s ease-in-out infinite;transform-origin:top}
+@keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(0);transform-origin:bottom}}
 
-/* Publications */
-.pubs-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 40px;margin-bottom:40px}
-.pubs{list-style:none;padding:0;border-bottom:1px solid var(--hair-paper)}
-.pubs li{display:flex;flex-wrap:wrap;gap:8px 32px;padding:26px 0;border-top:1px solid var(--hair-paper)}
-.year{flex:0 0 140px;font-family:var(--serif);font-size:30px;line-height:1.1;color:var(--violet);font-variant-numeric:lining-nums tabular-nums}
-.pub-body{flex:1 1 320px;min-width:0;display:flex;flex-direction:column;gap:6px}
-.pub-body .title{max-width:34em}
-.methods{display:flex;flex-wrap:wrap;gap:12px 48px;margin-top:64px}
-.methods-head{flex:1 1 300px;display:flex;flex-direction:column;gap:6px}
-.methods p.measure{flex:999 1 420px}
+/* ---------- Stats ---------- */
+.stats{padding:0 0 40px}
+.stats-grid{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);backdrop-filter:blur(6px)}
+.stat{padding:30px 26px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat .num{font-family:var(--serif);font-size:2.6rem;font-weight:300;color:var(--beige);line-height:1}
+.stat .num sup{font-size:1.2rem;color:var(--gold);vertical-align:top;margin-left:2px}
+.stat .lbl{margin-top:10px;font-size:.85rem;color:var(--muted);line-height:1.4}
 
-/* Teaching */
-.teach{display:flex;flex-wrap:wrap;align-items:flex-start;gap:56px 80px}
-.phone{flex:0 1 300px;max-width:100%;margin-inline:auto;border-radius:28px;overflow:hidden;background:var(--deep);box-shadow:0 0 0 1px var(--hair-paper)}
-.phone video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:var(--deep)}
-.teach-text{flex:999 1 480px;min-width:0;display:flex;flex-direction:column;gap:20px}
-.quotes{display:flex;flex-direction:column;gap:28px;margin-top:12px}
-.quote blockquote p{font-family:var(--serif);font-style:italic;font-size:24px;line-height:1.35;text-indent:-.42em;hanging-punctuation:first}
-.quote figcaption{margin-top:8px;font-size:15px;color:var(--ink-grey)}
+/* ---------- About ---------- */
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:start}
+.about-text p{color:var(--muted);margin-bottom:18px}
+.about-text p strong{color:var(--beige);font-weight:500}
+.motto{position:relative;border-radius:var(--radius);padding:40px 32px 34px;background:linear-gradient(160deg,rgba(137,147,253,.10),rgba(15,82,186,.08) 60%,transparent);border:1px solid var(--line);text-align:center;overflow:hidden}
+.motto img{width:220px;height:auto;aspect-ratio:1/1;object-fit:contain;margin:0 auto 6px}
+.motto .latin{font-family:var(--serif);font-style:italic;font-size:1.5rem;color:var(--beige)}
+.motto .tr{font-size:.9rem;color:var(--muted);margin-top:6px}
+.motto::after{content:"";position:absolute;inset:auto -40% -60% -40%;height:70%;background:radial-gradient(closest-side,rgba(212,175,55,.12),transparent);pointer-events:none}
+.lang-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.lang{padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);font-size:.85rem}
+.lang small{color:var(--muted);margin-left:6px}
 
-/* Mentorship */
-.programmes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:48px 64px;margin-top:48px}
-.programme{display:flex;flex-direction:column;gap:14px;padding-top:28px;border-top:1px solid var(--hair-paper)}
-.programme .quote blockquote p{font-size:21px}
+/* ---------- Cards (shared) ---------- */
+.card{position:relative;border-radius:var(--radius);border:1px solid var(--line);background:var(--surface);padding:30px;overflow:hidden;transition:transform .35s cubic-bezier(.2,.8,.2,1), border-color .35s, background .35s}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,50%), rgba(111,155,255,.13), transparent 45%);opacity:0;transition:opacity .35s;pointer-events:none}
+.card:hover{transform:translateY(-4px);border-color:var(--line-2);background:var(--surface-2)}
+.card:hover::before{opacity:1}
+.icon{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;margin-bottom:22px;background:rgba(15,82,186,.22);border:1px solid rgba(111,155,255,.25)}
+.icon svg{width:24px;height:24px;stroke:var(--sapphire-lt);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.card p{color:var(--muted);font-size:.95rem;margin-top:10px}
 
-/* Experience */
-.timeline{list-style:none;padding:0;display:flex;flex-direction:column}
-.timeline > li{display:flex;flex-wrap:wrap;column-gap:20px}
-.when{flex:0 0 200px;padding-top:4px;font-size:15px;color:var(--ink-grey);font-variant-numeric:tabular-nums}
-.entry{flex:1 1 420px;min-width:0;display:grid;grid-template-columns:32px minmax(0,1fr);column-gap:20px}
-.rail{background:linear-gradient(rgba(93,51,128,.3),rgba(93,51,128,.3)) center 0/1px 100% no-repeat}
-.timeline > li:first-child .rail{background-position:center 16px}
-.timeline > li:last-child .rail{background-size:1px 16px}
-.rail span{display:block;width:9px;height:9px;margin:11px auto 0;transform:rotate(45deg);box-shadow:inset 0 0 0 1.5px var(--violet);background:var(--paper)}
-.entry-body{padding-bottom:44px;display:flex;flex-direction:column;gap:4px}
-.timeline > li:last-child .entry-body{padding-bottom:0}
-.entry-body h3{font-size:26px;line-height:1.25}
-.points{margin-top:10px;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;max-width:38em}
-.points li{position:relative;padding-left:22px}
-.points li::before{content:"";position:absolute;left:2px;top:.72em;width:6px;height:6px;transform:rotate(45deg);box-shadow:inset 0 0 0 1.25px var(--violet)}
+/* ---------- Research ---------- */
+.focus-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.focus-grid .card:nth-child(2) .icon{background:rgba(212,175,55,.14);border-color:rgba(212,175,55,.3)}
+.focus-grid .card:nth-child(2) .icon svg{stroke:var(--gold)}
+.focus-grid .card:nth-child(3) .icon{background:rgba(233,116,81,.14);border-color:rgba(233,116,81,.3)}
+.focus-grid .card:nth-child(3) .icon svg{stroke:var(--sienna)}
+.focus-grid .card:nth-child(4) .icon{background:rgba(137,147,253,.14);border-color:rgba(137,147,253,.3)}
+.focus-grid .card:nth-child(4) .icon svg{stroke:var(--peri)}
+.methods{margin-top:70px;display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.methods h3{font-size:1.9rem}
+.methods-quote{margin-top:18px;color:var(--muted);font-family:var(--serif);font-style:italic;font-size:1.15rem;border-left:2px solid var(--gold);padding-left:18px}
+.method-list{list-style:none}
+.method-list li{display:grid;grid-template-columns:44px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.method-list li:first-child{border-top:1px solid var(--line)}
+.method-list .n{font-family:var(--mono);color:var(--gold);font-size:.8rem;padding-top:4px}
+.method-list h4{font-family:var(--sans);font-weight:500;font-size:1.02rem}
+.method-list p{color:var(--muted);font-size:.93rem;margin-top:4px}
 
-/* Education */
-.degrees{list-style:none;padding:0;border-bottom:1px solid var(--hair-paper)}
-.degrees li{display:flex;flex-wrap:wrap;gap:8px 32px;padding:26px 0;border-top:1px solid var(--hair-paper)}
-.degrees .when{flex:0 0 200px;padding-top:6px}
-.courses{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:14px 40px;margin-top:20px}
-.courses li{display:flex;flex-direction:column}
-.courses .meta{font-size:15px}
+/* ---------- Project ---------- */
+.project{border-radius:28px;border:1px solid rgba(212,175,55,.28);background:linear-gradient(135deg,rgba(15,82,186,.22),rgba(11,23,48,.6) 50%,rgba(137,147,253,.10));padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;position:relative;overflow:hidden}
+.project::after{content:"";position:absolute;width:500px;height:500px;right:-200px;top:-200px;background:radial-gradient(closest-side,rgba(212,175,55,.14),transparent);pointer-events:none}
+.badge-row{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+.badge{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;padding:6px 12px;border-radius:999px;border:1px solid var(--line-2);color:var(--muted)}
+.badge.gold{color:var(--gold);border-color:rgba(212,175,55,.45)}
+.badge.sienna{color:var(--sienna);border-color:rgba(233,116,81,.45)}
+.project h3{font-size:1.6rem;font-weight:400}
+.project p{color:var(--muted);margin-bottom:16px}
+.components{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:24px 0 30px}
+.components div{font-size:.88rem;padding:10px 14px;border-radius:12px;background:rgba(7,14,31,.45);border:1px solid var(--line);display:flex;gap:10px;align-items:center}
+.components span{font-family:var(--mono);color:var(--gold);font-size:.72rem}
+.cycle{width:100%;max-width:440px;justify-self:center}
+.cycle .lbl{font-family:var(--sans);font-size:12px;fill:var(--beige)}
+.cycle .sub{font-family:var(--mono);font-size:9px;fill:var(--muted);letter-spacing:.12em}
+.cycle .centre{font-family:var(--serif);font-style:italic;font-size:17px;fill:var(--gold)}
 
+.sub-head{margin:90px 0 30px}
+.sub-head h3{font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:300;margin-top:14px}
+.sub-head h3 em{font-style:italic;color:var(--gold)}
+.verbs{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2rem);font-weight:300;color:var(--beige)!important;margin:-4px 0 26px!important;line-height:1.3}
+.verbs .v{font-style:italic;color:var(--gold);display:inline-block;opacity:0;transform:translateY(12px);transition:opacity .7s, transform .7s}
+.verbs.in .v{opacity:1;transform:none}
+.verbs.in .v:nth-of-type(2){transition-delay:.35s}.verbs.in .v:nth-of-type(3){transition-delay:.7s}.verbs.in .v:nth-of-type(4){transition-delay:1.05s}.verbs.in .v:nth-of-type(5){transition-delay:1.4s}
+/* Paper Airplanes */
+.pa{margin-top:0;border-radius:28px;border:1px solid rgba(212,175,55,.3);background:linear-gradient(135deg,rgba(212,175,55,.07),rgba(15,82,186,.14) 60%,rgba(11,23,48,.5));padding:44px}
+.pa-head{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:end;margin-bottom:30px}
+.v-head{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.pa h3{font-size:clamp(1.8rem,3vw,2.4rem);font-weight:300;margin-top:10px}
+.pa h3 a:hover{color:var(--gold-lt)}
+.pa-head p{color:var(--muted);margin-top:8px}
+.pa-note{font-family:var(--serif);font-style:italic;font-size:1.1rem;border-left:2px solid var(--gold);padding-left:16px;color:var(--beige)!important}
+.pa-note b{font-weight:500;color:var(--gold-lt)}
+.pa-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pa-prog{border-radius:var(--radius);border:1px solid var(--line);background:rgba(7,14,31,.45);padding:28px;display:flex;flex-direction:column}
+.pa-label{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--sapphire-lt)}
+.pa-label span{color:var(--gold);margin-right:10px}
+.pa-label:hover{color:var(--beige)}
+.pa-prog h4{font-family:var(--serif);font-weight:400;font-size:1.35rem;margin:10px 0 10px;line-height:1.25}
+.pa-prog p{color:var(--muted);font-size:.95rem}
+.pa-prog p b{color:var(--beige);font-weight:500}
+.pa-prog .tags{margin:16px 0 26px}
+.pa-prog .quote{margin-top:auto;font-size:1.02rem}
+.pa-org{font-family:var(--mono);font-size:.82rem;letter-spacing:.04em;color:var(--muted);margin:-6px 0 18px}
+.pa-org a{color:var(--sapphire-lt);border-bottom:1px solid rgba(111,155,255,.4)}
+.pa > .pa-note{margin-bottom:26px}
+.job li b{color:var(--beige);font-weight:500}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:-16px 0 40px}
 /* Tools */
-.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr));gap:40px 64px}
-.tool{display:flex;flex-direction:column;gap:10px;padding-top:24px;border-top:1px solid var(--hair-paper)}
+.tools{padding-top:20px}
+.tools-box{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;padding:40px;border-radius:var(--radius);border:1px solid var(--line);background:var(--surface)}
+.tools-head h2{margin:14px 0 14px}
+.tools-head p{color:var(--muted);font-size:.95rem}
+.tool{padding:18px 0;border-bottom:1px solid var(--line)}
+.tool:first-child{padding-top:4px}
+.tool:last-child{border-bottom:0;padding-bottom:0}
+.tool h3{font-size:1.3rem;color:var(--gold)}
+.tool p{color:var(--muted);font-size:.94rem;margin-top:6px}
+.tool a{color:var(--sapphire-lt);border-bottom:1px solid rgba(111,155,255,.4)}
+/* Methods band */
+.band{margin-top:80px;display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center;padding:36px 40px;border-radius:var(--radius);border:1px solid var(--line);background:var(--surface)}
+.band h3{font-size:1.45rem;font-weight:400;margin-top:12px}
+.band h3 em{font-style:italic;color:var(--gold)}
+.band p{color:var(--muted)}
+.band b{color:var(--beige);font-weight:500}
+/* Skills in practice */
+.use-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.use-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.use-k{font-family:var(--mono);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.use-tag{font-size:.75rem;padding:4px 10px;border-radius:999px;border:1px solid var(--line-2);color:var(--muted)}
+.use h3{font-size:1.3rem}
+.use ul{margin-top:12px;padding-left:18px;color:var(--muted);font-size:.94rem}
+.use li{margin-bottom:6px}
+.use li::marker{color:var(--sienna)}
+.use b{color:var(--beige);font-weight:500}
+.use a,a.inline{color:var(--sapphire-lt);border-bottom:1px solid rgba(111,155,255,.4)}
+/* ---------- Publications ---------- */
+.pubs{display:grid;gap:18px}
+.pub{display:grid;grid-template-columns:130px 1fr auto;gap:28px;align-items:center;padding:30px 34px}
+.pub .yr{font-family:var(--serif);font-size:2.4rem;font-weight:300;color:var(--gold);line-height:1}
+.pub .type{font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--sapphire-lt);margin-top:8px}
+.pub h3{font-size:1.2rem}
+.pub .venue{color:var(--muted);font-size:.92rem;margin-top:6px}
+.pub .venue i{color:var(--beige)}
+.pub .go{width:52px;height:52px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;transition:background .3s, border-color .3s, transform .3s}
+.pub:hover .go{background:var(--gold);border-color:var(--gold);transform:rotate(-45deg)}
+.pub .go svg{width:18px;height:18px;stroke:var(--beige);fill:none;stroke-width:1.8}
+.pub:hover .go svg{stroke:#0A1225}
 
-/* Contact */
-.contact .wrap{display:flex;flex-direction:column;gap:64px}
-.contact-row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:48px 72px}
-.contact-text{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:20px}
-.contact-text .btn{align-self:flex-start;margin-top:8px}
-.contact-list{flex:1 1 340px;min-width:0;margin:0;display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px 20px;align-items:baseline;font-size:16.5px}
-.contact-list dt{font-size:14.5px;color:var(--lavender)}
-.contact-list dd{margin:0;justify-self:start}
-.site-footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:24px;border-top:1px solid var(--hair-dark);font-size:14.5px;color:var(--lavender)}
+/* ---------- Experience timeline ---------- */
+.timeline{position:relative;padding-left:44px}
+.timeline .rail{position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline .fill{position:absolute;left:11px;top:6px;width:2px;height:0;background:linear-gradient(var(--gold),var(--sienna));transition:height .15s linear}
+.job{position:relative;padding:0 0 46px}
+.job::before{content:"";position:absolute;left:-39px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--gold);box-shadow:0 0 0 6px rgba(212,175,55,.08)}
+.job .when{font-family:var(--mono);font-size:.78rem;color:var(--gold);letter-spacing:.06em}
+.job h3{margin-top:6px}
+.job .org{color:var(--sapphire-lt);font-size:.95rem;margin-top:2px}
+.job ul{margin-top:12px;padding-left:18px;color:var(--muted);font-size:.95rem}
+.job li{margin-bottom:6px}
+.job li::marker{color:var(--sienna)}
+.exp-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:64px}
+.sticky{position:sticky;top:110px}
 
-@media (prefers-reduced-motion:reduce){
-  .link,.btn-primary{transition:none}
+/* ---------- Education ---------- */
+.edu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.edu .yr{font-family:var(--mono);font-size:.75rem;color:var(--gold);letter-spacing:.08em}
+.edu h3{margin:10px 0 4px;font-size:1.25rem}
+.edu .inst{color:var(--sapphire-lt);font-size:.92rem}
+.edu .thesis{margin-top:14px;font-size:.88rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+.edu .thesis b{color:var(--beige);font-weight:500}
+.cont{margin-top:30px;display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.cont div{padding:16px;border-radius:14px;border:1px dashed var(--line-2);font-size:.85rem;color:var(--muted)}
+.cont b{display:block;color:var(--beige);font-weight:500;margin-bottom:4px;font-size:.9rem}
+
+/* ---------- Teaching / video ---------- */
+.teach-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+.phone{position:relative;width:min(400px,84vw);margin:0 auto;border-radius:38px;padding:12px;background:linear-gradient(160deg,#1B2A4A,#0B1428);border:1px solid var(--line-2);box-shadow:0 50px 90px -30px rgba(0,0,0,.8), 0 0 0 1px rgba(212,175,55,.12), 0 0 80px -20px rgba(15,82,186,.6)}
+.phone video{border-radius:28px;width:100%;aspect-ratio:720/900;object-fit:cover;background:#0B1428}
+.phone .notch{position:absolute;top:20px;left:50%;transform:translateX(-50%);width:84px;height:6px;border-radius:6px;background:rgba(0,0,0,.4);z-index:2}
+.vid-btn{position:absolute;right:26px;bottom:26px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:rgba(7,14,31,.7);backdrop-filter:blur(8px);color:var(--beige);display:grid;place-items:center;cursor:pointer}
+.vid-btn svg{width:16px;height:16px;fill:currentColor}
+.quotes{display:grid;gap:14px;margin-top:30px}
+.quote{padding:18px 22px;border-radius:16px;background:var(--surface);border:1px solid var(--line);font-family:var(--serif);font-style:italic;font-size:1.08rem;position:relative}
+.quote::before{content:"\201C";position:absolute;left:-6px;top:-18px;font-size:3.4rem;color:var(--gold);opacity:.7;font-style:normal}
+.quote small{display:block;font-family:var(--sans);font-style:normal;font-size:.78rem;color:var(--muted);margin-top:8px}
+.principles{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.volunteer{margin-top:26px;padding:24px 26px;border-radius:var(--radius);border:1px solid rgba(212,175,55,.35);background:linear-gradient(135deg,rgba(212,175,55,.08),rgba(15,82,186,.12))}
+.v-head{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.volunteer h3{margin-top:10px;font-size:1.45rem}
+.volunteer h3 a:hover{color:var(--gold-lt)}
+.volunteer p{color:var(--muted);font-size:.93rem;margin-top:6px}
+.v-progs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.v-progs a{display:block;padding:12px 14px;border-radius:14px;background:rgba(7,14,31,.5);border:1px solid var(--line);font-size:.92rem;transition:border-color .25s, transform .25s}
+.v-progs a:hover{border-color:var(--gold);transform:translateY(-2px)}
+.v-progs span{font-family:var(--mono);font-size:.72rem;color:var(--gold);margin-right:8px}
+.v-progs small{display:block;color:var(--muted);font-size:.8rem;margin-top:2px}
+.job .org a{border-bottom:1px solid rgba(111,155,255,.4)}
+@media (max-width:900px){.pa{padding:28px 20px}.pa-head,.pa-grid,.band,.use-grid,.tools-box{grid-template-columns:1fr}.band,.tools-box{padding:28px 24px;gap:16px}.focus-grid{grid-template-columns:1fr}}
+
+/* ---------- Skills ---------- */
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.skill-cat h3{font-size:1.15rem;display:flex;align-items:center;gap:10px}
+.skill-cat h3::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+.skill-cat:nth-child(2) h3::before{background:var(--sienna)}
+.skill-cat:nth-child(3) h3::before{background:var(--sapphire-lt)}
+.skill-cat:nth-child(4) h3::before{background:var(--peri)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag{font-size:.84rem;padding:7px 13px;border-radius:999px;background:rgba(7,14,31,.5);border:1px solid var(--line);color:var(--beige);transition:border-color .25s, color .25s, transform .25s}
+.tag:hover{border-color:var(--gold);color:var(--gold-lt);transform:translateY(-2px)}
+
+/* ---------- Contact ---------- */
+.contact{text-align:center;padding:140px 0 120px}
+.contact h2{font-size:clamp(2.2rem,4.2vw,3.2rem);font-weight:400;max-width:820px;margin:18px auto 20px}
+.contact .lead{margin:0 auto 44px}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;max-width:880px;margin:0 auto}
+.link-card{display:flex;align-items:center;gap:14px;padding:16px 22px;border-radius:18px;border:1px solid var(--line);background:var(--surface);transition:transform .3s, border-color .3s, background .3s;text-align:left}
+.link-card:hover{transform:translateY(-3px);border-color:var(--gold);background:var(--surface-2)}
+.link-card .ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(15,82,186,.25)}
+.link-card .ico svg{width:20px;height:20px;fill:var(--beige)}
+.link-card b{display:block;font-weight:500;font-size:.95rem}
+.link-card small{color:var(--muted);font-size:.78rem}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.82rem}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+footer i{font-family:var(--serif);color:var(--gold)}
+
+/* ---------- Reveal animations ---------- */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1), transform .9s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}.reveal.d2{transition-delay:.16s}.reveal.d3{transition-delay:.24s}.reveal.d4{transition-delay:.32s}
+.hero .reveal{transition-duration:1.1s}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1060px){
+  .focus-grid{grid-template-columns:repeat(3,1fr)}
+  .cont{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(3,1fr)}
+  .stat:nth-child(3){border-right:0}
+  .stat:nth-child(-n+3){border-bottom:1px solid var(--line)}
 }
-@media print{
-  .site-header,.replay,.text-btn{display:none}
-  .night{background:#fff;color:#000}
+@media (max-width:900px){
+  section{padding:88px 0}
+  .nav ul{position:fixed;top:72px;left:0;right:0;flex-direction:column;padding:16px 20px 24px;background:rgba(7,14,31,.96);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);transform:translateY(-130%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+  .nav ul.open{transform:none}
+  .nav ul a{display:block;padding:12px 16px;font-size:1rem}
+  .menu-btn{display:block}
+  .menu-btn.x span:nth-child(1){transform:translateY(5.5px) rotate(45deg)}
+  .menu-btn.x span:nth-child(2){opacity:0}
+  .menu-btn.x span:nth-child(3){transform:translateY(-5.5px) rotate(-45deg)}
+  .hero-grid,.about-grid,.methods,.project,.exp-grid,.teach-grid{grid-template-columns:1fr}
+  .hero-grid{gap:56px}
+  .portrait{order:-1;width:min(300px,72vw)}
+  .chip-float.c1{left:-24px}.chip-float.c2{right:-14px}
+  .ring{width:96px;height:96px;left:-26px}
+  .project{padding:34px 24px}
+  .pub{grid-template-columns:1fr;gap:12px}
+  .pub .go{display:none}
+  .edu-grid,.skills-grid{grid-template-columns:1fr}
+  .sticky{position:static}
+  .scroll-cue{display:none}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  .focus-grid,.components{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .stat{border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)}
+  .stat:nth-child(2n){border-right:0!important}
+  .stat:last-child{grid-column:1/-1;border-bottom:0}
+  .cont{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
 }
 </style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<div class="aurora" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<div class="grain" aria-hidden="true"></div>
 
-<header class="site-header">
-<div class="wrap">
-<a class="wordmark" href="#top">Elena Paspel</a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-<nav aria-label="Main">
-<ul class="nav-list" id="site-nav">
-<li><a href="#about">About</a></li>
-<li><a href="#research">My work</a></li>
-<li><a href="#publications">Publications</a></li>
-<li><a href="#teaching">Teaching</a></li>
-<li><a href="#mentorship">Mentorship</a></li>
-<li><a href="#experience">Experience</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
+<!-- ================= NAV ================= -->
+<nav class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand"><img src="assets/ep-logo-still.png" alt="">Elena Paspel</a>
+    <ul id="menu">
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">My work</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#mentorship">Mentorship</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
 </nav>
-</div>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <canvas id="network" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="status reveal"><span class="pulse"></span>Learning Experience Designer &amp; independent researcher · Open to PhD positions</div>
+      <h1 class="reveal d1"><span class="first">Elena</span><span class="last">Paspel</span></h1>
+      <div class="rotator reveal d2">Researching <span class="word" id="rotWord">evidence-informed adult education</span><span class="caret"></span></div>
+      <p class="intro reveal d3">I study how adults learn in a postdigital world, and design tools that help them do it well: from peer mentorship for digital competence to a Socratically scaffolded Personal AI Mentor.</p>
+      <div class="hero-cta reveal d4">
+        <a class="btn btn-primary" href="#project">Explore the AI Mentor
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <a class="btn btn-ghost" href="#publications">Read my publications</a>
+      </div>
+    </div>
+    <div class="portrait reveal d2">
+      <div class="arch-outline"></div>
+      <div class="arch"><img src="assets/elena-paspel.webp" alt="Portrait of Elena Paspel" width="720" height="720"></div>
+      <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+        <defs><path id="circ" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+        <circle cx="60" cy="60" r="30" fill="rgba(7,14,31,.85)" stroke="rgba(212,175,55,.5)"/>
+        <text><textPath href="#circ">Eruditio · et · Potentia · Eruditio · et · Potentia ·</textPath></text>
+        <text x="60" y="66" text-anchor="middle" style="font-family:Fraunces,serif;font-style:italic;font-size:18px;letter-spacing:0;fill:#F5F5DC;text-transform:none">ep</text>
+      </svg>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll to About">SCROLL<i></i></a>
 </header>
 
-<main id="main">
+<!-- ================= STATS ================= -->
+<div class="stats">
+  <div class="wrap">
+    <div class="stats-grid reveal">
+      <div class="stat"><div class="num"><span data-count="2">0</span></div><div class="lbl">Master's degrees: Digital Health &amp; Education</div></div>
+      <div class="stat"><div class="num"><span data-count="40">0</span><sup>+</sup></div><div class="lbl">Evidence-based public-facing articles</div></div>
+      <div class="stat"><div class="num"><span data-count="127">0</span></div><div class="lbl">Survey responses in a national ambulance-service study</div></div>
+      <div class="stat"><div class="num"><span data-count="14">0</span></div><div class="lbl">Evidence-based recommendations for an ePCR system</div></div>
+      <div class="stat"><div class="num"><span data-count="3">0</span></div><div class="lbl">Publications in research and practice outlets</div></div>
+    </div>
+  </div>
+</div>
 
-<section class="hero night" id="top" aria-labelledby="hero-title">
-<div class="wrap">
-<div class="hero-text">
-<h1 class="display" id="hero-title">Elena<br>Paspel</h1>
-<p class="hero-role">Learning experience designer and independent researcher, open to PhD positions</p>
-<p class="hero-intro">I study how adults learn in a postdigital world, and design tools that help them do it well: from peer mentorship for digital competence to a Socratically scaffolded Personal AI Mentor.</p>
-<div class="actions">
-<a class="btn btn-primary" href="#project">Explore the AI Mentor</a>
-<a class="btn btn-secondary pearl" href="#publications">Read my publications</a>
-</div>
-</div>
-<div class="hero-art">
-<button class="replay" type="button" data-replay aria-label="Replay the iris drawing"><span class="ir-a" data-anim="ir-a ir-b" style="display:block"><svg viewBox="0 0 480 800" role="img" aria-label="Line drawing of an iris against a sunset, drawn line by line" style="display: block; width: 100%; height: auto; overflow: visible"><defs><linearGradient id="h1-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color: #FF7E5F"></stop><stop offset="1" style="stop-color: #F59D3D"></stop></linearGradient><clipPath id="h1-clip"><path d="M40 760V240A200 200 0 0 1 440 240V760Z"></path></clipPath></defs><path d="M40 760V240A200 200 0 0 1 440 240V760Z" style="fill: url(#h1-sky)"></path><g style="clip-path: url(#h1-clip)"><path d="M240 760L-660.0 760.0L-646.3 603.7ZM240 760L-605.7 452.2L-539.4 310.0ZM240 760L-449.4 181.5L-338.5 70.6ZM240 760L-210.0 -19.4L-67.8 -85.7ZM240 760L83.7 -126.3L240.0 -140.0ZM240 760L396.3 -126.3L547.8 -85.7ZM240 760L690.0 -19.4L818.5 70.6ZM240 760L929.4 181.5L1019.4 310.0ZM240 760L1085.7 452.2L1126.3 603.7Z" style="fill: #FFFFFF; fill-opacity: 0.11"></path></g><path d="M24 760V240A216 216 0 0 1 456 240V760" style="fill: none; stroke: #B8ACDB; stroke-opacity: 0.6; stroke-width: 1.25"></path><path d="M8 760V240A232 232 0 0 1 472 240V760" style="fill: none; stroke: #B8ACDB; stroke-opacity: 0.3; stroke-width: 1"></path><path d="M8 768H472M-8 780H488" style="fill: none; stroke: #B8ACDB; stroke-opacity: 0.45; stroke-width: 1"></path><g transform="translate(110.6 81.7) scale(1.0800)"><mask id="h1-m" maskUnits="userSpaceOnUse" x="-12" y="-12" width="264" height="647"><path class="irv pen" pathLength="1" d="M154.3 24.1l-.9-.8-1.2-1.4-5.4-7.9-1.5-1.8-1.2-1.4-1.9-1.5-2.5-1.7-2.6-1.5-2.2-.9-1.2-.2-1.1 .1-.6 .3-1 .6-.8 .9-2.6 3.3-3.7 4-.7 .9-.5 1.1-.3 1.2-.3 1.2-.5 5.3-.3 1.8-.4 1.7-1.1 3.5-3.9 10.7-2.3 7.4-.8 3.6-.7 4.7-.3 4.8-.7 19.8 0 1.8 .2 1.8 .3 1.1 .6 1.7 .8 1.6 1.3 2.1 4.3 5.7 1.4 2 .5 1.1 .4 1.1 .1 .6 0 .6-.3 .6-.5 .3-.6 0-1.2-.4-6.9-3.5-2.2-1-2.3-.8-1.7-.5-2.3-.5-4.2-.7-3-.2-3 0-9.5 1.2-2.4 0-3.6-.1-1.8 .1-1.7 .4-1.2 .4-1.1 .5-3.6 2.1-4.4 1.9-2.1 1.1-2 1.4-4 3.6-1.5 1.1-1.5 .9-11.8 5.9-8.9 5-2.1 1.1-3.9 1.8-1 .6-1 .6-1.3 1.3-2.4 2.6-1.3 1.3-1.5 1.1-3.4 2.3-.9 .9-.7 .9-4 5.3-1.5 2.6-.8 1.6-.5 1.7-.4 1.8 0 1.2 .2 1.2 .2 1.1 .5 1.1 .8 1.6 1.3 2.1 5.2 7.3 1.5 1.9 1.7 1.7 1 .6 .6 .3 .5 .1 1.2 .1 1.2-.4 1.4-1.1 1.6-1.8 9-12.8 1.8-2.3 1.6-1.9 1.7-1.6 1.4-1.1 5.5-3.7 2.4-1.8 3.6-3.2 2-2.2 1.5-1.9 1.2-2.1 6.4-11.5 1-1.5 .8-.9 .8-.9 1-.7 1-.6 1.1-.5 1.1-.4 1.8-.5 2.4-.3 3 .1 6.5 .7 6 .8 3.5 .7 3.5 1 4.4 1.7 3.9 1.8 3.7 1.9 3.6 2.1 3 2 2.4 1.9 1.7 1.6 2.4 2.8 5 6.7 1.3 2 1 2.2 .5 2.3 2 10 1.5 5.2 .3 1.8 0 1.8-.5 5.4-.1 3 0 4.2 .1 3.6 1.3 14.3 2.7 35.3 1.1 11.4 1.6 13.7 .8 5.3 1.7 10.7 1.9 10 2 8.8 3 10.4 1.9 7.5 .7 3.6 0 1.2-.2 .5-.4 .4-.6-.1-1-.6-1.3-1.3-3.8-3.8-3.1-2.8-1.9-1.5-1.5-1-.5-.3-.6 0 .1 .6 .9 1.6 6.2 9.6 5.3 8.7 4.7 7.6 1.2 2.1 1 2.2 .5 1.7 .6 2.4 2 10 2.4 12.3 1.5 8.3 .3 2.4 0 1.2-.1 .6-.2 .5-.5 .3-.6-.1-.5-.3-.9-.8-.8-.9-8.9-11.4-9.8-14.4-2.1-2.9-2.6-3.3-4.6-5.5-4-4.5-3.1-2.9-.9-.7-.6-.2-.3 .4 .2 1.2 .8 2.3 1.7 3.8 4.8 10.4 5.9 11.8 2.7 4.7 2.9 4.5 2.8 3.9 5.2 6.6 1.4 2 .8 1.6 .1 .5 0 .6-.4 .5-.5 .3-.5 .2-4.2 .5-2.4 .4-7.6 1.9-8.7 2-3.5 .9-2.8 1-2.3 .9-2.1 1.1-2.6 1.5-2.9 2.1-2.1 2.1-1.9 2.4-1.6 2.5-1.2 2.8-.7 2.9-.4 2.9 .1 3 .2 2.4 .6 3 1 2.8 1.1 2.8 1.5 2.6 1.3 2 1.9 2.4 2 2.2 2.2 2 2.8 2.2 2.5 1.8 8.8 6.1 2.9 2.2 2.3 2 4 3.6 5.9 5.9 4.2 4.4 5.7 6.2 2.6 2.4 1.5 1 1.6 .8 1.7 .4 2.4 .2 .6 .1 .6 .3 .4 .3 .3 .5 .2 .6 .3 1.2 0 1.2 .1 7.2-.4 15.6-1.4 33.6-2.1 46.7-1.1 25.8-.3 9.6" style="animation-delay: 0.00s; animation-duration: 5.00s"></path><path class="irv pen" pathLength="1" d="M154.3 24.1l1.5 1 1.1 .5 1.2 .1 .6-.1 1.1-.4 1-.6 1.5-1 5.5-4.7 2.8-2.2 1.6-.9 1-.6 1.1-.5 1.2-.3 1.1-.2 1.2-.1 1.2 .1 1.8 .5 1.6 .7 1.1 .6 .8 .8 .3 .6 .2 .5 .2 1.2-.2 1.2-.3 1.1-.8 2.3-2.7 6-2.7 6.7-1.9 5.7-3.6 10.8-2.3 6.2-1.1 3.4-5.7 19.6-.8 2.9-.5 3-.1 1.2 .2 1.1 .5 1.1 .8 .8 1.1 .6 1.1 .3 2.4 .3 6.6 .4 7.2 1 1.7 .4 1.7 .7 3 1.9 3.3 1.4 1 .7 .8 .9 .8 2.9 .5 1.1 .3 .5 1.3 1.3 3.1 2.7 2 2.3 1.1 1.5 .9 1.5 2.9 5.9 2 3 6.8 9.1 12.5 16.2 3.1 4.4 1.5 2.6 1.2 2.8 .7 2.9 .3 3-.2 2.4-.4 2.9-2.1 8.8-.7 2.3-.5 1.1-.9 1.5-4.9 6.8-1.2 1.3-1 .8-4.1 2.5-.9 .8-.8 .9-1.3 2-3.1 5.8-2.5 4.1-2.2 2.9-1.2 1.3-1.3 1.3-2.7 2.3-3.4 2.6-13.1 9.5-1.5 .9-1.1 .6-1.1 .4-1.2 .2-1.2 0-1.8-.2-1.7-.4-1.2-.4-1-.6-.5-.3-.4-.5-.5-1.1-.1-1.1 .2-1.8 .6-1.7 2-5.1 .5-1.7 .2-1.2 .1-1.8-.3-1.1-.4-1.1-.7-1-.8-1-1.3-1.2-5.6-4.5-2.2-2-8.4-8.5-3.2-3.6-2.2-2.9-2-3-1.7-3.2-2.6-6-.9-1.6-.8-.9-.9-.7-.6-.3-.6 0-.5 .2-.4 .5-.2 .6-.2 1.1-.5 6-.8 7.8-.4 4.8-.1 4.8 .1 4.8 .7 10.2 2 24.5 1.2 10.7 1.6 11.9 2.1 13.1 1 5.8 1.2 5.9 1.6 6.4 4.7 16.8 1.4 5.8 1.9 8.9 1.8 9.4 4.8 23.5 2.3 11.8 .3 1.1 .5 1.1 .3 .5 .5 .4 .6-.1 .5-.3 .5-.4 .7-.9 1.1-2.2 1.7-3.8 1.5-3.9 1.4-4 1.2-4 1.6-5.8 1.1-5.3 1.2-7.1 2.1-13 .6-3.6 .8-3.5 1-4.1 1.3-4.6 1.1-2.8 .5-1.1 .3-.4 .6 0 .2 .6 .2 1.2 .2 2.4 .6 13.7 .1 7.8-.1 4.2-.3 3.6-.5 4.2-.8 4.7-1 4.7-1.5 5.8-1.6 5.2-2 5.6-2.3 5.6-3 6.6-3 5.8-1.5 2.6-2.5 2.6-.5 1.1-.2 1.2 0 1.8 1 9.5 .5 6.6 .6 11.4 0 28.2-.3 10.2 0 25.8-.3 7.2-.1 10.2-.2 6.6-.2 6-1 25.8-1.8 42.5-1.1 32.4-.4 6.6" style="animation-delay: 0.00s; animation-duration: 5.00s"></path><path class="irv" pathLength="1" d="M155.2 25.2l-2.3 24-1.7 21.6-.4 3.6-.6 3.5-.9 4.1-1.4 4.6-1.4 4-5.5 14-2 5.6-1.2 4.1-.9 3.5-.4 3-.2 3-.1 4.8" style="animation-delay: 0.23s; animation-duration: 0.74s"></path><path class="irv" pathLength="1" d="M136.3 110.6l1.4-6.4 4.8-19.4 .8-4.1 .7-4.1 .7-5.4 .6-6.6 1.8-28.3 .6-4.8 .9-3.5" style="animation-delay: 0.37s; animation-duration: 0.99s"></path><path class="irv" pathLength="1" d="M150.9 83l.5-.3 .7-1 .8-1.6 .7-2.9 .8-4.2 1.9-15.6 2.4-18.5 .4-4.2 .1-3.6" style="animation-delay: 0.75s; animation-duration: 0.62s"></path><path class="irv" pathLength="1" d="M153.1 72.3l.5-.3 .4-.5 .4-1.1 .2-1.2 3.8-30.6 .3-4.2 .1-3.7" style="animation-delay: 0.78s; animation-duration: 0.60s"></path><path class="irv" pathLength="1" d="M133.3 110.7l.1-9.1 .5-10.8 1.7-27 .4-8.5 .2-6 0-5.4-.3-3.6-.3-3.6-.5-3-.7-2.9-.8-2.9-.8-2.3-1-2.2-2-4.4" style="animation-delay: 1.00s; animation-duration: 1.09s"></path><path class="irv" pathLength="1" d="M130.6 110.8l-1.6-7-1.8-10.7-.8-5.4-.5-4.8-.2-5.4 0-6.7 .3-6.6 .8-13.2 .1-4.9-.1-3-.3-2.4-.3-1.8-.7-2.3" style="animation-delay: 1.18s; animation-duration: 0.88s"></path><path class="irv" pathLength="1" d="M123.3 105.6l.2-1.2 0-1.2-.1-1.8-.4-1.7-.8-2.3-3-6.5-1.3-3.4-.4-1.7-.5-2.4-.3-2.4-.1-2.4-.2-4.8 .1-4.8 .2-4.2 .4-5.4 .4-3.6 .5-3.5 2-11.9" style="animation-delay: 1.27s; animation-duration: 0.78s"></path><path class="irv" pathLength="1" d="M156.2 95.2l2 1.4 1.1 .5 .6 .1 1.8 .3 3.6 .1 2.3 .2 2.4 .4 2.3 .7 2.9 .9 5 1.9 1.7 .7 1.6 .9 1.4 1.1 1.8 1.6 5.2 5.8 1.6 1.9 1 1.5 .8 1.5 .7 1.7 1.1 2.8" style="animation-delay: 1.28s; animation-duration: 0.45s"></path><path class="irv" pathLength="1" d="M162.9 91.6l-4.9 2.6-3.6 2.2-3.5 2.4-10.4 7.4" style="animation-delay: 1.28s; animation-duration: 0.45s"></path><path class="irv" pathLength="1" d="M155.8 90.7l1-1.5 .8-1.7 1.2-3.4 2.1-7.5 4.6-18.8 3.8-14 1.1-3.4 1-2.9 1.1-2.1 .9-1.6" style="animation-delay: 1.28s; animation-duration: 0.70s"></path><path class="irv" pathLength="1" d="M120.5 103.9l4.3 6.7 5.9 9.9 5.5 8.1" style="animation-delay: 1.31s; animation-duration: 0.45s"></path><path class="irv" pathLength="1" d="M73.9 106.2l5.3-.8 3.6-.4 3-.2 3.6 .1 4.2 .4 4.1 .7 4.1 1 3.4 1.2 2.8 1 2.8 1.3 2.6 1.4 2.6 1.6 3.9 2.8 8.4 6.8 3.4 2.5 4.5 3" style="animation-delay: 1.52s; animation-duration: 0.48s"></path><path class="irv" pathLength="1" d="M23.8 128.5l.2 .6 0 .6-.2 .6-.3 .5-.9 .9-3.1 2.8-3.4 2.7-1.3 1.3-.2 .6-.9 .8-.6 1.1" style="animation-delay: 2.26s; animation-duration: 0.60s"></path><path class="irv" pathLength="1" d="M136.2 128.6l1.4 2.6 .9 2.2 .6 2.4 .5 2.9 .4 5.4 .4 7.2 .5 18.6" style="animation-delay: 2.26s; animation-duration: 0.45s"></path><path class="irv" pathLength="1" d="M40.7 118.9l0 .6-.1 .6-.3 .5-.9 .9-5.2 4.1-7.5 6-2.5 1.7" style="animation-delay: 2.27s; animation-duration: 0.60s"></path><path class="irv" pathLength="1" d="M149.6 119.6l1.7-1.6 1.5-1.1 2.2-1.1 2.2-.9 2.4-.6 2.4-.3 2.4 0 2.4 .1 2.4 .3 2.9 .7 2.3 .7 2.9 1.1 2.7 1.3 2.7 1.4 7.8 4.5" style="animation-delay: 2.37s; animation-duration: 0.60s"></path><path class="irv" pathLength="1" d="M154.7 126.5l2.4-.1 3 .2 2.4 .4 3 .8 2.9 .8 2.8 1.1 10.1 4 4 1.5 4 1.2 3.6 .8 2.4 .3 1.8 .1 1.8 0 2.4-.2 3.6-.6 1.7-.5 2.3-.8" style="animation-delay: 2.39s; animation-duration: 0.66s"></path><path class="irv" pathLength="1" d="M155 134l14.2 10.2 4.1 2.7 3.5 2.2 4.2 2.5 4.3 2.2 4.4 1.9 4 1.5 4.6 1.5 4.6 1.2 4.8 .9 4.8 .5 4.2 .2 4.2-.2 3.6-.6 1.8-.4 1.7-.6" style="animation-delay: 2.46s; animation-duration: 0.94s"></path><path class="irv" pathLength="1" d="M57.3 109.5l.2 .5 0 .6-.3 .6-.7 1-2.3 1.9-8.4 5.9-3.8 3-2.2 2.1-2.1 2.2-2 2.3-1.4 1.9-2.1 3-1.8 3.1-1.7 3.2-1.2 2.8-.7 2.3-.5 2.4-.1 1.8 .2 2.4" style="animation-delay: 2.53s; animation-duration: 0.65s"></path><path class="irv" pathLength="1" d="M150 139.5l2.5 4.7 3.1 5.2 3.4 5 3.6 4.7 3.1 3.7 3.7 4 13 13.3 5.3 5.8 3.9 4.6 8 10.6 3.4 4.1" style="animation-delay: 2.63s; animation-duration: 1.00s"></path><path class="irv" pathLength="1" d="M151.2 315.2l1.8 9.1 1.5 7.3" style="animation-delay: 2.72s; animation-duration: 0.35s"></path><path class="irv" pathLength="1" d="M141.6 140.5l.7 .9 .6 1.8 2.3 14.2 .9 4.7 .9 2.9 1.4 3.3 4.9 9 1.9 3.1 1.7 2.4 2.9 3.9 7.9 9.1 3.7 4.7" style="animation-delay: 2.81s; animation-duration: 0.81s"></path><path class="irv" pathLength="1" d="M167.3 369.6l.9 4.8 .4 3.7 .8 5.5" style="animation-delay: 2.89s; animation-duration: 0.35s"></path><path class="irv" pathLength="1" d="M162.8 375.9l.4 1.8 .3 2.3 .1 1.8 .5 3 .1 1.8 .7 4.2 0 1.8 .6 4.2 .1 2.4 .2 1.7 .1 2.4 .3 2.4 .1 3.6 .2 1.8 0 33.7 0 1.2-.2 1.2-.1 1.2 0 22.8-.3 1.8 0 1.2" style="animation-delay: 2.98s; animation-duration: 0.46s"></path><path class="irv" pathLength="1" d="M152.4 381.6l2.5 3.4 6.4 9.6 .5 .3 .6-.1 3.1-1.9" style="animation-delay: 3.33s; animation-duration: 0.35s"></path><path class="irv" pathLength="1" d="M161.9 458.5l-.2-3-.4-3.5-.8-5.4-.9-5.3-1-4.7-1-4.7-1.2-4.6-1.2-4.1-2.2-6.2-2.2-5.6-2.3-4.8-4.9-9.7-2.5-5.5" style="animation-delay: 4.27s; animation-duration: 0.83s"></path><path class="irv" pathLength="1" d="M156.8 459.2l-2-5.1-2.5-5.5-2.1-4.4-2.3-4.2-2.2-3.6-2.5-3.5-2.3-2.8-2.5-2.6-3.2-2.8-2.9-2.2-3-1.9-3.8-2-3.9-1.6-3.5-1-3.6-.8-3.6-.4" style="animation-delay: 4.49s; animation-duration: 0.80s"></path><path class="irv" pathLength="1" d="M152.4 461.9l-2.4-2.7-7.5-9.5-2.4-2.8-2.1-2.2-2.7-2.5-2.8-2.2-2.5-1.7-2.7-1.4" style="animation-delay: 4.66s; animation-duration: 0.60s"></path></mask><path mask="url(#h1-m)" d="M155.7 25.3l-.3 7.2-1.9 19.7-1.3 18-.6 4.9-.5 3.6-1 4.2-1.4 4.6-1.5 4-5.1 12.9-1.6 4.4-1.3 4-1 3.4-.7 3.5-.6 5.3-.2 3.6-1 0-.2-5.5 .1-2.4 .4-3.1 .8-3.6 1.3-4.1 1.9-5.7 5.8-14.5 1.4-4 1.2-3.9 .9-4 .6-3.6 .5-4.1 1.5-19.8 1.7-18 1.1-7.1zM136.4 110.7l1.3-5.9 5-19.3 1-4.7 .7-4.2 .8-6 .5-6.6 .6-8.4 1-19.9 .5-3.6 .3-1.7 .6-2.4-.1 0-.6 1.7-.4 1.8-.7 4.8-2.1 29.4-.6 6-.6 5.4-.7 4.1-.9 4.2-4.8 19.9-.9 5.3zM151 83.1l.4-.4 .8-.9 .8-1.7 1-3.5 .9-4.8 1.2-8.9 2.7-22.8 .4-5.4 0-3.6-.1 0-.1 3-.4 4.2-2.6 18.5-1.6 14.4-.4 3-.6 2.9-.7 2.9-.7 1.7-.7 .9-.4 .4zM153.1 72.4l.5-.4 .4-.4 .5-1.2 1.2-7.2 2-16.2 .8-7.2 .4-5.4-.1-3.7-.1 0-.1 3.1-.3 3.6-2.5 19.1-1.4 13.3-.3 1.1-.2 .6-.4 .4-.4 .4zM156 95.6l2 1.4 1.7 .9 1.3 .3 1.2 .1 3 .2 2.3 .2 3.5 .7 2.8 .8 5.6 2 2.2 .9 1.5 .8 1.4 1 1.7 1.5 5.5 5.6 1.6 1.8 .7 .9 1 1.5 1 2.2 1 2.8 .2 0-1.1-2.8-.9-2.2-.9-1.6-1.1-1.5-6.6-7.9-1.8-1.7-1.5-1.1-1.6-.9-2.9-1.2-5-1.9-3-.9-1.8-.4-2.5-.3-6.5-.2-1.6-.5-1.9-1.2zM162.6 91.1l.5 1-2.1 1.2-6.5 4.3-7.9 5.5-4.2 2.6-1.5 1-.7-.9 5.7-4.7 7.9-5.6 1.6-1 1.6-.9zM120.7 103.8l-.3 .2 4.7 7.8 4.7 7.9 2.3 3.6 3.9 5.4 .4-.3-5.7-8.6-5.9-9.9zM155.8 90.7l1-1.5 .9-1.6 .7-1.7 1-2.9 2.1-7.5 4.2-17 4.2-15.8 .9-2.9 .8-2.2 .7-1.7 1.2-2.1-.1 0-1 1.5-1.1 2.2-.9 2.2-1.1 3.5-4.5 15.7-4.3 18.2-1.7 6.4-.7 2.3-.6 1.7-.8 1.6-1 1.5zM73.9 106.2l0 .1 4.1-.6 3.6-.3 3 0 3.6 .2 4.1 .5 5.3 .8 4 1 3.4 1.1 2.7 1 2.2 1 2.6 1.3 4.1 2.4 2.4 1.8 7.4 6 3.4 2.6 6.2 3.8 .4-.7-2-1.3-6.7-5-7.9-6.5-1.9-1.4-4.1-2.7-2.7-1.5-2.7-1.3-3.4-1.4-3.5-1.1-4.2-1-3.6-.6-3.6-.3-3.1 .1-3.6 .3-3 .5zM123.4 105.6l.2-1.2 0-1.2-.1-1.8-.3-1.8-.8-2.3-2.9-6.5-1.3-3.4-.4-1.7-.4-1.8-.3-2.3-.1-2.4-.2-4.8 .1-5.4 .1-3.6 .4-5.3 .7-6.6 1.9-13 0-.1-2.3 11.8-.9 7.2-.5 5.4-.2 4.2 0 4.8 .1 4.8 .2 2.4 .2 2.4 .5 2.4 .5 1.8 1.1 2.8 3.1 6.5 1 2.8 .3 1.2 .3 1.7 0 1.8-.2 1.2zM130.5 110.8l.1 0-1.5-7.7-1.9-11.9-.6-4.2-.3-4.1-.2-5.4 0-6.1 1-22.8 0-2.5-.1-3-.3-2.4-.4-1.8-.7-2.3-.1 0 .6 2.4 .3 1.7 .2 2.4 .1 2.4-.2 4.8-.8 13.3-.3 6.6-.1 3.6 .1 6.1 .3 4.8 .7 5.4 2.5 13.7 .7 3.5zM133.4 110.7l.2-8.4 .5-10.3 1.7-25.2 .5-9.6 .3-7.3-.1-6-.3-3.7-.4-3.6-.5-3-.7-2.9-.8-2.9-.9-2.3-1.2-2.7-1.9-3.8 1.9 4.4 .9 2.2 .8 2.3 .8 2.9 .6 2.9 .5 3 .3 3 .2 3.6 0 5.4-.2 6.6-1.7 28.3-.4 9.6-.3 10.9 .1 6.6zM136.4 128.4l1.8 3.2 1 2.2 .7 2.4 .5 3 .5 7.3 .5 9.6 .1 6.6-.2 7.2-.9 0-.5-7.2-.4-14.4-.7-10.1-.4-2.9-.5-2.3-.9-2.2-1-2.1zM23.8 128.5l-.1 0 .2 .6 0 .6-.2 .5-.4 .4-4.1 3.6-3.4 2.7-1.2 1.5-.2 .5-.8 .9-.5 1.2 .1 0 .7-1 .8-.8 .3-.5 1.3-1.3 3.4-2.6 3.6-3.4 .7-1 .2-.7-.1-.6zM40.8 118.9l-.1 0-.1 .6-.1 .6-.7 .9-7.3 5.4-6.4 5.4-1.9 1.4 0 .1 1.1-.6 3-2 10.8-8.6 .9-.9 .4-.5 .3-.5 .1-.6zM149.5 119.6l.1 0 2.3-1.9 1.5-.9 1.6-.8 2.3-.8 2.3-.6 2.4-.2 2.4-.1 2.4 .2 2.3 .3 2.3 .5 2.4 .7 2.8 1 4.9 2.2 9 5 .1-.1-7.2-4.5-2.7-1.4-2.7-1.4-2.9-1.1-2.3-.8-3-.7-2.4-.4-3-.2-2.5 .1-2.4 .3-1.2 .3-2.3 .8-2.2 1-1.1 .7-1.4 1-.9 .9zM154.7 126.4l0 .1 3 .1 2.4 .2 2.4 .5 2.9 .7 5.1 1.8 10.1 4.1 4 1.5 4 1.2 3.6 .8 2.4 .3 3.7 .2 2.4-.2 2.5-.3 1.7-.4 1.8-.6 2.2-.9 0-.1-2.3 .8-2.3 .6-1.8 .3-1.8 .2-3.6 0-1.8-.1-2.4-.3-3.5-.8-4-1.3-3.4-1.2-10.1-4-2.9-1.1-2.9-.9-2.9-.7-3-.4-3.1-.2zM151 315.3l1.3 7.3 .7 3.6 1.3 5.4 .4-.1-2-10.3-1.3-6zM57.4 109.4l-.1 .1 .1 .5 0 .6-.3 .6-.7 .8-2.4 1.9-8 5.5-4.2 3.4-2.3 2-2.1 2.2-2 2.4-1.4 1.9-2.1 3-1.8 3.2-1.7 3.2-1.1 2.8-.7 2.4-.5 2.4 0 1.8 .3 2.4 .1 0-.2-2.4 .1-1.8 .5-2.3 .8-2.3 1.3-2.7 1.4-2.7 1.8-3.1 2-3 1.8-2.4 2-2.3 2.1-2.1 2.1-2.1 3.8-3 8.3-6.1 1.4-1.1 .9-.9 .7-1 .3-.5 0-.7zM167.8 369.5l.3 1.8 .8 3 .5 2.5 .2 3.6 .3 3.1-1 .2-.3-1.9-.8-3.6-.3-2.4-.1-1.9-.5-4.2zM155 134l13.6 10.1 4 2.7 4 2.6 4.2 2.5 4.4 2.2 4.4 2 3.9 1.5 4.7 1.5 4.7 1.1 4.7 .9 4.9 .5 4.2 .1 4.3-.3 3.5-.6 1.8-.4 1.7-.6 0-.1-2.3 .7-1.8 .3-3 .4-4.2 .1-4.2-.2-4.2-.4-4.7-.9-4.7-1.2-4.5-1.4-4-1.5-4.4-1.9-3.7-1.9-4.3-2.4-3.6-2.1-3.5-2.3-15.8-11.1zM163 375.9l-.4 0 .3 1.8 .3 2.4 .1 1.8 .5 3 .1 1.7 .5 3.6 .2 2.4 .5 4.2 .1 2.4 .3 1.8 .1 2.4 .2 1.8 .1 4.2 .3 1.7 0 33.7 0 1.2-.3 2.4 0 18 .1 4.8-.3 1.8 0 1.2 .4 0 0-1.1 .3-1.8 .2-4.9 0-18 .2-2.4 .1-1.2 0-33.7-.3-1.8 0-3.6-.4-2.4 0-2.4-.3-1.8-.1-2.4-.5-4.1-.2-2.5-.5-3.5-.1-1.8-.6-3-.1-1.8zM141.7 140.4l-.1 .1 .4 .5 .5 1 .3 1.2 .7 5.3 1.7 10.7 .5 2.4 .9 3.5 1.4 3.4 2 3.7 3 5.3 1.9 3.1 1.7 2.4 3.4 4.3 7.9 9.1 3.5 4.2 0-.1-2.5-3.4-8.4-10.2-3.7-4.7-1.6-2.5-1.9-3.1-4.6-8.4-1.4-3.3-.8-2.9-.9-4-2.6-14.9-.4-1.1-.5-1.1zM149.9 139.5l2.5 4.8 3.4 5.7 3.7 5.5 3.6 4.8 3.1 3.7 3.7 4 12.7 12.8 4.9 5.3 4.6 5.5 7.7 10 3.2 3.7 0-.1-3.3-4.2-7.2-9.7-4.5-5.6-5.3-5.8-13.5-13.7-3.6-4-3.1-3.7-3.3-4.3-3.1-4.4-2.5-4.1-3.6-6.3zM152.2 381.7l2.4 3.6 4.7 7.7 1 1.6 .5 .6 .9 .4 1-.2 3.2-2-.7-1-1.5 1-1.7 .8-5.3-7.5-4.1-5.3zM133.1 4.7l-1.3 .3-.5 .4-1 .8-3 3.8-3.7 3.9-.7 1.1-.5 1.1-.4 1.2-.2 1.2-.6 5.4-.2 1.7-.4 1.8-1.3 3.9-3.4 9-2.3 7.5-1 4.1-.7 4.2-.3 3.6-.4 6-.1 6.6-.4 10.2 .1 1.8 .2 1.3 .2 1.2 .4 1.1 1.4 2.8 1.6 2.5 4 5.3 1.3 2 .6 1.5 .1 1-.2 .4-.3 .2-.5 0-1-.3-6.4-3.3-2.2-1-2.3-.8-1.7-.6-2.4-.6-2.3-.4-2.4-.3-3.1-.3-3 .1-9.5 1.1-2.4 .1-3.6-.1-1.8 .1-1.9 .4-1.1 .4-1.1 .5-3.6 2.1-4.4 1.9-2.2 1.1-2 1.5-4 3.5-1.5 1.1-1.5 .9-11.8 5.9-8.9 5-2.1 1.1-3.8 1.7-2.1 1.4-1.4 1.2-2.4 2.7-1.3 1.2-1.4 1.1-3.4 2.4-1 .8-.7 1-4 5.3-1.6 2.6-.7 1.7-.6 1.7-.3 1.8-.1 1.3 .2 1.2 .3 1.3 .4 1.1 .8 1.7 1.6 2.5 5.5 8 1.1 1.5 1.4 1.4 1.1 .8 .6 .3 1.5 .3 .8 0 1.5-.5 .6-.3 1.1-.9 1.7-1.9 9.5-13.2 1.8-2.3 1.5-1.7 1.3-1.1 1.3-1.1 4.9-3.3 2.5-1.9 3.7-3.2 2.6-2.7 1.2-1.5 1.3-2.1 6.4-11.6 .9-1.4 1-1.2 .8-.8 .8-.6 1.9-1 1-.4 1.6-.5 2.2-.2 2.8 .1 6.6 .6 5.9 .8 3.4 .6 3.4 1 4.4 1.6 3.8 1.6 3.8 1.9 3.6 2.1 2.9 1.9 2.4 1.7 1.7 1.6 2.7 3.1 4.8 6.1 1.3 2 1 2.1 .6 2.3 2 10 .6 2.4 .8 2.8 .3 1.7 .1 1.8-.5 5.3-.2 3.1 0 4.2 .2 3.6 1.2 14.3 2.8 35.4 1 11.3 1.8 14.3 2.4 16 1.8 9.5 2.1 8.8 2.9 10.4 2 7.5 .6 3.5 0 1.1-.1 .4-.2 .2-.4 0-.5-.3-1.3-1.1-5.5-5.5-2.7-2.4-2-1.5-1.2-.6-.9 .2 0 1 1.2 2.2 5.9 9 5.3 8.7 4.5 7.1 1.5 2.6 .9 2.2 .6 1.6 .7 2.9 1.9 9.4 2.4 12.4 1.4 8.3 .3 2.3 0 1.2-.2 .9-.3 .1-.4-.1-.8-.6-1.2-1.3-8.8-11.4-9.8-14.3-2.2-2.9-2.6-3.3-4.6-5.6-4.5-4.8-1.7-1.8-1.4-1.2-.6-.3-.8-.2-.6 .6 .1 .8 .5 1.8 1.2 2.8 2.1 4.9 2.8 6 6.4 12.9 3 5.3 2.9 4.6 2.5 3.4 5.2 6.6 1.7 2.4 .8 1.5 .1 .5 0 .4-.2 .3-.9 .4-4.2 .5-2.4 .5-19.8 4.8-2.9 .9-2.2 1-2.2 1-2.6 1.6-2.9 2.2-2.2 2.1-1.9 2.4-1.6 2.6-1.2 2.8-.5 1.7-.3 1.2-.3 3 0 3.1 .3 2.4 .6 3 .9 2.9 1.1 2.8 1.5 2.7 1.3 2 1.8 2.5 2 2.2 2.7 2.5 2.9 2.3 2.4 1.8 8.9 6.1 2.8 2.2 2.7 2.3 4.4 4.1 5.9 5.9 3.3 3.4 5.2 5.9 1.3 1.3 1.4 1.2 1.6 1.1 1.7 .9 1.3 .3 3.5 .3 .7 .4 .4 .8 .3 1.1 .1 1.7 .2 6.6 0 3.6-.3 5.4 0 6-1.1 26.4-2.8 62.9-.3 8.4-.4 17.4 0 1.2 .1 0 .1-2.4 1-19.8 1.2-28.1 1.5-31.8 1-24 .3-10.2 .1-6 .3-6 .2-8.4 0-2.4-.2-2-.3-.6-.4-.7-.5-.5-.8-.4-.6-.1-2.5-.3-1-.2-1-.3-1-.5-1.9-1.4-2.5-2.4-6.1-6.6-5.1-5.1-5.1-5.1-3.6-3.3-2.8-2.3-2.9-2.2-8.4-5.8-2.9-2.1-2.3-1.8-2.2-2-2-2.1-1.8-2.4-1.3-1.9-1.4-2.6-1.2-2.8-.7-2.2-.6-2.9-.3-2.4 0-2.9 .3-3 .8-2.8 1.1-2.7 1.6-2.5 1.8-2.3 2.2-2.1 2.8-2.1 2-1.2 2.1-1.2 2.2-.9 2.8-1 3.5-.9 9.3-2.2 7.6-1.8 2.3-.5 4.2-.4 .7-.2 .6-.4 .5-.6 0-.8-.1-.7-.5-1.1-.7-1.1-1.7-2.5-5.2-6.6-2.1-2.9-2.9-4.5-2.7-4.6-5.2-10.2-4.4-9.2-3.1-7.1-.5-1.7-.3-1 .1-.1 1.7 1.2 2.9 2.9 4 4.5 4.2 5.1 4.3 5.7 7.4 10.9 2.8 4 2.5 3.3 6.4 8 .8 .9 1 .9 .5 .3 .8 .2 .8-.4 .3-.7 .1-.7 0-1.2-.3-1.8-1.4-8.3-4.5-23-.6-2.4-.6-1.7-.9-2.2-1.8-3.2-4.1-6.6-5-8.3-6.2-9.5-1.3-2.2 2.4 1.6 2.8 2.3 2.2 2.1 3.3 3.4 1.9 1.6 .6 .3 .8 .1 .6-.5 .3-.7 0-.6-.2-1.9-1.1-4.7-4.3-15.6-1.3-5.2-.9-4.1-1.8-9.5-2.4-16-1.6-13.7-1.1-11.3-2.8-35.3-1.2-14.4-.2-3.5 0-4.2 .2-3 .5-5.4 0-1.8-.4-1.9-1.4-5.2-2-10-.6-2.3-.4-1.2-.5-1.1-1.3-2.1-5-6.8-2.3-2.8-2.2-2.2-2.4-1.9-3.5-2.4-3.2-1.8-3.7-2-3.9-1.8-4-1.5-3.5-1.1-3.7-.8-5.9-.8-6.6-.7-3.2-.2-2.6 .4-1.9 .5-1.2 .4-1.2 .6-1.1 .6-1.1 .9-1 .9-.8 1-1.1 1.6-6.4 11.6-1.2 2-1.4 1.8-2.4 2.4-3.5 3.1-2.3 1.8-5.1 3.3-1.4 1.2-1.9 1.8-1.6 1.8-2.2 3-8.9 12.7-1.1 1.3-1.1 .9-.8 .3-.4 .1-.5 0-.9-.3-1.3-.8-.8-.8-1.2-1.3-4.7-6.1-2.7-4-.8-1.5-.5-1.1-.3-1.1-.1-1.1 0-1.2 .3-1.7 .6-1.7 .7-1.6 1.5-2.5 3.9-5.3 .8-.9 .8-.8 3.4-2.3 1.5-1.2 1.3-1.2 2.4-2.7 1.3-1.2 1-.7 1-.5 3.8-1.8 2.2-1.1 8.8-5 11.9-5.9 1.5-.9 1.5-1.1 4.1-3.6 1.9-1.4 2-1.1 2.8-1.1 1.7-.7 3.1-1.9 1.6-.8 1.6-.5 1.7-.3 5.4 .1 1.8-.1 7.8-1 2.3-.2 2.4 0 2.4 .2 4.1 .6 4.1 1 2.2 .7 2.8 1.2 6.9 3.6 1.3 .4 .7-.1 .7-.4 .3-.7 .1-.7-.3-1.3-.5-1.1-.6-1.1-1-1.5-4.6-6.3-1.3-2-.7-1.6-.6-1.6-.2-1.2-.1-1.7 0-1.8 .6-19.2 .4-4.7 .7-4.8 .7-3.5 2.3-7.4 3.9-10.7 1.1-3.5 .7-3.5 .6-5.4 .2-1.2 .3-1 .5-1.1 1.1-1.4 2.9-3 2.9-3.8 .8-.8 1-.6 .4-.2 1.1-.1 1.1 .2 1.6 .6 2.6 1.4 2.5 1.6 1.9 1.5 1.2 1.3 1.5 1.8 5.1 7.4 1.1 1.5 1.7 1.7 .5-.6-.8-.8-1.2-1.3-3.7-5.5-2.4-3.4-1.2-1.4-1.3-1.3-1.4-1.1-1.5-1.1-3.7-2.1-2.3-.9-1.2-.3zM177.9 13.7l1.8 .2 1.9 .5 1.7 .7 1.1 .8 .5 .5 .4 .6 .3 .7 .2 1.4-.1 1.4-.3 1.2-.5 1.8-2.8 6.7-3 7.8-5.1 15.3-2.9 7.9-4.5 15.5-2.2 6.9-.8 2.8-.4 1.6-.1 1.1 .1 1 .1 .5 .5 .8 .8 .6 1 .4 1.1 .3 2.4 .3 6 .5 7.1 .9 1.8 .4 1.7 .8 3.7 2.1 3.3 1.5 .5 .3 .5 .5 .4 .6 .2 .6 .9 2.9 .5 .9 1.2 1.2 3.2 2.8 2 2.3 1.7 2.5 3.2 6.5 2 3 7.1 9.6 13.3 17 2.8 4 1.5 2.7 1.1 2.9 .6 3.1 .2 1.2 0 1.9-.1 1.9-.3 2.4-2 8.9-.8 2.4-.8 1.8-1.4 2.1-3.5 4.9-1.6 2-1 .9-1 .8-3.6 2.2-.8 .6-.7 .8-1.2 1.8-2.8 5.3-1.5 2.7-1.7 2.6-1.5 2-2.6 2.7-3.7 3.2-4.3 3.3-10.7 7.7-1.6 1.1-1.7 .9-1.9 .7-1.4 .2-1.3 0-1.9-.3-1.9-.5-1.2-.5-1.2-.7-.5-.5-.5-.5-.3-.7-.3-.7-.1-1.4 .4-1.9 .6-1.7 1.8-4.4 .9-2.8 .1-1.8-.1-1-.3-1.1-.6-1-.7-.8-1.2-1.3-5.7-4.4-2.3-2-7.5-7.7-2.5-2.7-1.6-1.8-1.5-1.9-2.4-3.5-2-3.7-2.8-6-1.2-2-1.1-1.1-.8-.4-.3 .1-.3 .7-.1 .4-.4 6.5-1.2 12.5-.1 4.8 0 4.7 .7 10.2 1.9 23.9 1.1 10.1 1.5 11.9 2 13 1.2 6.5 1.3 6.5 1.3 5.8 4.9 17.3 1.4 5.9 1.9 8.8 6.7 32.9 2.1 11.8 .4 1.7 .4 .8 .3 .2 .3 0 .3-.2 1.1-1.2 .8-1.5 2.5-5.5 1.5-3.9 1.1-3.4 1.3-4 1.3-5.2 1.2-5.3 1.2-7 2.1-13.7 .7-3.5 .7-3.6 1.2-4.6 1.9-6.4 .6-1.2 .6-.7 1.2 .1 .4 .9 .5 2.5 .5 6.6 .5 10.2 0 7.9-.1 4.2-.4 4.3-.6 4.2-.9 4.7-1.1 4.8-1.6 5.8-1.5 4.6-2.3 6.3-2.1 5-3.1 6.5-2.6 4.9-1 1.6-.8 1-2.1 2.1-.3 .7-.2 .9 0 2.3 1.5 16.7 .5 10.3 0 28.2-.3 10.8 0 25.8-.3 7.2 0 9.6-.3 6.6-.1 6-1 25.8-1.8 42.6-.6 15-.4 7.8-.7 6.5-.8 9.6-.1 0 .1-5.4-.2-7.2-.1-8.4 1.3-34.8 1.8-42.6 .7-20.3 .1-10.8 .3-8.4 0-25.8 .4-9 0-26.4-.1-4.8-.3-7.2-.4-4.7-.5-5.4-.9-7.8 0-1.9 .2-1.5 .3-.7 .4-.7 2.4-2.6 1.7-3 3.2-6.4 3-6.5 2.1-5.5 2-5.6 1.7-5.7 1.3-5.2 1-4.6 .7-4.2 .5-4.1 .2-3.5 .1-10.7-.4-15-.3-3.1 .2 0-.9 1.8-1.2 3.3-1.1 3.4-1 4.1-1.3 6.4-2.1 13.7-1.4 7.7-1.1 5.3-.8 2.9-2.1 6.9-1.6 4.5-2 5.1-1.2 2.7-1 1.7-.9 1-.6 .3-.9 .1-.8-.5-.4-.6-.6-1.2-.6-2.4-6.9-33.5-2.1-10.6-2-9.3-1.4-5.8-4.7-16.8-1.5-6.5-1.1-5.3-1.1-5.9-1.9-11.9-.8-5.3-1.6-13.1-.5-4.8-2.1-25.2-.7-10.2-.1-5.4 .1-4.9 .4-4.2 1.3-13.2 .3-1.3 .4-.7 .5-.7 1-.4 .9 0 .8 .3 1.1 1 .8 1 .9 1.7 2.3 5.6 1.2 2.6 1.9 3.1 2.1 2.8 3.6 4 8.8 8.9 2.2 2 5.6 4.6 1.4 1.2 .8 1 .6 1.1 .5 1.2 .2 1.3 0 1.3-.2 1.2-.4 1.8-2 5.1-.5 1.6-.3 1.7 0 1.1 .1 .5 .2 .4 .6 .7 1.4 .7 1 .3 1.7 .3 2.2 .1 1-.1 1.5-.5 1.4-.8 1.4-1 4.8-3.6 6.8-4.9 3.8-2.9 3.6-3 2.3-2.5 1.4-1.8 1.6-2.5 1.7-3 2.6-4.8 1.4-2.2 .9-1 1.1-.9 3.6-2.2 1.6-1.4 .8-.8 4.5-6.2 .9-1.4 .7-1.5 .6-1.6 2-8.1 .7-3.4 .3-2.8-.2-2.9-.5-2.8-1.1-2.7-1.7-3.1-1.6-2.4-2.2-2.9-12.4-16.2-6.2-8.2-1-1.5-.9-1.6-3-5.9-1.6-2.4-1.9-2.2-3.2-2.8-1.2-1.3-.4-.6-.5-1.2-.8-2.8-.7-.8-.9-.6-3.3-1.5-3-1.9-1.6-.7-1.7-.4-7.1-.9-2.4-.2-4.8-.1-2.5-.4-1.2-.4-1.2-.7-.5-.6-.7-1.2-.2-1.4 0-1.3 .2-1.9 .5-2.4 .9-3.6 5.5-19 1-2.9 2-5.6 4.2-12.5 1.8-5.2 2.5-6.1 2.9-6 .6-1.5 .5-1.6 .1-1-.2-.9-.6-.8-1.2-1-1.6-.7-1.6-.5-1.2-.1-1.1 0-1.1 .1-2.2 .8-2.5 1.5-2.9 2.2-5.5 4.7-1.5 1-1.1 .6-.5 .3-1.3 .2-1.3-.1-1.2-.5-1.5-1 .4-.6 1.4 1 1.1 .4 .5 .1 1.1-.1 1.1-.3 1-.5 .9-.7 6.9-5.8 1.9-1.5 1.6-1 1.6-.8 1.2-.5 1.8-.4zM161.9 458.5l-.1-3-.3-3.6-.7-5.3-.9-5.4-.9-4.7-1.1-4.7-1.2-4.6-1.1-4.1-2.2-6.3-2.3-5.5-2.4-4.9-5.2-10.1-2.3-4.9-.1 .1 2.1 4.9 5.3 10.8 2.2 4.9 2.2 5.6 1.9 5.6 1.2 4.1 1.1 4 2.1 9.4 1.8 10 .5 4.1 .3 3.6zM152.4 461.9l-8.9-11.5-2.3-2.8-2.5-2.7-3.2-2.9-2.9-2.2-2.6-1.7-2.7-1.3-.1 .1 2.7 1.5 2.4 1.8 2.4 1.9 2.6 2.5 2.1 2.1 2.4 2.8 8.5 10.2 2 2.3zM156.8 459.2l-1.9-5.2-2.1-5-2-4.4-2.3-4.3-2.2-3.6-2.4-3.5-2.7-3.3-2.5-2.7-3.2-2.8-3-2.2-3.1-1.9-3.8-2-4-1.5-3.5-1-3.5-.7-3.7-.3 4.2 .6 3.5 .9 3.4 1.2 3.4 1.4 3.2 1.6 3 1.9 2.9 2.2 3.2 2.8 2.5 2.5 2.3 2.8 2.5 3.4 2.3 3.5 2.1 3.7 2.2 4.3 2.5 5.5 2.6 6.1z" style="fill: #1A1430"></path></g></svg></span></button>
-</div>
-</div>
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-text">
+      <span class="eyebrow reveal">About</span>
+      <h2 class="reveal d1">Lifelong learning, as <em>practice</em> and as perspective.</h2>
+      <p class="verbs reveal d2" aria-label="I listen, pattern, reframe, and guide."><span aria-hidden="true">I</span> <span class="v" aria-hidden="true">listen,</span> <span class="v" aria-hidden="true">pattern,</span> <span class="v" aria-hidden="true">reframe,</span> <span class="v" aria-hidden="true">and guide.</span></p>
+      <p class="reveal d2">I'm a <strong>Learning Experience Designer (LXD)</strong> and <strong>independent researcher</strong> working where adult education meets technology: digital and AI literacy, and science and health communication.</p>
+      <p class="reveal d2">I hold an <strong>MSc in Digital Health</strong> (Tallinn University of Technology) and an <strong>MSc in Education, Learning and Digitalization</strong> (Jönköping University), and I'm a certified adult educator (EQF Level 5). I'm currently studying for a <strong>BA in Chinese</strong> at Dalarna University, because I try to practise what I research. This semester I also volunteer as an online mentor with <strong>Paper Airplanes</strong>, supporting learners affected by conflict.</p>
+      <p class="reveal d3">Before research, I spent over five years coordinating container-shipping operations across Europe and West Africa. It taught me that most problems are communication problems, and that a clear procedure is a gift to the next person.</p>
+    </div>
+    <div class="motto reveal d2">
+      <picture>
+        <source srcset="assets/ep-logo-still.png" media="(prefers-reduced-motion: reduce)">
+        <img src="assets/ep-logo.webp" alt="Animated ep logo: Eruditio et Potentia" width="500" height="500" loading="lazy" decoding="async">
+      </picture>
+      <div class="latin">Eruditio et Potentia</div>
+      <div class="tr">Learning and capability: knowledge that lets people act.</div>
+    </div>
+  </div>
 </section>
 
-<section class="section paper about" id="about" aria-labelledby="about-title">
-<div class="wrap">
-<div class="portrait">
-<div class="portrait-art await">
-<button class="replay portrait-iris" type="button" data-replay aria-label="Replay the iris drawing"><span class="ir-a" data-anim="ir-a ir-b" style="display:block"><svg viewBox="0 0 239.66 622.51" aria-hidden="true" focusable="false" style="display: block; width: 100%; height: auto; overflow: visible"><g transform="translate(0.0 0.0) scale(1.0000)"><mask id="ab-m" maskUnits="userSpaceOnUse" x="-12" y="-12" width="264" height="647"><path class="irv pen" pathLength="1" d="M154.3 24.1l-.9-.8-1.2-1.4-5.4-7.9-1.5-1.8-1.2-1.4-1.9-1.5-2.5-1.7-2.6-1.5-2.2-.9-1.2-.2-1.1 .1-.6 .3-1 .6-.8 .9-2.6 3.3-3.7 4-.7 .9-.5 1.1-.3 1.2-.3 1.2-.5 5.3-.3 1.8-.4 1.7-1.1 3.5-3.9 10.7-2.3 7.4-.8 3.6-.7 4.7-.3 4.8-.7 19.8 0 1.8 .2 1.8 .3 1.1 .6 1.7 .8 1.6 1.3 2.1 4.3 5.7 1.4 2 .5 1.1 .4 1.1 .1 .6 0 .6-.3 .6-.5 .3-.6 0-1.2-.4-6.9-3.5-2.2-1-2.3-.8-1.7-.5-2.3-.5-4.2-.7-3-.2-3 0-9.5 1.2-2.4 0-3.6-.1-1.8 .1-1.7 .4-1.2 .4-1.1 .5-3.6 2.1-4.4 1.9-2.1 1.1-2 1.4-4 3.6-1.5 1.1-1.5 .9-11.8 5.9-8.9 5-2.1 1.1-3.9 1.8-1 .6-1 .6-1.3 1.3-2.4 2.6-1.3 1.3-1.5 1.1-3.4 2.3-.9 .9-.7 .9-4 5.3-1.5 2.6-.8 1.6-.5 1.7-.4 1.8 0 1.2 .2 1.2 .2 1.1 .5 1.1 .8 1.6 1.3 2.1 5.2 7.3 1.5 1.9 1.7 1.7 1 .6 .6 .3 .5 .1 1.2 .1 1.2-.4 1.4-1.1 1.6-1.8 9-12.8 1.8-2.3 1.6-1.9 1.7-1.6 1.4-1.1 5.5-3.7 2.4-1.8 3.6-3.2 2-2.2 1.5-1.9 1.2-2.1 6.4-11.5 1-1.5 .8-.9 .8-.9 1-.7 1-.6 1.1-.5 1.1-.4 1.8-.5 2.4-.3 3 .1 6.5 .7 6 .8 3.5 .7 3.5 1 4.4 1.7 3.9 1.8 3.7 1.9 3.6 2.1 3 2 2.4 1.9 1.7 1.6 2.4 2.8 5 6.7 1.3 2 1 2.2 .5 2.3 2 10 1.5 5.2 .3 1.8 0 1.8-.5 5.4-.1 3 0 4.2 .1 3.6 1.3 14.3 2.7 35.3 1.1 11.4 1.6 13.7 .8 5.3 1.7 10.7 1.9 10 2 8.8 3 10.4 1.9 7.5 .7 3.6 0 1.2-.2 .5-.4 .4-.6-.1-1-.6-1.3-1.3-3.8-3.8-3.1-2.8-1.9-1.5-1.5-1-.5-.3-.6 0 .1 .6 .9 1.6 6.2 9.6 5.3 8.7 4.7 7.6 1.2 2.1 1 2.2 .5 1.7 .6 2.4 2 10 2.4 12.3 1.5 8.3 .3 2.4 0 1.2-.1 .6-.2 .5-.5 .3-.6-.1-.5-.3-.9-.8-.8-.9-8.9-11.4-9.8-14.4-2.1-2.9-2.6-3.3-4.6-5.5-4-4.5-3.1-2.9-.9-.7-.6-.2-.3 .4 .2 1.2 .8 2.3 1.7 3.8 4.8 10.4 5.9 11.8 2.7 4.7 2.9 4.5 2.8 3.9 5.2 6.6 1.4 2 .8 1.6 .1 .5 0 .6-.4 .5-.5 .3-.5 .2-4.2 .5-2.4 .4-7.6 1.9-8.7 2-3.5 .9-2.8 1-2.3 .9-2.1 1.1-2.6 1.5-2.9 2.1-2.1 2.1-1.9 2.4-1.6 2.5-1.2 2.8-.7 2.9-.4 2.9 .1 3 .2 2.4 .6 3 1 2.8 1.1 2.8 1.5 2.6 1.3 2 1.9 2.4 2 2.2 2.2 2 2.8 2.2 2.5 1.8 8.8 6.1 2.9 2.2 2.3 2 4 3.6 5.9 5.9 4.2 4.4 5.7 6.2 2.6 2.4 1.5 1 1.6 .8 1.7 .4 2.4 .2 .6 .1 .6 .3 .4 .3 .3 .5 .2 .6 .3 1.2 0 1.2 .1 7.2-.4 15.6-1.4 33.6-2.1 46.7-1.1 25.8-.3 9.6" style="animation-delay: 0.00s; animation-duration: 5.00s"></path><path class="irv pen" pathLength="1" d="M154.3 24.1l1.5 1 1.1 .5 1.2 .1 .6-.1 1.1-.4 1-.6 1.5-1 5.5-4.7 2.8-2.2 1.6-.9 1-.6 1.1-.5 1.2-.3 1.1-.2 1.2-.1 1.2 .1 1.8 .5 1.6 .7 1.1 .6 .8 .8 .3 .6 .2 .5 .2 1.2-.2 1.2-.3 1.1-.8 2.3-2.7 6-2.7 6.7-1.9 5.7-3.6 10.8-2.3 6.2-1.1 3.4-5.7 19.6-.8 2.9-.5 3-.1 1.2 .2 1.1 .5 1.1 .8 .8 1.1 .6 1.1 .3 2.4 .3 6.6 .4 7.2 1 1.7 .4 1.7 .7 3 1.9 3.3 1.4 1 .7 .8 .9 .8 2.9 .5 1.1 .3 .5 1.3 1.3 3.1 2.7 2 2.3 1.1 1.5 .9 1.5 2.9 5.9 2 3 6.8 9.1 12.5 16.2 3.1 4.4 1.5 2.6 1.2 2.8 .7 2.9 .3 3-.2 2.4-.4 2.9-2.1 8.8-.7 2.3-.5 1.1-.9 1.5-4.9 6.8-1.2 1.3-1 .8-4.1 2.5-.9 .8-.8 .9-1.3 2-3.1 5.8-2.5 4.1-2.2 2.9-1.2 1.3-1.3 1.3-2.7 2.3-3.4 2.6-13.1 9.5-1.5 .9-1.1 .6-1.1 .4-1.2 .2-1.2 0-1.8-.2-1.7-.4-1.2-.4-1-.6-.5-.3-.4-.5-.5-1.1-.1-1.1 .2-1.8 .6-1.7 2-5.1 .5-1.7 .2-1.2 .1-1.8-.3-1.1-.4-1.1-.7-1-.8-1-1.3-1.2-5.6-4.5-2.2-2-8.4-8.5-3.2-3.6-2.2-2.9-2-3-1.7-3.2-2.6-6-.9-1.6-.8-.9-.9-.7-.6-.3-.6 0-.5 .2-.4 .5-.2 .6-.2 1.1-.5 6-.8 7.8-.4 4.8-.1 4.8 .1 4.8 .7 10.2 2 24.5 1.2 10.7 1.6 11.9 2.1 13.1 1 5.8 1.2 5.9 1.6 6.4 4.7 16.8 1.4 5.8 1.9 8.9 1.8 9.4 4.8 23.5 2.3 11.8 .3 1.1 .5 1.1 .3 .5 .5 .4 .6-.1 .5-.3 .5-.4 .7-.9 1.1-2.2 1.7-3.8 1.5-3.9 1.4-4 1.2-4 1.6-5.8 1.1-5.3 1.2-7.1 2.1-13 .6-3.6 .8-3.5 1-4.1 1.3-4.6 1.1-2.8 .5-1.1 .3-.4 .6 0 .2 .6 .2 1.2 .2 2.4 .6 13.7 .1 7.8-.1 4.2-.3 3.6-.5 4.2-.8 4.7-1 4.7-1.5 5.8-1.6 5.2-2 5.6-2.3 5.6-3 6.6-3 5.8-1.5 2.6-2.5 2.6-.5 1.1-.2 1.2 0 1.8 1 9.5 .5 6.6 .6 11.4 0 28.2-.3 10.2 0 25.8-.3 7.2-.1 10.2-.2 6.6-.2 6-1 25.8-1.8 42.5-1.1 32.4-.4 6.6" style="animation-delay: 0.00s; animation-duration: 5.00s"></path><path class="irv" pathLength="1" d="M155.2 25.2l-2.3 24-1.7 21.6-.4 3.6-.6 3.5-.9 4.1-1.4 4.6-1.4 4-5.5 14-2 5.6-1.2 4.1-.9 3.5-.4 3-.2 3-.1 4.8" style="animation-delay: 0.23s; animation-duration: 0.74s"></path><path class="irv" pathLength="1" d="M136.3 110.6l1.4-6.4 4.8-19.4 .8-4.1 .7-4.1 .7-5.4 .6-6.6 1.8-28.3 .6-4.8 .9-3.5" style="animation-delay: 0.37s; animation-duration: 0.99s"></path><path class="irv" pathLength="1" d="M150.9 83l.5-.3 .7-1 .8-1.6 .7-2.9 .8-4.2 1.9-15.6 2.4-18.5 .4-4.2 .1-3.6" style="animation-delay: 0.75s; animation-duration: 0.62s"></path><path class="irv" pathLength="1" d="M153.1 72.3l.5-.3 .4-.5 .4-1.1 .2-1.2 3.8-30.6 .3-4.2 .1-3.7" style="animation-delay: 0.78s; animation-duration: 0.60s"></path><path class="irv" pathLength="1" d="M133.3 110.7l.1-9.1 .5-10.8 1.7-27 .4-8.5 .2-6 0-5.4-.3-3.6-.3-3.6-.5-3-.7-2.9-.8-2.9-.8-2.3-1-2.2-2-4.4" style="animation-delay: 1.00s; animation-duration: 1.09s"></path><path class="irv" pathLength="1" d="M130.6 110.8l-1.6-7-1.8-10.7-.8-5.4-.5-4.8-.2-5.4 0-6.7 .3-6.6 .8-13.2 .1-4.9-.1-3-.3-2.4-.3-1.8-.7-2.3" style="animation-delay: 1.18s; animation-duration: 0.88s"></path><path class="irv" pathLength="1" d="M123.3 105.6l.2-1.2 0-1.2-.1-1.8-.4-1.7-.8-2.3-3-6.5-1.3-3.4-.4-1.7-.5-2.4-.3-2.4-.1-2.4-.2-4.8 .1-4.8 .2-4.2 .4-5.4 .4-3.6 .5-3.5 2-11.9" style="animation-delay: 1.27s; animation-duration: 0.78s"></path><path class="irv" pathLength="1" d="M156.2 95.2l2 1.4 1.1 .5 .6 .1 1.8 .3 3.6 .1 2.3 .2 2.4 .4 2.3 .7 2.9 .9 5 1.9 1.7 .7 1.6 .9 1.4 1.1 1.8 1.6 5.2 5.8 1.6 1.9 1 1.5 .8 1.5 .7 1.7 1.1 2.8" style="animation-delay: 1.28s; animation-duration: 0.45s"></path><path class="irv" pathLength="1" d="M162.9 91.6l-4.9 2.6-3.6 2.2-3.5 2.4-10.4 7.4" style="animation-delay: 1.28s; animation-duration: 0.45s"></path><path class="irv" pathLength="1" d="M155.8 90.7l1-1.5 .8-1.7 1.2-3.4 2.1-7.5 4.6-18.8 3.8-14 1.1-3.4 1-2.9 1.1-2.1 .9-1.6" style="animation-delay: 1.28s; animation-duration: 0.70s"></path><path class="irv" pathLength="1" d="M120.5 103.9l4.3 6.7 5.9 9.9 5.5 8.1" style="animation-delay: 1.31s; animation-duration: 0.45s"></path><path class="irv" pathLength="1" d="M73.9 106.2l5.3-.8 3.6-.4 3-.2 3.6 .1 4.2 .4 4.1 .7 4.1 1 3.4 1.2 2.8 1 2.8 1.3 2.6 1.4 2.6 1.6 3.9 2.8 8.4 6.8 3.4 2.5 4.5 3" style="animation-delay: 1.52s; animation-duration: 0.48s"></path><path class="irv" pathLength="1" d="M23.8 128.5l.2 .6 0 .6-.2 .6-.3 .5-.9 .9-3.1 2.8-3.4 2.7-1.3 1.3-.2 .6-.9 .8-.6 1.1" style="animation-delay: 2.26s; animation-duration: 0.60s"></path><path class="irv" pathLength="1" d="M136.2 128.6l1.4 2.6 .9 2.2 .6 2.4 .5 2.9 .4 5.4 .4 7.2 .5 18.6" style="animation-delay: 2.26s; animation-duration: 0.45s"></path><path class="irv" pathLength="1" d="M40.7 118.9l0 .6-.1 .6-.3 .5-.9 .9-5.2 4.1-7.5 6-2.5 1.7" style="animation-delay: 2.27s; animation-duration: 0.60s"></path><path class="irv" pathLength="1" d="M149.6 119.6l1.7-1.6 1.5-1.1 2.2-1.1 2.2-.9 2.4-.6 2.4-.3 2.4 0 2.4 .1 2.4 .3 2.9 .7 2.3 .7 2.9 1.1 2.7 1.3 2.7 1.4 7.8 4.5" style="animation-delay: 2.37s; animation-duration: 0.60s"></path><path class="irv" pathLength="1" d="M154.7 126.5l2.4-.1 3 .2 2.4 .4 3 .8 2.9 .8 2.8 1.1 10.1 4 4 1.5 4 1.2 3.6 .8 2.4 .3 1.8 .1 1.8 0 2.4-.2 3.6-.6 1.7-.5 2.3-.8" style="animation-delay: 2.39s; animation-duration: 0.66s"></path><path class="irv" pathLength="1" d="M155 134l14.2 10.2 4.1 2.7 3.5 2.2 4.2 2.5 4.3 2.2 4.4 1.9 4 1.5 4.6 1.5 4.6 1.2 4.8 .9 4.8 .5 4.2 .2 4.2-.2 3.6-.6 1.8-.4 1.7-.6" style="animation-delay: 2.46s; animation-duration: 0.94s"></path><path class="irv" pathLength="1" d="M57.3 109.5l.2 .5 0 .6-.3 .6-.7 1-2.3 1.9-8.4 5.9-3.8 3-2.2 2.1-2.1 2.2-2 2.3-1.4 1.9-2.1 3-1.8 3.1-1.7 3.2-1.2 2.8-.7 2.3-.5 2.4-.1 1.8 .2 2.4" style="animation-delay: 2.53s; animation-duration: 0.65s"></path><path class="irv" pathLength="1" d="M150 139.5l2.5 4.7 3.1 5.2 3.4 5 3.6 4.7 3.1 3.7 3.7 4 13 13.3 5.3 5.8 3.9 4.6 8 10.6 3.4 4.1" style="animation-delay: 2.63s; animation-duration: 1.00s"></path><path class="irv" pathLength="1" d="M151.2 315.2l1.8 9.1 1.5 7.3" style="animation-delay: 2.72s; animation-duration: 0.35s"></path><path class="irv" pathLength="1" d="M141.6 140.5l.7 .9 .6 1.8 2.3 14.2 .9 4.7 .9 2.9 1.4 3.3 4.9 9 1.9 3.1 1.7 2.4 2.9 3.9 7.9 9.1 3.7 4.7" style="animation-delay: 2.81s; animation-duration: 0.81s"></path><path class="irv" pathLength="1" d="M167.3 369.6l.9 4.8 .4 3.7 .8 5.5" style="animation-delay: 2.89s; animation-duration: 0.35s"></path><path class="irv" pathLength="1" d="M162.8 375.9l.4 1.8 .3 2.3 .1 1.8 .5 3 .1 1.8 .7 4.2 0 1.8 .6 4.2 .1 2.4 .2 1.7 .1 2.4 .3 2.4 .1 3.6 .2 1.8 0 33.7 0 1.2-.2 1.2-.1 1.2 0 22.8-.3 1.8 0 1.2" style="animation-delay: 2.98s; animation-duration: 0.46s"></path><path class="irv" pathLength="1" d="M152.4 381.6l2.5 3.4 6.4 9.6 .5 .3 .6-.1 3.1-1.9" style="animation-delay: 3.33s; animation-duration: 0.35s"></path><path class="irv" pathLength="1" d="M161.9 458.5l-.2-3-.4-3.5-.8-5.4-.9-5.3-1-4.7-1-4.7-1.2-4.6-1.2-4.1-2.2-6.2-2.2-5.6-2.3-4.8-4.9-9.7-2.5-5.5" style="animation-delay: 4.27s; animation-duration: 0.83s"></path><path class="irv" pathLength="1" d="M156.8 459.2l-2-5.1-2.5-5.5-2.1-4.4-2.3-4.2-2.2-3.6-2.5-3.5-2.3-2.8-2.5-2.6-3.2-2.8-2.9-2.2-3-1.9-3.8-2-3.9-1.6-3.5-1-3.6-.8-3.6-.4" style="animation-delay: 4.49s; animation-duration: 0.80s"></path><path class="irv" pathLength="1" d="M152.4 461.9l-2.4-2.7-7.5-9.5-2.4-2.8-2.1-2.2-2.7-2.5-2.8-2.2-2.5-1.7-2.7-1.4" style="animation-delay: 4.66s; animation-duration: 0.60s"></path></mask><path mask="url(#ab-m)" d="M155.7 25.3l-.3 7.2-1.9 19.7-1.3 18-.6 4.9-.5 3.6-1 4.2-1.4 4.6-1.5 4-5.1 12.9-1.6 4.4-1.3 4-1 3.4-.7 3.5-.6 5.3-.2 3.6-1 0-.2-5.5 .1-2.4 .4-3.1 .8-3.6 1.3-4.1 1.9-5.7 5.8-14.5 1.4-4 1.2-3.9 .9-4 .6-3.6 .5-4.1 1.5-19.8 1.7-18 1.1-7.1zM136.4 110.7l1.3-5.9 5-19.3 1-4.7 .7-4.2 .8-6 .5-6.6 .6-8.4 1-19.9 .5-3.6 .3-1.7 .6-2.4-.1 0-.6 1.7-.4 1.8-.7 4.8-2.1 29.4-.6 6-.6 5.4-.7 4.1-.9 4.2-4.8 19.9-.9 5.3zM151 83.1l.4-.4 .8-.9 .8-1.7 1-3.5 .9-4.8 1.2-8.9 2.7-22.8 .4-5.4 0-3.6-.1 0-.1 3-.4 4.2-2.6 18.5-1.6 14.4-.4 3-.6 2.9-.7 2.9-.7 1.7-.7 .9-.4 .4zM153.1 72.4l.5-.4 .4-.4 .5-1.2 1.2-7.2 2-16.2 .8-7.2 .4-5.4-.1-3.7-.1 0-.1 3.1-.3 3.6-2.5 19.1-1.4 13.3-.3 1.1-.2 .6-.4 .4-.4 .4zM156 95.6l2 1.4 1.7 .9 1.3 .3 1.2 .1 3 .2 2.3 .2 3.5 .7 2.8 .8 5.6 2 2.2 .9 1.5 .8 1.4 1 1.7 1.5 5.5 5.6 1.6 1.8 .7 .9 1 1.5 1 2.2 1 2.8 .2 0-1.1-2.8-.9-2.2-.9-1.6-1.1-1.5-6.6-7.9-1.8-1.7-1.5-1.1-1.6-.9-2.9-1.2-5-1.9-3-.9-1.8-.4-2.5-.3-6.5-.2-1.6-.5-1.9-1.2zM162.6 91.1l.5 1-2.1 1.2-6.5 4.3-7.9 5.5-4.2 2.6-1.5 1-.7-.9 5.7-4.7 7.9-5.6 1.6-1 1.6-.9zM120.7 103.8l-.3 .2 4.7 7.8 4.7 7.9 2.3 3.6 3.9 5.4 .4-.3-5.7-8.6-5.9-9.9zM155.8 90.7l1-1.5 .9-1.6 .7-1.7 1-2.9 2.1-7.5 4.2-17 4.2-15.8 .9-2.9 .8-2.2 .7-1.7 1.2-2.1-.1 0-1 1.5-1.1 2.2-.9 2.2-1.1 3.5-4.5 15.7-4.3 18.2-1.7 6.4-.7 2.3-.6 1.7-.8 1.6-1 1.5zM73.9 106.2l0 .1 4.1-.6 3.6-.3 3 0 3.6 .2 4.1 .5 5.3 .8 4 1 3.4 1.1 2.7 1 2.2 1 2.6 1.3 4.1 2.4 2.4 1.8 7.4 6 3.4 2.6 6.2 3.8 .4-.7-2-1.3-6.7-5-7.9-6.5-1.9-1.4-4.1-2.7-2.7-1.5-2.7-1.3-3.4-1.4-3.5-1.1-4.2-1-3.6-.6-3.6-.3-3.1 .1-3.6 .3-3 .5zM123.4 105.6l.2-1.2 0-1.2-.1-1.8-.3-1.8-.8-2.3-2.9-6.5-1.3-3.4-.4-1.7-.4-1.8-.3-2.3-.1-2.4-.2-4.8 .1-5.4 .1-3.6 .4-5.3 .7-6.6 1.9-13 0-.1-2.3 11.8-.9 7.2-.5 5.4-.2 4.2 0 4.8 .1 4.8 .2 2.4 .2 2.4 .5 2.4 .5 1.8 1.1 2.8 3.1 6.5 1 2.8 .3 1.2 .3 1.7 0 1.8-.2 1.2zM130.5 110.8l.1 0-1.5-7.7-1.9-11.9-.6-4.2-.3-4.1-.2-5.4 0-6.1 1-22.8 0-2.5-.1-3-.3-2.4-.4-1.8-.7-2.3-.1 0 .6 2.4 .3 1.7 .2 2.4 .1 2.4-.2 4.8-.8 13.3-.3 6.6-.1 3.6 .1 6.1 .3 4.8 .7 5.4 2.5 13.7 .7 3.5zM133.4 110.7l.2-8.4 .5-10.3 1.7-25.2 .5-9.6 .3-7.3-.1-6-.3-3.7-.4-3.6-.5-3-.7-2.9-.8-2.9-.9-2.3-1.2-2.7-1.9-3.8 1.9 4.4 .9 2.2 .8 2.3 .8 2.9 .6 2.9 .5 3 .3 3 .2 3.6 0 5.4-.2 6.6-1.7 28.3-.4 9.6-.3 10.9 .1 6.6zM136.4 128.4l1.8 3.2 1 2.2 .7 2.4 .5 3 .5 7.3 .5 9.6 .1 6.6-.2 7.2-.9 0-.5-7.2-.4-14.4-.7-10.1-.4-2.9-.5-2.3-.9-2.2-1-2.1zM23.8 128.5l-.1 0 .2 .6 0 .6-.2 .5-.4 .4-4.1 3.6-3.4 2.7-1.2 1.5-.2 .5-.8 .9-.5 1.2 .1 0 .7-1 .8-.8 .3-.5 1.3-1.3 3.4-2.6 3.6-3.4 .7-1 .2-.7-.1-.6zM40.8 118.9l-.1 0-.1 .6-.1 .6-.7 .9-7.3 5.4-6.4 5.4-1.9 1.4 0 .1 1.1-.6 3-2 10.8-8.6 .9-.9 .4-.5 .3-.5 .1-.6zM149.5 119.6l.1 0 2.3-1.9 1.5-.9 1.6-.8 2.3-.8 2.3-.6 2.4-.2 2.4-.1 2.4 .2 2.3 .3 2.3 .5 2.4 .7 2.8 1 4.9 2.2 9 5 .1-.1-7.2-4.5-2.7-1.4-2.7-1.4-2.9-1.1-2.3-.8-3-.7-2.4-.4-3-.2-2.5 .1-2.4 .3-1.2 .3-2.3 .8-2.2 1-1.1 .7-1.4 1-.9 .9zM154.7 126.4l0 .1 3 .1 2.4 .2 2.4 .5 2.9 .7 5.1 1.8 10.1 4.1 4 1.5 4 1.2 3.6 .8 2.4 .3 3.7 .2 2.4-.2 2.5-.3 1.7-.4 1.8-.6 2.2-.9 0-.1-2.3 .8-2.3 .6-1.8 .3-1.8 .2-3.6 0-1.8-.1-2.4-.3-3.5-.8-4-1.3-3.4-1.2-10.1-4-2.9-1.1-2.9-.9-2.9-.7-3-.4-3.1-.2zM151 315.3l1.3 7.3 .7 3.6 1.3 5.4 .4-.1-2-10.3-1.3-6zM57.4 109.4l-.1 .1 .1 .5 0 .6-.3 .6-.7 .8-2.4 1.9-8 5.5-4.2 3.4-2.3 2-2.1 2.2-2 2.4-1.4 1.9-2.1 3-1.8 3.2-1.7 3.2-1.1 2.8-.7 2.4-.5 2.4 0 1.8 .3 2.4 .1 0-.2-2.4 .1-1.8 .5-2.3 .8-2.3 1.3-2.7 1.4-2.7 1.8-3.1 2-3 1.8-2.4 2-2.3 2.1-2.1 2.1-2.1 3.8-3 8.3-6.1 1.4-1.1 .9-.9 .7-1 .3-.5 0-.7zM167.8 369.5l.3 1.8 .8 3 .5 2.5 .2 3.6 .3 3.1-1 .2-.3-1.9-.8-3.6-.3-2.4-.1-1.9-.5-4.2zM155 134l13.6 10.1 4 2.7 4 2.6 4.2 2.5 4.4 2.2 4.4 2 3.9 1.5 4.7 1.5 4.7 1.1 4.7 .9 4.9 .5 4.2 .1 4.3-.3 3.5-.6 1.8-.4 1.7-.6 0-.1-2.3 .7-1.8 .3-3 .4-4.2 .1-4.2-.2-4.2-.4-4.7-.9-4.7-1.2-4.5-1.4-4-1.5-4.4-1.9-3.7-1.9-4.3-2.4-3.6-2.1-3.5-2.3-15.8-11.1zM163 375.9l-.4 0 .3 1.8 .3 2.4 .1 1.8 .5 3 .1 1.7 .5 3.6 .2 2.4 .5 4.2 .1 2.4 .3 1.8 .1 2.4 .2 1.8 .1 4.2 .3 1.7 0 33.7 0 1.2-.3 2.4 0 18 .1 4.8-.3 1.8 0 1.2 .4 0 0-1.1 .3-1.8 .2-4.9 0-18 .2-2.4 .1-1.2 0-33.7-.3-1.8 0-3.6-.4-2.4 0-2.4-.3-1.8-.1-2.4-.5-4.1-.2-2.5-.5-3.5-.1-1.8-.6-3-.1-1.8zM141.7 140.4l-.1 .1 .4 .5 .5 1 .3 1.2 .7 5.3 1.7 10.7 .5 2.4 .9 3.5 1.4 3.4 2 3.7 3 5.3 1.9 3.1 1.7 2.4 3.4 4.3 7.9 9.1 3.5 4.2 0-.1-2.5-3.4-8.4-10.2-3.7-4.7-1.6-2.5-1.9-3.1-4.6-8.4-1.4-3.3-.8-2.9-.9-4-2.6-14.9-.4-1.1-.5-1.1zM149.9 139.5l2.5 4.8 3.4 5.7 3.7 5.5 3.6 4.8 3.1 3.7 3.7 4 12.7 12.8 4.9 5.3 4.6 5.5 7.7 10 3.2 3.7 0-.1-3.3-4.2-7.2-9.7-4.5-5.6-5.3-5.8-13.5-13.7-3.6-4-3.1-3.7-3.3-4.3-3.1-4.4-2.5-4.1-3.6-6.3zM152.2 381.7l2.4 3.6 4.7 7.7 1 1.6 .5 .6 .9 .4 1-.2 3.2-2-.7-1-1.5 1-1.7 .8-5.3-7.5-4.1-5.3zM133.1 4.7l-1.3 .3-.5 .4-1 .8-3 3.8-3.7 3.9-.7 1.1-.5 1.1-.4 1.2-.2 1.2-.6 5.4-.2 1.7-.4 1.8-1.3 3.9-3.4 9-2.3 7.5-1 4.1-.7 4.2-.3 3.6-.4 6-.1 6.6-.4 10.2 .1 1.8 .2 1.3 .2 1.2 .4 1.1 1.4 2.8 1.6 2.5 4 5.3 1.3 2 .6 1.5 .1 1-.2 .4-.3 .2-.5 0-1-.3-6.4-3.3-2.2-1-2.3-.8-1.7-.6-2.4-.6-2.3-.4-2.4-.3-3.1-.3-3 .1-9.5 1.1-2.4 .1-3.6-.1-1.8 .1-1.9 .4-1.1 .4-1.1 .5-3.6 2.1-4.4 1.9-2.2 1.1-2 1.5-4 3.5-1.5 1.1-1.5 .9-11.8 5.9-8.9 5-2.1 1.1-3.8 1.7-2.1 1.4-1.4 1.2-2.4 2.7-1.3 1.2-1.4 1.1-3.4 2.4-1 .8-.7 1-4 5.3-1.6 2.6-.7 1.7-.6 1.7-.3 1.8-.1 1.3 .2 1.2 .3 1.3 .4 1.1 .8 1.7 1.6 2.5 5.5 8 1.1 1.5 1.4 1.4 1.1 .8 .6 .3 1.5 .3 .8 0 1.5-.5 .6-.3 1.1-.9 1.7-1.9 9.5-13.2 1.8-2.3 1.5-1.7 1.3-1.1 1.3-1.1 4.9-3.3 2.5-1.9 3.7-3.2 2.6-2.7 1.2-1.5 1.3-2.1 6.4-11.6 .9-1.4 1-1.2 .8-.8 .8-.6 1.9-1 1-.4 1.6-.5 2.2-.2 2.8 .1 6.6 .6 5.9 .8 3.4 .6 3.4 1 4.4 1.6 3.8 1.6 3.8 1.9 3.6 2.1 2.9 1.9 2.4 1.7 1.7 1.6 2.7 3.1 4.8 6.1 1.3 2 1 2.1 .6 2.3 2 10 .6 2.4 .8 2.8 .3 1.7 .1 1.8-.5 5.3-.2 3.1 0 4.2 .2 3.6 1.2 14.3 2.8 35.4 1 11.3 1.8 14.3 2.4 16 1.8 9.5 2.1 8.8 2.9 10.4 2 7.5 .6 3.5 0 1.1-.1 .4-.2 .2-.4 0-.5-.3-1.3-1.1-5.5-5.5-2.7-2.4-2-1.5-1.2-.6-.9 .2 0 1 1.2 2.2 5.9 9 5.3 8.7 4.5 7.1 1.5 2.6 .9 2.2 .6 1.6 .7 2.9 1.9 9.4 2.4 12.4 1.4 8.3 .3 2.3 0 1.2-.2 .9-.3 .1-.4-.1-.8-.6-1.2-1.3-8.8-11.4-9.8-14.3-2.2-2.9-2.6-3.3-4.6-5.6-4.5-4.8-1.7-1.8-1.4-1.2-.6-.3-.8-.2-.6 .6 .1 .8 .5 1.8 1.2 2.8 2.1 4.9 2.8 6 6.4 12.9 3 5.3 2.9 4.6 2.5 3.4 5.2 6.6 1.7 2.4 .8 1.5 .1 .5 0 .4-.2 .3-.9 .4-4.2 .5-2.4 .5-19.8 4.8-2.9 .9-2.2 1-2.2 1-2.6 1.6-2.9 2.2-2.2 2.1-1.9 2.4-1.6 2.6-1.2 2.8-.5 1.7-.3 1.2-.3 3 0 3.1 .3 2.4 .6 3 .9 2.9 1.1 2.8 1.5 2.7 1.3 2 1.8 2.5 2 2.2 2.7 2.5 2.9 2.3 2.4 1.8 8.9 6.1 2.8 2.2 2.7 2.3 4.4 4.1 5.9 5.9 3.3 3.4 5.2 5.9 1.3 1.3 1.4 1.2 1.6 1.1 1.7 .9 1.3 .3 3.5 .3 .7 .4 .4 .8 .3 1.1 .1 1.7 .2 6.6 0 3.6-.3 5.4 0 6-1.1 26.4-2.8 62.9-.3 8.4-.4 17.4 0 1.2 .1 0 .1-2.4 1-19.8 1.2-28.1 1.5-31.8 1-24 .3-10.2 .1-6 .3-6 .2-8.4 0-2.4-.2-2-.3-.6-.4-.7-.5-.5-.8-.4-.6-.1-2.5-.3-1-.2-1-.3-1-.5-1.9-1.4-2.5-2.4-6.1-6.6-5.1-5.1-5.1-5.1-3.6-3.3-2.8-2.3-2.9-2.2-8.4-5.8-2.9-2.1-2.3-1.8-2.2-2-2-2.1-1.8-2.4-1.3-1.9-1.4-2.6-1.2-2.8-.7-2.2-.6-2.9-.3-2.4 0-2.9 .3-3 .8-2.8 1.1-2.7 1.6-2.5 1.8-2.3 2.2-2.1 2.8-2.1 2-1.2 2.1-1.2 2.2-.9 2.8-1 3.5-.9 9.3-2.2 7.6-1.8 2.3-.5 4.2-.4 .7-.2 .6-.4 .5-.6 0-.8-.1-.7-.5-1.1-.7-1.1-1.7-2.5-5.2-6.6-2.1-2.9-2.9-4.5-2.7-4.6-5.2-10.2-4.4-9.2-3.1-7.1-.5-1.7-.3-1 .1-.1 1.7 1.2 2.9 2.9 4 4.5 4.2 5.1 4.3 5.7 7.4 10.9 2.8 4 2.5 3.3 6.4 8 .8 .9 1 .9 .5 .3 .8 .2 .8-.4 .3-.7 .1-.7 0-1.2-.3-1.8-1.4-8.3-4.5-23-.6-2.4-.6-1.7-.9-2.2-1.8-3.2-4.1-6.6-5-8.3-6.2-9.5-1.3-2.2 2.4 1.6 2.8 2.3 2.2 2.1 3.3 3.4 1.9 1.6 .6 .3 .8 .1 .6-.5 .3-.7 0-.6-.2-1.9-1.1-4.7-4.3-15.6-1.3-5.2-.9-4.1-1.8-9.5-2.4-16-1.6-13.7-1.1-11.3-2.8-35.3-1.2-14.4-.2-3.5 0-4.2 .2-3 .5-5.4 0-1.8-.4-1.9-1.4-5.2-2-10-.6-2.3-.4-1.2-.5-1.1-1.3-2.1-5-6.8-2.3-2.8-2.2-2.2-2.4-1.9-3.5-2.4-3.2-1.8-3.7-2-3.9-1.8-4-1.5-3.5-1.1-3.7-.8-5.9-.8-6.6-.7-3.2-.2-2.6 .4-1.9 .5-1.2 .4-1.2 .6-1.1 .6-1.1 .9-1 .9-.8 1-1.1 1.6-6.4 11.6-1.2 2-1.4 1.8-2.4 2.4-3.5 3.1-2.3 1.8-5.1 3.3-1.4 1.2-1.9 1.8-1.6 1.8-2.2 3-8.9 12.7-1.1 1.3-1.1 .9-.8 .3-.4 .1-.5 0-.9-.3-1.3-.8-.8-.8-1.2-1.3-4.7-6.1-2.7-4-.8-1.5-.5-1.1-.3-1.1-.1-1.1 0-1.2 .3-1.7 .6-1.7 .7-1.6 1.5-2.5 3.9-5.3 .8-.9 .8-.8 3.4-2.3 1.5-1.2 1.3-1.2 2.4-2.7 1.3-1.2 1-.7 1-.5 3.8-1.8 2.2-1.1 8.8-5 11.9-5.9 1.5-.9 1.5-1.1 4.1-3.6 1.9-1.4 2-1.1 2.8-1.1 1.7-.7 3.1-1.9 1.6-.8 1.6-.5 1.7-.3 5.4 .1 1.8-.1 7.8-1 2.3-.2 2.4 0 2.4 .2 4.1 .6 4.1 1 2.2 .7 2.8 1.2 6.9 3.6 1.3 .4 .7-.1 .7-.4 .3-.7 .1-.7-.3-1.3-.5-1.1-.6-1.1-1-1.5-4.6-6.3-1.3-2-.7-1.6-.6-1.6-.2-1.2-.1-1.7 0-1.8 .6-19.2 .4-4.7 .7-4.8 .7-3.5 2.3-7.4 3.9-10.7 1.1-3.5 .7-3.5 .6-5.4 .2-1.2 .3-1 .5-1.1 1.1-1.4 2.9-3 2.9-3.8 .8-.8 1-.6 .4-.2 1.1-.1 1.1 .2 1.6 .6 2.6 1.4 2.5 1.6 1.9 1.5 1.2 1.3 1.5 1.8 5.1 7.4 1.1 1.5 1.7 1.7 .5-.6-.8-.8-1.2-1.3-3.7-5.5-2.4-3.4-1.2-1.4-1.3-1.3-1.4-1.1-1.5-1.1-3.7-2.1-2.3-.9-1.2-.3zM177.9 13.7l1.8 .2 1.9 .5 1.7 .7 1.1 .8 .5 .5 .4 .6 .3 .7 .2 1.4-.1 1.4-.3 1.2-.5 1.8-2.8 6.7-3 7.8-5.1 15.3-2.9 7.9-4.5 15.5-2.2 6.9-.8 2.8-.4 1.6-.1 1.1 .1 1 .1 .5 .5 .8 .8 .6 1 .4 1.1 .3 2.4 .3 6 .5 7.1 .9 1.8 .4 1.7 .8 3.7 2.1 3.3 1.5 .5 .3 .5 .5 .4 .6 .2 .6 .9 2.9 .5 .9 1.2 1.2 3.2 2.8 2 2.3 1.7 2.5 3.2 6.5 2 3 7.1 9.6 13.3 17 2.8 4 1.5 2.7 1.1 2.9 .6 3.1 .2 1.2 0 1.9-.1 1.9-.3 2.4-2 8.9-.8 2.4-.8 1.8-1.4 2.1-3.5 4.9-1.6 2-1 .9-1 .8-3.6 2.2-.8 .6-.7 .8-1.2 1.8-2.8 5.3-1.5 2.7-1.7 2.6-1.5 2-2.6 2.7-3.7 3.2-4.3 3.3-10.7 7.7-1.6 1.1-1.7 .9-1.9 .7-1.4 .2-1.3 0-1.9-.3-1.9-.5-1.2-.5-1.2-.7-.5-.5-.5-.5-.3-.7-.3-.7-.1-1.4 .4-1.9 .6-1.7 1.8-4.4 .9-2.8 .1-1.8-.1-1-.3-1.1-.6-1-.7-.8-1.2-1.3-5.7-4.4-2.3-2-7.5-7.7-2.5-2.7-1.6-1.8-1.5-1.9-2.4-3.5-2-3.7-2.8-6-1.2-2-1.1-1.1-.8-.4-.3 .1-.3 .7-.1 .4-.4 6.5-1.2 12.5-.1 4.8 0 4.7 .7 10.2 1.9 23.9 1.1 10.1 1.5 11.9 2 13 1.2 6.5 1.3 6.5 1.3 5.8 4.9 17.3 1.4 5.9 1.9 8.8 6.7 32.9 2.1 11.8 .4 1.7 .4 .8 .3 .2 .3 0 .3-.2 1.1-1.2 .8-1.5 2.5-5.5 1.5-3.9 1.1-3.4 1.3-4 1.3-5.2 1.2-5.3 1.2-7 2.1-13.7 .7-3.5 .7-3.6 1.2-4.6 1.9-6.4 .6-1.2 .6-.7 1.2 .1 .4 .9 .5 2.5 .5 6.6 .5 10.2 0 7.9-.1 4.2-.4 4.3-.6 4.2-.9 4.7-1.1 4.8-1.6 5.8-1.5 4.6-2.3 6.3-2.1 5-3.1 6.5-2.6 4.9-1 1.6-.8 1-2.1 2.1-.3 .7-.2 .9 0 2.3 1.5 16.7 .5 10.3 0 28.2-.3 10.8 0 25.8-.3 7.2 0 9.6-.3 6.6-.1 6-1 25.8-1.8 42.6-.6 15-.4 7.8-.7 6.5-.8 9.6-.1 0 .1-5.4-.2-7.2-.1-8.4 1.3-34.8 1.8-42.6 .7-20.3 .1-10.8 .3-8.4 0-25.8 .4-9 0-26.4-.1-4.8-.3-7.2-.4-4.7-.5-5.4-.9-7.8 0-1.9 .2-1.5 .3-.7 .4-.7 2.4-2.6 1.7-3 3.2-6.4 3-6.5 2.1-5.5 2-5.6 1.7-5.7 1.3-5.2 1-4.6 .7-4.2 .5-4.1 .2-3.5 .1-10.7-.4-15-.3-3.1 .2 0-.9 1.8-1.2 3.3-1.1 3.4-1 4.1-1.3 6.4-2.1 13.7-1.4 7.7-1.1 5.3-.8 2.9-2.1 6.9-1.6 4.5-2 5.1-1.2 2.7-1 1.7-.9 1-.6 .3-.9 .1-.8-.5-.4-.6-.6-1.2-.6-2.4-6.9-33.5-2.1-10.6-2-9.3-1.4-5.8-4.7-16.8-1.5-6.5-1.1-5.3-1.1-5.9-1.9-11.9-.8-5.3-1.6-13.1-.5-4.8-2.1-25.2-.7-10.2-.1-5.4 .1-4.9 .4-4.2 1.3-13.2 .3-1.3 .4-.7 .5-.7 1-.4 .9 0 .8 .3 1.1 1 .8 1 .9 1.7 2.3 5.6 1.2 2.6 1.9 3.1 2.1 2.8 3.6 4 8.8 8.9 2.2 2 5.6 4.6 1.4 1.2 .8 1 .6 1.1 .5 1.2 .2 1.3 0 1.3-.2 1.2-.4 1.8-2 5.1-.5 1.6-.3 1.7 0 1.1 .1 .5 .2 .4 .6 .7 1.4 .7 1 .3 1.7 .3 2.2 .1 1-.1 1.5-.5 1.4-.8 1.4-1 4.8-3.6 6.8-4.9 3.8-2.9 3.6-3 2.3-2.5 1.4-1.8 1.6-2.5 1.7-3 2.6-4.8 1.4-2.2 .9-1 1.1-.9 3.6-2.2 1.6-1.4 .8-.8 4.5-6.2 .9-1.4 .7-1.5 .6-1.6 2-8.1 .7-3.4 .3-2.8-.2-2.9-.5-2.8-1.1-2.7-1.7-3.1-1.6-2.4-2.2-2.9-12.4-16.2-6.2-8.2-1-1.5-.9-1.6-3-5.9-1.6-2.4-1.9-2.2-3.2-2.8-1.2-1.3-.4-.6-.5-1.2-.8-2.8-.7-.8-.9-.6-3.3-1.5-3-1.9-1.6-.7-1.7-.4-7.1-.9-2.4-.2-4.8-.1-2.5-.4-1.2-.4-1.2-.7-.5-.6-.7-1.2-.2-1.4 0-1.3 .2-1.9 .5-2.4 .9-3.6 5.5-19 1-2.9 2-5.6 4.2-12.5 1.8-5.2 2.5-6.1 2.9-6 .6-1.5 .5-1.6 .1-1-.2-.9-.6-.8-1.2-1-1.6-.7-1.6-.5-1.2-.1-1.1 0-1.1 .1-2.2 .8-2.5 1.5-2.9 2.2-5.5 4.7-1.5 1-1.1 .6-.5 .3-1.3 .2-1.3-.1-1.2-.5-1.5-1 .4-.6 1.4 1 1.1 .4 .5 .1 1.1-.1 1.1-.3 1-.5 .9-.7 6.9-5.8 1.9-1.5 1.6-1 1.6-.8 1.2-.5 1.8-.4zM161.9 458.5l-.1-3-.3-3.6-.7-5.3-.9-5.4-.9-4.7-1.1-4.7-1.2-4.6-1.1-4.1-2.2-6.3-2.3-5.5-2.4-4.9-5.2-10.1-2.3-4.9-.1 .1 2.1 4.9 5.3 10.8 2.2 4.9 2.2 5.6 1.9 5.6 1.2 4.1 1.1 4 2.1 9.4 1.8 10 .5 4.1 .3 3.6zM152.4 461.9l-8.9-11.5-2.3-2.8-2.5-2.7-3.2-2.9-2.9-2.2-2.6-1.7-2.7-1.3-.1 .1 2.7 1.5 2.4 1.8 2.4 1.9 2.6 2.5 2.1 2.1 2.4 2.8 8.5 10.2 2 2.3zM156.8 459.2l-1.9-5.2-2.1-5-2-4.4-2.3-4.3-2.2-3.6-2.4-3.5-2.7-3.3-2.5-2.7-3.2-2.8-3-2.2-3.1-1.9-3.8-2-4-1.5-3.5-1-3.5-.7-3.7-.3 4.2 .6 3.5 .9 3.4 1.2 3.4 1.4 3.2 1.6 3 1.9 2.9 2.2 3.2 2.8 2.5 2.5 2.3 2.8 2.5 3.4 2.3 3.5 2.1 3.7 2.2 4.3 2.5 5.5 2.6 6.1z" style="fill: #5D3380"></path></g></svg></span></button>
-<div class="ring ring-outer" aria-hidden="true"></div>
-<div class="ring ring-inner" aria-hidden="true"></div>
-<div class="photo-ring">
-<!-- Profile photo. To use the other photo, change the src to assets/profile-headshot.webp -->
-<img class="photo" src="assets/profile-photo.webp" alt="Elena Paspel" width="560" height="560" loading="lazy" decoding="async">
-</div>
-<div class="portrait-base" aria-hidden="true"></div>
-</div>
-<p class="motto"><span class="motto-latin" lang="la">Eruditio et Potentia</span><span class="motto-gloss">Learning and capability: knowledge that lets people act.</span></p>
-</div>
-<div class="about-text">
-<h2 class="headline" id="about-title">Lifelong learning, as practice and as perspective.</h2>
-<p class="standfirst">I listen, pattern, reframe, and guide.</p>
-<p class="measure">I’m a Learning Experience Designer (LXD) and independent researcher working where adult education meets technology: digital and AI literacy, and science and health communication.</p>
-<p class="measure">I hold an MSc in Digital Health (Tallinn University of Technology) and an MSc in Education, Learning and Digitalization (Jönköping University), and I’m a certified adult educator (EQF Level 5). I’m currently studying for a BA in Chinese at Dalarna University, because I try to practise what I research. I also volunteer as an online mentor with <a class="link pearl" href="https://www.paper-airplanes.org/" target="_blank" rel="noopener">Paper Airplanes</a>, supporting learners affected by conflict.</p>
-<p class="measure">Before research, I spent over five years coordinating container-shipping operations across Europe and West Africa. It taught me that most problems are communication problems, and that a clear procedure is a gift to the next person.</p>
-</div>
-</div>
+<!-- ================= MY WORK ================= -->
+<section id="research">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow reveal">My work</span>
+      <h2 class="reveal d1">What I <em>work on</em></h2>
+      <p class="lead reveal d2">Three connected threads, all asking the same question: how do adults build the competence and confidence to learn with technology, rather than just alongside it?</p>
+    </div>
+    <div class="focus-grid">
+      <article class="card reveal d1">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 7l9-4 9 4-9 4z"/><path d="M7 9v5c0 1.7 2.2 3 5 3s5-1.3 5-3V9"/><path d="M21 7v6"/></svg></div>
+        <h3>Evidence-informed adult pedagogy</h3>
+        <p>Andragogy, transformative and experiential learning, put to work in real workshops and courses.</p>
+      </article>
+      <article class="card reveal d2">
+        <div class="icon"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="15" r="3"/><path d="M10.5 10l4 3"/><path d="M4 20c0-2.5 1.8-4 4-4"/></svg></div>
+        <h3>Peer mentorship for digital competence</h3>
+        <p>How mentoring, human and AI-supported, builds lasting professional digital competence.</p>
+      </article>
+      <article class="card reveal d3">
+        <div class="icon"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></div>
+        <h3>Digital health communication</h3>
+        <p>Translating complex science for the public and studying how clinicians adopt digital tools.</p>
+      </article>
+    </div>
+
+  </div>
 </section>
 
-<section class="section paper" id="research" aria-labelledby="research-title">
-<div class="wrap">
-<div class="section-head">
-<h2 class="headline" id="research-title">What I work on</h2>
-<p class="lede">Three connected threads, all asking the same question: how do adults build the competence and confidence to learn with technology, rather than just alongside it?</p>
-<p class="meta areas">Research areas: evidence-informed adult education, peer mentorship, digital and AI literacy, digital health communication, and Socratic AI mentoring.</p>
-</div>
-<ul class="threads">
-<li><h3 class="title">Evidence-informed adult pedagogy</h3><p>Andragogy, transformative and experiential learning, put to work in real workshops and courses.</p></li>
-<li><h3 class="title">Peer mentorship for digital competence</h3><p>How mentoring, human and AI-supported, builds lasting professional digital competence.</p></li>
-<li><h3 class="title">Digital health communication</h3><p>Translating complex science for the public and studying how clinicians adopt digital tools.</p></li>
-</ul>
-</div>
+<!-- ================= FEATURED PROJECT ================= -->
+<section id="project">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow reveal">Featured project</span>
+      <h2 class="reveal d1">Personal AI <em>Mentor</em></h2>
+    </div>
+    <div class="project reveal">
+      <div>
+        <h3>A Socratically scaffolded mentor for postdigital lifelong learning</h3>
+        <div class="badge-row">
+          <span class="badge gold">Prototype v0.7</span>
+          <span class="badge">Formative desk testing</span>
+          <span class="badge sienna">Open · CC BY-SA 4.0 / MIT</span>
+          <a class="badge gold" href="https://doi.org/10.5281/zenodo.24280793" target="_blank" rel="noopener" title="Zenodo DOI for all versions; always resolves to the latest">DOI 10.5281/zenodo.24280793 ↗</a>
+        </div>
+        <p>Its purpose is to support the learner's own reflective inquiry into a real task or problem they choose.</p>
+        <p>Built from my peer-reviewed conceptual architecture, it integrates andragogy, transformative learning, Socratic questioning, experiential learning and social sustainability on a Deweyan pragmatist base.</p>
+        <p>The mentor never grades learners, and it knows when a question belongs with a person rather than a machine.</p>
+        <div class="components">
+          <div><span>01</span>Goal-oriented engagement</div>
+          <div><span>02</span>Socratic-Kolb process</div>
+          <div><span>03</span>Dialectic trace</div>
+          <div><span>04</span>Resilient continuity</div>
+          <div><span>05</span>Human bridge</div>
+          <div><span>06</span>Agentic constraints</div>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://github.com/elena-paspel/personal-ai-mentor" target="_blank" rel="noopener">View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+          <a class="btn btn-ghost" href="https://doi.org/10.4312/as/27789" target="_blank" rel="noopener">Read the article</a>
+        </div>
+      </div>
+      <svg class="cycle" viewBox="-10 -10 420 420" role="img" aria-label="Diagram: four mentor roles (Facilitator, Provocateur, Subject Expert, Coach) in a cycle around the dialectic trace">
+        <defs>
+          <linearGradient id="gRing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D4AF37"/><stop offset=".5" stop-color="#6F9BFF"/><stop offset="1" stop-color="#E97451"/></linearGradient>
+          <radialGradient id="gCore"><stop offset="0" stop-color="rgba(212,175,55,.28)"/><stop offset="1" stop-color="rgba(212,175,55,0)"/></radialGradient>
+        </defs>
+        <circle cx="200" cy="200" r="150" fill="none" stroke="rgba(245,245,220,.08)" stroke-width="1"/>
+        <circle cx="200" cy="200" r="150" fill="none" stroke="url(#gRing)" stroke-width="1.6" stroke-dasharray="6 10" opacity=".8">
+          <animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="60s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="200" cy="200" r="96" fill="url(#gCore)"/>
+        <circle cx="200" cy="200" r="64" fill="rgba(7,14,31,.7)" stroke="rgba(212,175,55,.45)"/>
+        <text class="centre" x="200" y="196" text-anchor="middle">dialectic</text>
+        <text class="centre" x="200" y="218" text-anchor="middle">trace</text>
+        <path id="orbit" d="M200,50 a150,150 0 1,1 -0.1,0" fill="none"/>
+        <circle r="6" fill="#D4AF37"><animateMotion dur="12s" repeatCount="indefinite" rotate="auto"><mpath href="#orbit"/></animateMotion></circle>
+        <circle r="14" fill="rgba(212,175,55,.18)"><animateMotion dur="12s" repeatCount="indefinite"><mpath href="#orbit"/></animateMotion></circle>
+        <g>
+          <circle cx="200" cy="50" r="40" fill="#0B1730" stroke="rgba(111,155,255,.6)"/>
+          <text class="lbl" x="200" y="54" text-anchor="middle">Facilitator</text>
+          <circle cx="350" cy="200" r="40" fill="#0B1730" stroke="rgba(212,175,55,.6)"/>
+          <text class="lbl" x="350" y="204" text-anchor="middle">Provocateur</text>
+          <circle cx="200" cy="350" r="40" fill="#0B1730" stroke="rgba(233,116,81,.6)"/>
+          <text class="lbl" x="200" y="347" text-anchor="middle">Subject</text>
+          <text class="lbl" x="200" y="362" text-anchor="middle">Expert</text>
+          <circle cx="50" cy="200" r="40" fill="#0B1730" stroke="rgba(137,147,253,.6)"/>
+          <text class="lbl" x="50" y="204" text-anchor="middle">Coach</text>
+        </g>
+        <text class="sub" x="200" y="404" text-anchor="middle">SOCRATIC-KOLB PROCESS · FOUR MENTOR ROLES</text>
+      </svg>
+    </div>
+  </div>
 </section>
 
-<section class="section night mentor" id="project" aria-labelledby="project-title">
-<div class="wrap">
-<div class="mentor-text">
-<h2 class="headline" id="project-title">Personal AI Mentor</h2>
-<p class="standfirst">A Socratically scaffolded mentor for postdigital lifelong learning</p>
-<p class="meta">Prototype v0.7, in formative desk testing. Open under CC BY-SA 4.0 and MIT. <a class="link pearl nowrap" href="https://doi.org/10.5281/zenodo.24280793" target="_blank" rel="noopener">DOI 10.5281/zenodo.24280793</a></p>
-<p class="measure" style="margin-top:8px">Its purpose is to support the learner’s own reflective inquiry into a real task or problem they choose.</p>
-<p class="measure">Built from my peer-reviewed conceptual architecture, it integrates andragogy, transformative learning, Socratic questioning, experiential learning and social sustainability on a Deweyan pragmatist base.</p>
-<p class="measure">The mentor never grades learners, and it knows when a question belongs with a person rather than a machine.</p>
-<h3 class="title" style="margin-top:16px">Six components</h3>
-<ul class="parts">
-<li><span class="diamond" aria-hidden="true"></span>Goal-oriented engagement</li>
-<li><span class="diamond" aria-hidden="true"></span>Socratic-Kolb process</li>
-<li><span class="diamond" aria-hidden="true"></span>Dialectic trace</li>
-<li><span class="diamond" aria-hidden="true"></span>Resilient continuity</li>
-<li><span class="diamond" aria-hidden="true"></span>Human bridge</li>
-<li><span class="diamond" aria-hidden="true"></span>Agentic constraints</li>
-</ul>
-<div class="actions" style="margin-top:20px">
-<a class="btn btn-primary" href="https://github.com/elena-paspel/personal-ai-mentor" target="_blank" rel="noopener">View on GitHub</a>
-<a class="btn btn-secondary pearl" href="https://doi.org/10.4312/as/27789" target="_blank" rel="noopener">Read the article</a>
-</div>
-</div>
-<figure class="mentor-figure await">
-<span class="mx-a" data-anim="mx-a mx-b" data-replay-target style="display:block;width:100%"><svg viewBox="0 0 480 600" role="img" aria-label="The Socratic-Kolb process: four mentor roles, Facilitator, Provocateur, Subject Expert and Coach, in a cycle around the dialectic trace" style="display: block; width: 100%; height: auto; overflow: visible"><defs><linearGradient id="mt-ombre" gradientUnits="userSpaceOnUse" x1="0" y1="198" x2="0" y2="402"><stop offset="0" style="stop-color: #FF7E5F"></stop><stop offset="1" style="stop-color: #F59D3D"></stop></linearGradient></defs><path d="M16 580V240A224 224 0 0 1 464 240V580Z" style="fill: #5D3380; fill-opacity: 0.18"></path><path class="mdraw" pathLength="1" d="M16 580V240A224 224 0 0 1 464 240V580Z" style="animation-delay: 0s; animation-duration: 1.1s; fill: none; stroke: #B8ACDB; stroke-opacity: 0.6; stroke-width: 1.25"></path><path class="mdraw" pathLength="1" d="M2 580V240A238 238 0 0 1 478 240V580" style="animation-delay: .15s; animation-duration: 1.1s; fill: none; stroke: #B8ACDB; stroke-opacity: 0.3; stroke-width: 1"></path><path class="mdraw" pathLength="1" d="M-14 590H494" style="animation-delay: 0s; animation-duration: .8s; fill: none; stroke: #B8ACDB; stroke-opacity: 0.45; stroke-width: 1"></path><path class="mdraw mlin" pathLength="1" d="M240 150A150 150 0 0 1 240 450A150 150 0 0 1 240 150" style="animation-delay: 0.7s; animation-duration: 3.0s; fill: none; stroke: #B8ACDB; stroke-width: 1.4"></path><path class="mfade" d="M337.7 192.4L346.1 193.9L344.6 185.5M347.6 397.7L346.1 406.1L354.5 404.6M142.3 407.6L133.9 406.1L135.4 414.5M132.4 202.3L133.9 193.9L125.5 195.4" style="animation-delay: 3.70s; animation-duration: .5s; fill: none; stroke: #B8ACDB; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round"></path><path class="mfade" d="M240 110A40 40 0 0 1 240 190A40 40 0 0 1 240 110" style="animation-delay: 0.65s; animation-duration: .5s; fill: #1A1430"></path><path class="mdraw" pathLength="1" d="M240 110A40 40 0 0 1 240 190A40 40 0 0 1 240 110" style="animation-delay: 0.65s; animation-duration: .5s; fill: none; stroke: #B8ACDB; stroke-width: 1.4"></path><text x="240" y="155" class="mfade" style="animation-delay: 0.95s; animation-duration: .45s; text-anchor: middle; font-family: Jost, sans-serif; font-size: 14px; fill: #F6F3FA">Facilitator</text><path class="mfade" d="M390 260A40 40 0 0 1 390 340A40 40 0 0 1 390 260" style="animation-delay: 1.40s; animation-duration: .5s; fill: #1A1430"></path><path class="mdraw" pathLength="1" d="M390 260A40 40 0 0 1 390 340A40 40 0 0 1 390 260" style="animation-delay: 1.40s; animation-duration: .5s; fill: none; stroke: #B8ACDB; stroke-width: 1.4"></path><text x="390" y="305" class="mfade" style="animation-delay: 1.70s; animation-duration: .45s; text-anchor: middle; font-family: Jost, sans-serif; font-size: 14px; fill: #F6F3FA">Provocateur</text><path class="mfade" d="M240 410A40 40 0 0 1 240 490A40 40 0 0 1 240 410" style="animation-delay: 2.15s; animation-duration: .5s; fill: #1A1430"></path><path class="mdraw" pathLength="1" d="M240 410A40 40 0 0 1 240 490A40 40 0 0 1 240 410" style="animation-delay: 2.15s; animation-duration: .5s; fill: none; stroke: #B8ACDB; stroke-width: 1.4"></path><text x="240" y="447" class="mfade" style="animation-delay: 2.45s; animation-duration: .45s; text-anchor: middle; font-family: Jost, sans-serif; font-size: 14px; fill: #F6F3FA">Subject</text><text x="240" y="464" class="mfade" style="animation-delay: 2.45s; animation-duration: .45s; text-anchor: middle; font-family: Jost, sans-serif; font-size: 14px; fill: #F6F3FA">Expert</text><path class="mfade" d="M90 260A40 40 0 0 1 90 340A40 40 0 0 1 90 260" style="animation-delay: 2.90s; animation-duration: .5s; fill: #1A1430"></path><path class="mdraw" pathLength="1" d="M90 260A40 40 0 0 1 90 340A40 40 0 0 1 90 260" style="animation-delay: 2.90s; animation-duration: .5s; fill: none; stroke: #B8ACDB; stroke-width: 1.4"></path><text x="90" y="305" class="mfade" style="animation-delay: 3.20s; animation-duration: .45s; text-anchor: middle; font-family: Jost, sans-serif; font-size: 14px; fill: #F6F3FA">Coach</text><path class="mdraw" pathLength="1" d="M240.0 238.0L243.1 237.9L246.2 238.0L249.3 238.2L252.4 238.6L255.5 239.1L258.6 239.8L261.6 240.7L264.6 241.7L267.6 242.8L270.5 244.1L273.3 245.6L276.1 247.2L278.8 248.9L281.4 250.8L283.9 252.8L286.3 255.0L288.7 257.2L290.9 259.6L292.9 262.1L294.9 264.7L296.7 267.4L298.5 270.2L300.0 273.1L301.4 276.1L302.7 279.1L303.8 282.2L304.8 285.4L305.6 288.6L306.3 291.9L306.7 295.2L307.1 298.6L307.2 301.9L307.2 305.3L307.0 308.7L306.7 312.0L306.1 315.4L305.4 318.7L304.6 322.0L303.5 325.3L302.4 328.5L301.0 331.6L299.5 334.7L297.8 337.7L296.0 340.7L294.0 343.5L291.9 346.3L289.6 348.9L287.2 351.5L284.7 353.9L282.1 356.2L279.3 358.4L276.4 360.4L273.4 362.3L270.3 364.0L267.2 365.6L263.9 367.0L260.6 368.3L257.2 369.4L253.7 370.3L250.2 371.1L246.7 371.7L243.1 372.1L239.5 372.3L235.9 372.4L232.2 372.2L228.6 371.9L225.0 371.4L221.4 370.7L217.9 369.9L214.3 368.8L210.9 367.6L207.4 366.2L204.1 364.6L200.8 362.9L197.6 361.0L194.5 358.9L191.6 356.7L188.7 354.4L185.9 351.8L183.3 349.2L180.7 346.4L178.4 343.5L176.1 340.4L174.0 337.2L172.1 334.0L170.4 330.6L168.8 327.2L167.3 323.6L166.1 320.0L165.0 316.3L164.1 312.6L163.4 308.8L162.9 305.0L162.6 301.1L162.5 297.2L162.6 293.4L162.8 289.5L163.3 285.6L164.0 281.7L164.8 277.9L165.9 274.1L167.1 270.4L168.5 266.7L170.1 263.1L171.9 259.6L173.9 256.2L176.0 252.8L178.3 249.6L180.8 246.4L183.4 243.4L186.2 240.6L189.2 237.8L192.2 235.2L195.4 232.8L198.8 230.5L202.2 228.4L205.8 226.4L209.4 224.7L213.2 223.1L217.0 221.7L220.9 220.5L224.9 219.4L228.9 218.6L233.0 218.0L237.1 217.6L241.2 217.4L245.3 217.4L249.5 217.6L253.6 218.0L257.7 218.6L261.8 219.5L265.8 220.5L269.8 221.7L273.8 223.2L277.6 224.8L281.4 226.6L285.1 228.7L288.7 230.9L292.2 233.3L295.6 235.8L298.9 238.6L302.0 241.5L304.9 244.5L307.8 247.8L310.4 251.1L312.9 254.6L315.2 258.2L317.4 262.0L319.3 265.8L321.1 269.8L322.7 273.8L324.0 277.9L325.2 282.1L326.1 286.4L326.9 290.7L327.4 295.0L327.7 299.4L327.8 303.8L327.6 308.2L327.3 312.5L326.7 316.9L325.9 321.3L324.9 325.6L323.7 329.9L322.2 334.1L320.6 338.2L318.7 342.2L316.6 346.2L314.4 350.1L311.9 353.8L309.3 357.5L306.4 361.0L303.4 364.3L300.2 367.5L296.9 370.6L293.4 373.5L289.7 376.2L285.9 378.7L282.0 381.0L278.0 383.2L273.8 385.1L269.6 386.9L265.3 388.4L260.9 389.7L256.4 390.8L251.8 391.7L247.3 392.3L242.6 392.7L238.0 392.9L233.4 392.9L228.7 392.6L224.1 392.0L219.5 391.3L214.9 390.3L210.3 389.1L205.9 387.7L201.5 386.0L197.1 384.1L192.9 382.0L188.8 379.7L184.8 377.2L180.9 374.4L177.1 371.5L173.5 368.4L170.1 365.1L166.8 361.6L163.7 358.0L160.7 354.2L158.0 350.3L155.4 346.2L153.1 342.0L150.9 337.6L149.0 333.2L147.3 328.7L145.8 324.0L144.6 319.3L143.6 314.6L142.8 309.7L142.3 304.9L142.0 300.0" style="animation-delay: 3.50s; animation-duration: 1.7s; fill: none; stroke: url(#mt-ombre); stroke-width: 2.2; stroke-linecap: round"></path><text x="240" y="296" class="mfade" style="animation-delay: 4.80s; animation-duration: .7s; text-anchor: middle; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-style: italic; font-size: 22px; fill: #F6F3FA">dialectic</text><text x="240" y="322" class="mfade" style="animation-delay: 4.80s; animation-duration: .7s; text-anchor: middle; font-family: 'Bodoni Moda', Didot, Georgia, serif; font-style: italic; font-size: 22px; fill: #F6F3FA">trace</text><path class="mpen" pathLength="1" d="M240 150A150 150 0 0 1 240 450A150 150 0 0 1 240 150" style="animation-delay: 0.7s, 3.70s; animation-duration: 3.0s, .5s; fill: none; stroke: #F59D3D; stroke-width: 9; stroke-linecap: round"></path></svg></span>
-<figcaption>The Socratic-Kolb process moves through four mentor roles around the dialectic trace.</figcaption>
-<button class="text-btn link pearl" type="button" data-replay-for="mentor">Replay the drawing</button>
-</figure>
-</div>
+<!-- ================= PUBLICATIONS ================= -->
+<section id="publications">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow reveal">Publications</span>
+      <h2 class="reveal d1">Selected <em>writing</em></h2>
+    </div>
+    <div class="pubs">
+      <a class="card pub reveal d1" href="https://doi.org/10.4312/as/27789" target="_blank" rel="noopener">
+        <div><div class="yr">2026</div><div class="type">Journal article</div></div>
+        <div>
+          <h3>A Socratically scaffolded Personal AI Mentor for postdigital lifelong learning: An evidence-informed conceptual architecture</h3>
+          <div class="venue"><i>Andragoška spoznanja / Studies in Adult Education and Learning</i>, 32(2), 133–155 · Peer-reviewed · Indexed in Scopus · Open access</div>
+        </div>
+        <span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a class="card pub reveal d2" href="https://doi.org/10.1007/978-981-13-2262-4_362-1" target="_blank" rel="noopener">
+        <div><div class="yr">2026</div><div class="type">Encyclopedia entry</div></div>
+        <div>
+          <h3>Digital Adult Learning</h3>
+          <div class="venue">In <i>Encyclopedia of Educational Innovation</i>. Springer · Editorially reviewed</div>
+        </div>
+        <span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a class="card pub reveal d3" href="https://epale.ec.europa.eu/en/blog/ai-enabled-teaching-and-learning-adult-education" target="_blank" rel="noopener">
+        <div><div class="yr">2025</div><div class="type">Practitioner blog</div></div>
+        <div>
+          <h3>AI-Enabled Teaching and Learning in Adult Education</h3>
+          <div class="venue"><i>EPALE</i>, the European Commission's Electronic Platform for Adult Learning in Europe</div>
+        </div>
+        <span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a class="card pub reveal d3" href="https://canva.link/bygz6ylgzhubksl" target="_blank" rel="noopener">
+        <div><div class="yr">2023</div><div class="type">Invited poster</div></div>
+        <div>
+          <h3>Electronic Patient Care Reports in pre-hospital emergency care: a stakeholder study of Ireland's National Ambulance Service</h3>
+          <div class="venue"><i>Pre-Hospital Emergency Care Research in Ireland (PECRI) Conference</i> · View the poster</div>
+        </div>
+        <span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+      <a class="card pub reveal d4" href="https://my.klarity.health/author/elena-paspel/" target="_blank" rel="noopener">
+        <div><div class="yr" style="font-size:1.9rem;white-space:nowrap">2023–25</div><div class="type">Public science writing</div></div>
+        <div>
+          <h3>40+ articles on science, health and digital health</h3>
+          <div class="venue"><i>Klarity Health</i> · Digital twins, vocal biomarkers, decentralised clinical trials, social prescribing and more</div>
+        </div>
+        <span class="go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+      </a>
+    </div>
+    <p class="reveal" style="margin-top:26px;color:var(--muted);font-size:.92rem">Full, up-to-date record on <a href="https://orcid.org/0009-0008-9306-7058" target="_blank" rel="noopener" style="color:var(--sapphire-lt);border-bottom:1px solid currentColor">ORCID 0009-0008-9306-7058</a>.</p>
+
+    <div class="band reveal" id="methods">
+      <div>
+        <span class="eyebrow">How I do research</span>
+        <h3>Both numbers and <em>conversations</em>.</h3>
+      </div>
+      <div>
+        <p>I've designed and run both <b>quantitative</b> and <b>qualitative</b> research, often combined in mixed-methods studies. My <b>epistemological stance</b> is pragmatist, following Dewey: knowledge is made through interaction with data, participants and collaborators.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="section paper" id="publications" aria-labelledby="pubs-title">
-<div class="wrap">
-<div class="pubs-head">
-<h2 class="headline" id="pubs-title">Selected writing</h2>
-<p class="meta">Full, up-to-date record on <a class="link pearl" href="https://orcid.org/0009-0008-9306-7058" target="_blank" rel="noopener">ORCID 0009-0008-9306-7058</a></p>
-</div>
-<ol class="pubs">
-<li><span class="year">2026</span><div class="pub-body"><h3 class="title"><a class="link pearl" href="https://doi.org/10.4312/as/27789" target="_blank" rel="noopener">A Socratically scaffolded Personal AI Mentor for postdigital lifelong learning: An evidence-informed conceptual architecture</a></h3><p class="meta">Journal article in Andragoška spoznanja / Studies in Adult Education and Learning, 32(2), 133–155. Peer-reviewed, indexed in Scopus, open access.</p></div></li>
-<li><span class="year">2026</span><div class="pub-body"><h3 class="title"><a class="link pearl" href="https://doi.org/10.1007/978-981-13-2262-4_362-1" target="_blank" rel="noopener">Digital Adult Learning</a></h3><p class="meta">Encyclopedia entry in the Encyclopedia of Educational Innovation, Springer. Editorially reviewed.</p></div></li>
-<li><span class="year">2025</span><div class="pub-body"><h3 class="title"><a class="link pearl" href="https://epale.ec.europa.eu/en/blog/ai-enabled-teaching-and-learning-adult-education" target="_blank" rel="noopener">AI-Enabled Teaching and Learning in Adult Education</a></h3><p class="meta">Practitioner blog on EPALE, the European Commission’s Electronic Platform for Adult Learning in Europe.</p></div></li>
-<li><span class="year">2023</span><div class="pub-body"><h3 class="title"><a class="link pearl" href="https://canva.link/bygz6ylgzhubksl" target="_blank" rel="noopener">Electronic Patient Care Reports in pre-hospital emergency care: a stakeholder study of Ireland’s National Ambulance Service</a></h3><p class="meta">Invited poster, Pre-Hospital Emergency Care Research in Ireland (PECRI) Conference.</p></div></li>
-<li><span class="year">2023–25</span><div class="pub-body"><h3 class="title"><a class="link pearl" href="https://my.klarity.health/author/elena-paspel/" target="_blank" rel="noopener">40+ articles on science, health and digital health</a></h3><p class="meta">Public science writing for Klarity Health: digital twins, vocal biomarkers, decentralised clinical trials, social prescribing and more.</p></div></li>
-</ol>
-<div class="methods">
-<div class="methods-head">
-<h3 class="title">How I do research</h3>
-<p class="standfirst">Both numbers and conversations.</p>
-</div>
-<p class="measure">I’ve designed and run both quantitative and qualitative research, often combined in mixed-methods studies. My epistemological stance is pragmatist, following Dewey: knowledge is made through interaction with data, participants and collaborators.</p>
-</div>
-</div>
+<!-- ================= TEACHING ================= -->
+<section id="teaching">
+  <div class="wrap">
+    <div class="teach-grid">
+      <div class="reveal">
+        <div class="phone">
+          <div class="notch"></div>
+          <video id="fbVideo" src="assets/workshop-feedback.mp4" poster="assets/workshop-feedback-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Screen recording of messages from workshop participants thanking Elena for her workshops"></video>
+          <button class="vid-btn" id="vidBtn" aria-label="Pause video"><svg viewBox="0 0 24 24" id="vidIcon"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg></button>
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow reveal">Teaching in practice</span>
+        <h2 class="reveal d1">What learners <em>take away</em></h2>
+        <p class="lead reveal d2">Feedback after my online workshops for medical writers on digital tools, research skills and science communication.</p>
+        <div class="quotes">
+          <div class="quote reveal d2">Such good feedback, it's a really well planned and informative workshop.<small>Programme admin team</small></div>
+          <div class="quote reveal d3">I will also start using Prezi, and I will start incorporating MeSH in my research as well.<small>Workshop participant</small></div>
+          <div class="quote reveal d4">Thank you so much for the presentation. Very impactful!<small>Workshop participant</small></div>
+        </div>
+        <div class="principles reveal d4">
+          <span class="badge gold">Andragogy</span><span class="badge">Project-based learning</span><span class="badge">Peer mentorship</span><span class="badge sienna">AI-augmented design</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
 </section>
 
-<section class="section paper" id="teaching" aria-labelledby="teaching-title">
-<div class="wrap teach">
-<div class="phone">
-<video src="assets/workshop-feedback.mp4" poster="assets/workshop-feedback-poster.jpg" controls muted playsinline preload="none" aria-label="Screen recording of messages from workshop participants thanking Elena for her workshops"></video>
-</div>
-<div class="teach-text">
-<h2 class="headline" id="teaching-title">What learners take away</h2>
-<p class="lede">Feedback after my online workshops for medical writers on digital tools, research skills and science communication.</p>
-<div class="quotes">
-<figure class="quote"><blockquote><p>“Such good feedback, it’s a really well planned and informative workshop.”</p></blockquote><figcaption>Programme admin team</figcaption></figure>
-<figure class="quote"><blockquote><p>“I will also start using Prezi, and I will start incorporating MeSH in my research as well.”</p></blockquote><figcaption>Workshop participant</figcaption></figure>
-<figure class="quote"><blockquote><p>“Thank you so much for the presentation. Very impactful!”</p></blockquote><figcaption>Workshop participant</figcaption></figure>
-</div>
-<p class="meta">My approach draws on andragogy, project-based learning, peer mentorship and AI-augmented design.</p>
-</div>
-</div>
+<!-- ================= MENTORSHIP ================= -->
+<section id="mentorship">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow reveal">Volunteering now · Fall 2026</span>
+      <h2 class="reveal d1"><em>Mentorship</em> in practice</h2>
+      <p class="pa-org reveal d2">with <a href="https://www.paper-airplanes.org/" target="_blank" rel="noopener">Paper Airplanes</a> · featured in <a href="https://www.uil.unesco.org/en/litbase/paper-airplanes-languages-and-skills" target="_blank" rel="noopener">UNESCO's LitBase</a> of effective literacy practices</p>
+      <p class="lead reveal d2">Paper Airplanes is a nonprofit that offers people affected by conflict free online tuition in languages and professional skills, with each learner paired one-on-one with a trained volunteer. I mentor in two of its programmes.</p>
+    </div>
+    <div class="pa reveal">
+      <p class="pa-note">Practising what I research: <b>peer-to-peer mentorship</b>, supported by digital tools and grounded in andragogy.</p>
+      <div class="pa-grid">
+        <article class="pa-prog">
+          <a class="pa-label" href="https://www.paper-airplanes.org/english-program" target="_blank" rel="noopener"><span>01</span>English Program ↗</a>
+          <h4>From skeleton curriculum to aligned lessons</h4>
+          <p>The programme's materials are a skeleton, so I build on them. I design additional teaching and learning materials and align each with the <b>Intended Learning Outcomes (ILOs)</b>, using <b>Bloom's taxonomy</b> to pitch activities at the right level. Lessons run as interactive Google Docs, following andragogy principles.</p>
+          <div class="tags"><span class="tag">Constructive alignment</span><span class="tag">Bloom's taxonomy</span><span class="tag">ILOs</span><span class="tag">Interactive Google Docs</span></div>
+          <blockquote class="quote">…I really enjoy having lessons with you, and I feel that I am making good progress in my English.<small>English Program mentee, Sudan</small></blockquote>
+        </article>
+        <article class="pa-prog">
+          <a class="pa-label" href="https://www.paper-airplanes.org/professional-skills-development" target="_blank" rel="noopener"><span>02</span>Professional Skills Development ↗</a>
+          <h4>Kolb's cycle, applied to careers</h4>
+          <p>Sessions start from the mentee's own experience, move through reflection and new concepts, and end in practice: <b>mock interviews</b>, presentation skills and <b>scholarship applications</b>. Practice is anchored in concrete frameworks, such as the <b>elevator pitch</b> for self-presentation and the <b>STAR method</b> for behavioural interview questions.</p>
+          <div class="tags"><span class="tag">Kolb's experiential cycle</span><span class="tag">STAR method</span><span class="tag">Elevator pitch</span><span class="tag">Mock interviews</span></div>
+          <blockquote class="quote">I found our discussion very helpful, particularly your advice on leading with my strongest fit and supporting it with measurable achievements… I'm also looking forward to practicing interview skills and strategies with you. Thank you again for your time and continued support.<small>Professional Skills mentee, Syria</small></blockquote>
+        </article>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="section paper" id="mentorship" aria-labelledby="mentorship-title">
-<div class="wrap">
-<div class="section-head">
-<h2 class="headline" id="mentorship-title">Mentorship in practice</h2>
-<p class="standfirst">Volunteering with Paper Airplanes since August 2026</p>
-<p class="lede"><a class="link pearl" href="https://www.paper-airplanes.org/" target="_blank" rel="noopener">Paper Airplanes</a>, featured in <a class="link pearl" href="https://www.uil.unesco.org/en/litbase/paper-airplanes-languages-and-skills" target="_blank" rel="noopener">UNESCO’s LitBase</a> of effective literacy practices, is a nonprofit that offers people affected by conflict free online tuition in languages and professional skills, with each learner paired one-on-one with a trained volunteer. I mentor in two of its programmes.</p>
-<p class="measure">Practising what I research: peer-to-peer mentorship, supported by digital tools and grounded in andragogy.</p>
-</div>
-<div class="programmes">
-<article class="programme">
-<h3 class="title"><a class="link pearl" href="https://www.paper-airplanes.org/english-program" target="_blank" rel="noopener">English Program</a></h3>
-<p class="standfirst">From skeleton curriculum to aligned lessons</p>
-<p>The programme’s materials are a skeleton, so I build on them. I design additional teaching and learning materials and align each with the Intended Learning Outcomes (ILOs), using Bloom’s taxonomy to pitch activities at the right level. Lessons run as interactive Google Docs, following andragogy principles.</p>
-<p class="meta">Constructive alignment, Bloom’s taxonomy, ILOs, interactive Google Docs.</p>
-<figure class="quote"><blockquote><p>“…I really enjoy having lessons with you, and I feel that I am making good progress in my English.”</p></blockquote><figcaption>English Program mentee, Sudan</figcaption></figure>
-</article>
-<article class="programme">
-<h3 class="title"><a class="link pearl" href="https://www.paper-airplanes.org/professional-skills-development" target="_blank" rel="noopener">Professional Skills Development</a></h3>
-<p class="standfirst">Kolb’s cycle, applied to careers</p>
-<p>Sessions start from the mentee’s own experience, move through reflection and new concepts, and end in practice: mock interviews, presentation skills and scholarship applications. Practice is anchored in concrete frameworks, such as the elevator pitch for self-presentation and the STAR method for behavioural interview questions.</p>
-<p class="meta">Kolb’s experiential cycle, STAR method, elevator pitch, mock interviews.</p>
-<figure class="quote"><blockquote><p>“I found our discussion very helpful, particularly your advice on leading with my strongest fit and supporting it with measurable achievements… I’m also looking forward to practicing interview skills and strategies with you. Thank you again for your time and continued support.”</p></blockquote><figcaption>Professional Skills mentee, Syria</figcaption></figure>
-</article>
-</div>
-</div>
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience">
+  <div class="wrap exp-grid">
+    <div>
+      <div class="sticky">
+        <span class="eyebrow reveal">Experience</span>
+        <h2 class="reveal d1">From shipping lanes to <em>learning</em> design.</h2>
+        <p class="lead reveal d2">Ten years across commercial logistics, health technology, medical writing and adult education, always with a thread of mentoring and making complex systems usable.</p>
+      </div>
+    </div>
+    <div class="timeline" id="timeline">
+      <div class="rail"></div><div class="fill" id="tlFill"></div>
+      <div class="job reveal">
+        <div class="when">AUG 2026 – PRESENT · VOLUNTEER</div>
+        <h3>Volunteer Tutor &amp; Mentor</h3>
+        <div class="org"><a href="https://www.paper-airplanes.org/" target="_blank" rel="noopener">Paper Airplanes</a> · nonprofit featured in <a href="https://www.uil.unesco.org/en/litbase/paper-airplanes-languages-and-skills" target="_blank" rel="noopener">UNESCO's LitBase</a> · remote</div>
+        <ul>
+          <li><b>English Program:</b> one-to-one online English lessons for learners affected by conflict; I extend the core curriculum with materials aligned to its learning outcomes.</li>
+          <li><b>Professional Skills Development Program:</b> mentoring refugees and internally displaced people through scholarship, internship and job applications, with mock interviews and STAR practice.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="when">OCT 2024 – PRESENT</div>
+        <h3>Learning Experience Designer (LXD)</h3>
+        <div class="org">Freelance</div>
+        <ul>
+          <li>Designs and delivers learner-centred programmes in English, digital literacy and professional development, grounded in andragogy (Knowles) and experiential learning (Kolb).</li>
+          <li>Builds each learning journey from learners' needs to clear outcomes, aligning activities with them (Bloom's taxonomy, constructive alignment).</li>
+          <li>Prototypes project-based activities with AI tools (Claude, Google AI Studio) and adapts materials to individual learners.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="when">JUN 2023 – AUG 2025</div>
+        <h3>SEO Medical Writer &amp; Mentor</h3>
+        <div class="org">Klarity Health · United Kingdom, remote</div>
+        <ul>
+          <li>Wrote 40+ evidence-based articles making complex health science accessible (<a class="inline" href="https://my.klarity.health/author/elena-paspel/" target="_blank" rel="noopener">read them ↗</a>).</li>
+          <li>Applied SEO with MarketMuse, MozBar and Yoast, helping quadruple traffic to 2,000+ daily clicks.</li>
+          <li>Mentored junior writers through regular feedback, peer review and online workshops.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="when">JUN 2023 – SEP 2023</div>
+        <h3>Product Specialist</h3>
+        <div class="org">Carebit Health</div>
+        <ul>
+          <li>Supported implementation of an electronic health record platform; built SOPs and a training knowledge hub.</li>
+        </ul>
+      </div>
+      <div class="job reveal">
+        <div class="when">JUN 2022 – SEP 2022</div>
+        <h3>Digital Health Researcher</h3>
+        <div class="org">Better Care</div>
+        <ul>
+          <li>Mixed-methods study of Ireland's National Ambulance Service: 127 survey responses and 12 interviews, analysed with CFIR.</li>
+          <li>Invited poster presenter, Pre-Hospital Emergency Care Research in Ireland (PECRI) Conference 2023 (<a class="inline" href="https://canva.link/bygz6ylgzhubksl" target="_blank" rel="noopener">view poster ↗</a>).</li>
+        </ul>
+      </div>
+      <div class="job reveal" style="padding-bottom:0">
+        <div class="when">MAR 2016 – JUL 2021</div>
+        <h3>Business Coordinator (Assistant Manager)</h3>
+        <div class="org">Evergreen UK Ltd</div>
+        <ul>
+          <li>Coordinated pricing and vessel allocation across Europe and West Africa, and secured tenders with Heineken and Cargill.</li>
+          <li>Led cross-departmental initiatives to strengthen KPI performance, and represented the company at Fruit Logistica in Berlin, building international partnerships.</li>
+          <li>Authored SOPs for the ShipmentLink platform, and onboarded and mentored new staff.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="section paper" id="experience" aria-labelledby="experience-title">
-<div class="wrap">
-<div class="section-head">
-<h2 class="headline" id="experience-title">From shipping lanes to learning design.</h2>
-<p class="lede">Ten years across commercial logistics, health technology, medical writing and adult education, always with a thread of mentoring and making complex systems usable.</p>
-</div>
-<ol class="timeline">
-<li><span class="when">Aug 2026 to now</span><div class="entry"><span class="rail" aria-hidden="true"><span></span></span><div class="entry-body"><h3 class="title">Volunteer Tutor and Mentor</h3><p class="meta">Paper Airplanes, a nonprofit featured in UNESCO’s LitBase. Remote.</p><ul class="points"><li>English Program: one-to-one online English lessons for learners affected by conflict; I extend the core curriculum with materials aligned to its learning outcomes.</li><li>Professional Skills Development Program: mentoring refugees and internally displaced people through scholarship, internship and job applications, with mock interviews and STAR practice.</li></ul></div></div></li>
-<li><span class="when">Oct 2024 to now</span><div class="entry"><span class="rail" aria-hidden="true"><span></span></span><div class="entry-body"><h3 class="title">Learning Experience Designer (LXD)</h3><p class="meta">Freelance</p><ul class="points"><li>Designs and delivers learner-centred programmes in English, digital literacy and professional development, grounded in andragogy (Knowles) and experiential learning (Kolb).</li><li>Builds each learning journey from learners’ needs to clear outcomes, aligning activities with them (Bloom’s taxonomy, constructive alignment).</li><li>Prototypes project-based activities with AI tools (Claude, Google AI Studio) and adapts materials to individual learners.</li></ul></div></div></li>
-<li><span class="when">Jun 2023 to Aug 2025</span><div class="entry"><span class="rail" aria-hidden="true"><span></span></span><div class="entry-body"><h3 class="title">SEO Medical Writer and Mentor</h3><p class="meta">Klarity Health, United Kingdom. Remote.</p><ul class="points"><li>Wrote 40+ evidence-based articles making complex health science accessible (<a class="link pearl" href="https://my.klarity.health/author/elena-paspel/" target="_blank" rel="noopener">read them</a>).</li><li>Applied SEO with MarketMuse, MozBar and Yoast, helping quadruple traffic to 2,000+ daily clicks.</li><li>Mentored junior writers through regular feedback, peer review and online workshops.</li></ul></div></div></li>
-<li><span class="when">Jun to Sep 2023</span><div class="entry"><span class="rail" aria-hidden="true"><span></span></span><div class="entry-body"><h3 class="title">Product Specialist</h3><p class="meta">Carebit Health</p><ul class="points"><li>Supported implementation of an electronic health record platform; built SOPs and a training knowledge hub.</li></ul></div></div></li>
-<li><span class="when">Jun to Sep 2022</span><div class="entry"><span class="rail" aria-hidden="true"><span></span></span><div class="entry-body"><h3 class="title">Digital Health Researcher</h3><p class="meta">Better Care</p><ul class="points"><li>Mixed-methods study of Ireland’s National Ambulance Service: 127 survey responses and 12 interviews, analysed with CFIR, leading to 14 evidence-based recommendations for an ePCR system.</li><li>Invited poster presenter, Pre-Hospital Emergency Care Research in Ireland (PECRI) Conference 2023 (<a class="link pearl" href="https://canva.link/bygz6ylgzhubksl" target="_blank" rel="noopener">view poster</a>).</li></ul></div></div></li>
-<li><span class="when">Mar 2016 to Jul 2021</span><div class="entry"><span class="rail" aria-hidden="true"><span></span></span><div class="entry-body"><h3 class="title">Business Coordinator (Assistant Manager)</h3><p class="meta">Evergreen UK Ltd</p><ul class="points"><li>Coordinated pricing and vessel allocation across Europe and West Africa, and secured tenders with Heineken and Cargill.</li><li>Led cross-departmental initiatives to strengthen KPI performance, and represented the company at Fruit Logistica in Berlin, building international partnerships.</li><li>Authored SOPs for the ShipmentLink platform, and onboarded and mentored new staff.</li></ul></div></div></li>
-</ol>
-</div>
+<!-- ================= EDUCATION ================= -->
+<section id="education">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow reveal">Education</span>
+      <h2 class="reveal d1">Degrees &amp; <em>credentials</em></h2>
+    </div>
+    <div class="edu-grid">
+      <article class="card edu reveal d1">
+        <div class="yr">2025 · SWEDEN</div>
+        <h3>MSc in Education</h3>
+        <div class="inst">Jönköping University · Learning and Digitalization</div>
+        <div class="thesis"><b>Thesis:</b> Sustainable Digital Competence Through Peer Mentorship: A Mixed-Methods Study of Adult Learning in Medical Writing.</div>
+      </article>
+      <article class="card edu reveal d2">
+        <div class="yr">2023 · ESTONIA</div>
+        <h3>MSc Digital Health</h3>
+        <div class="inst">Tallinn University of Technology</div>
+        <div class="thesis"><b>Thesis:</b> Electronic Patient Care Report in Pre-Hospital Emergency Care: Stakeholder Perspective.</div>
+      </article>
+      <article class="card edu reveal d3">
+        <div class="yr">2025 · ESTONIA</div>
+        <h3>Adult Educator Certificate</h3>
+        <div class="inst">ANDRAS · EQF Level 5</div>
+        <div class="thesis">Qualified to design curricula, deliver training and support diverse learners in professional and lifelong-learning contexts.<br><br><b>Ongoing:</b> BA Chinese, Dalarna University.</div>
+      </article>
+      <article class="card edu reveal d4">
+        <div class="yr">2010 · UNITED KINGDOM</div>
+        <h3>LLB (Hons) Law, 2:1</h3>
+        <div class="inst">London Metropolitan University</div>
+        <div class="thesis">A grounding in legal reasoning and human rights, taught entirely in English.</div>
+      </article>
+    </div>
+    <div class="cont">
+      <div class="reveal d1"><b>Global Health</b>Linnaeus University · 2024</div>
+      <div class="reveal d1"><b>Food Habits: A Sociological Perspective</b>Umeå University · 2024</div>
+      <div class="reveal d2"><b>Popular Science</b>Umeå University · 2024</div>
+      <div class="reveal d2"><b>Theory of Science for Human Sciences</b>Dalarna University · 2024</div>
+      <div class="reveal d3"><b>Clinical Trials in Medicine</b>University of Gothenburg · 2023</div>
+    </div>
+  </div>
 </section>
 
-<section class="section paper" id="education" aria-labelledby="education-title">
-<div class="wrap">
-<div class="section-head">
-<h2 class="headline" id="education-title">Degrees and credentials</h2>
-</div>
-<ul class="degrees">
-<li><span class="when">2025, Sweden</span><div class="pub-body"><h3 class="title">MSc in Education</h3><p class="meta">Jönköping University, Learning and Digitalization</p><p>Thesis: Sustainable Digital Competence Through Peer Mentorship: A Mixed-Methods Study of Adult Learning in Medical Writing.</p></div></li>
-<li><span class="when">2025, Estonia</span><div class="pub-body"><h3 class="title">Adult Educator Certificate</h3><p class="meta">ANDRAS, EQF Level 5</p><p>Qualified to design curricula, deliver training and support diverse learners in professional and lifelong-learning contexts. Ongoing: BA Chinese, Dalarna University.</p></div></li>
-<li><span class="when">2023, Estonia</span><div class="pub-body"><h3 class="title">MSc Digital Health</h3><p class="meta">Tallinn University of Technology</p><p>Thesis: Electronic Patient Care Report in Pre-Hospital Emergency Care: Stakeholder Perspective.</p></div></li>
-<li><span class="when">2010, United Kingdom</span><div class="pub-body"><h3 class="title">LLB (Hons) Law, 2:1</h3><p class="meta">London Metropolitan University</p><p>A grounding in legal reasoning and human rights, taught entirely in English.</p></div></li>
-</ul>
-<h3 class="title" style="margin-top:56px">Continuing education</h3>
-<ul class="courses">
-<li><span>Global Health</span><span class="meta">Linnaeus University, 2024</span></li>
-<li><span>Food Habits: A Sociological Perspective</span><span class="meta">Umeå University, 2024</span></li>
-<li><span>Popular Science</span><span class="meta">Umeå University, 2024</span></li>
-<li><span>Theory of Science for Human Sciences</span><span class="meta">Dalarna University, 2024</span></li>
-<li><span>Clinical Trials in Medicine</span><span class="meta">University of Gothenburg, 2023</span></li>
-</ul>
-</div>
+<!-- ================= TOOLS ================= -->
+<section id="tools" class="tools">
+  <div class="wrap">
+    <div class="tools-box reveal">
+      <div class="tools-head">
+        <span class="eyebrow">Tools</span>
+        <h2>My go-to <em>tools</em></h2>
+        <p>The tools I rely on most. I keep learning new ones, building them into my workflow and introducing them to my students and mentees.</p>
+      </div>
+      <div class="tool-list">
+        <div class="tool">
+          <h3>Notion</h3>
+          <p>An experienced user. At Carebit Health, an electronic health record company, I managed product backlogs and team workflows in Notion. I built my e-portfolio for the Adult Educator exam in it, run my research and studies there, and designed the <a href="https://app.notion.com/p/My-AI-Mentor-418ad8f0f0f88137933ee406d18734de" target="_blank" rel="noopener">My AI Mentor</a> template for learners.</p>
+        </div>
+        <div class="tool">
+          <h3>Google Docs, Sheets, Forms &amp; Analytics</h3>
+          <p>I mentored medical writers in using Docs and Sheets well, including for collaborative writing, and my Paper Airplanes lessons run as interactive Google Docs. I've used Google Forms in my research and Google Analytics for SEO work.</p>
+        </div>
+        <div class="tool">
+          <h3>Canva, Moodle &amp; Zoom for Education</h3>
+          <p>What I use regularly to prepare and deliver workshops and teaching sessions, alongside Mentimeter and Padlet for interaction. I use them in my own university studies too.</p>
+        </div>
+        <div class="tool">
+          <h3>Zotero</h3>
+          <p>My reference manager for research, and one I taught the medical writers I mentored to use.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="section paper" id="tools" aria-labelledby="tools-title">
-<div class="wrap">
-<div class="section-head">
-<h2 class="headline" id="tools-title">My go-to tools</h2>
-<p class="lede">The tools I rely on most. I keep learning new ones, building them into my workflow and introducing them to my students and mentees.</p>
-</div>
-<div class="tools">
-<article class="tool"><h3 class="title">Notion</h3><p class="measure">An experienced user. At Carebit Health, an electronic health record company, I managed product backlogs and team workflows in Notion. I built my e-portfolio for the Adult Educator exam in it, run my research and studies there, and designed the <a class="link pearl" href="https://app.notion.com/p/My-AI-Mentor-418ad8f0f0f88137933ee406d18734de" target="_blank" rel="noopener">My AI Mentor</a> template for learners.</p></article>
-<article class="tool"><h3 class="title">Google Docs, Sheets, Forms and Analytics</h3><p class="measure">I mentored medical writers in using Docs and Sheets well, including for collaborative writing, and my Paper Airplanes lessons run as interactive Google Docs. I’ve used Google Forms in my research and Google Analytics for SEO work.</p></article>
-<article class="tool"><h3 class="title">Canva, Moodle and Zoom for Education</h3><p class="measure">What I use regularly to prepare and deliver workshops and teaching sessions, alongside Mentimeter and Padlet for interaction. I use them in my own university studies too.</p></article>
-<article class="tool"><h3 class="title">Zotero</h3><p class="measure">My reference manager for research, and one I taught the medical writers I mentored to use.</p></article>
-</div>
-</div>
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <span class="eyebrow reveal" style="justify-content:center">Contact</span>
+    <h2 class="reveal d1">Let's build better <em>adult learning</em>, together.</h2>
+    <p class="lead reveal d2">Open to research collaborations, doctoral research positions, workshops and conversations about AI in education.</p>
+    <div class="cta-row reveal d2">
+      <a class="btn btn-primary" href="mailto:digiedupath@outlook.com">Get in touch
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+      <a class="btn btn-ghost" href="#project">See the AI Mentor project</a>
+    </div>
+    <div class="links reveal d3">
+      <a class="link-card" href="mailto:digiedupath@outlook.com">
+        <span class="ico" style="background:rgba(212,175,55,.22)"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 011 1v12a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1zm9 7.2L4.3 7H4v.8l8 5.4 8-5.4V7h-.3z"/></svg></span>
+        <span><b>Email</b><small>digiedupath@outlook.com</small></span>
+      </a>
+      <a class="link-card" href="https://orcid.org/0009-0008-9306-7058" target="_blank" rel="noopener">
+        <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zM7.37 17.42H5.93V7.38h1.44v10.04zM6.65 6.48a.95.95 0 110-1.9.95.95 0 010 1.9zm11.6 5.96c0 2.98-2.04 4.98-5.06 4.98H9.4V7.38h3.84c2.98 0 5.01 2.05 5.01 5.06zm-1.5 0c0-2.28-1.43-3.75-3.6-3.75h-2.3v7.42h2.36c2.13 0 3.54-1.43 3.54-3.67z"/></svg></span>
+        <span><b>ORCID</b><small>0009-0008-9306-7058</small></span>
+      </a>
+      <a class="link-card" href="https://bsky.app/profile/edupath.bsky.social" target="_blank" rel="noopener">
+        <span class="ico"><svg viewBox="0 0 24 24"><path d="M5.2 3.1C7.9 5.2 10.9 9.4 12 11.7c1.1-2.3 4.1-6.5 6.8-8.6 2-1.5 5.2-2.6 5.2 1 0 .7-.4 6-.7 6.9-.9 3.1-4.1 3.9-7 3.4 5 .9 6.3 3.7 3.5 6.5-5.2 5.3-7.5-1.3-8.1-3-.1-.3-.2-.5-.2-.4 0-.1-.1.1-.2.4-.6 1.7-2.9 8.3-8.1 3-2.8-2.8-1.5-5.6 3.5-6.5-2.9.5-6.1-.3-7-3.4C.4 10.1 0 4.8 0 4.1c0-3.6 3.2-2.5 5.2-1z"/></svg></span>
+        <span><b>Bluesky</b><small>@edupath.bsky.social</small></span>
+      </a>
+      <a class="link-card" href="https://github.com/elena-paspel" target="_blank" rel="noopener">
+        <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 007.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0023.5 12C23.5 5.65 18.35.5 12 .5z"/></svg></span>
+        <span><b>GitHub</b><small>elena-paspel</small></span>
+      </a>
+      <a class="link-card" href="https://epale.ec.europa.eu/en/blog/ai-enabled-teaching-and-learning-adult-education" target="_blank" rel="noopener">
+        <span class="ico"><svg viewBox="0 0 24 24"><path d="M4 4h16v2H4zm0 4h10v2H4zm0 4h16v2H4zm0 4h10v2H4z"/></svg></span>
+        <span><b>EPALE</b><small>Read my blog post</small></span>
+      </a>
+    </div>
+  </div>
 </section>
 
-<section class="section night contact" id="contact" aria-labelledby="contact-title">
-<div class="wrap">
-<div class="contact-row">
-<div class="contact-text">
-<h2 class="headline" id="contact-title">Let’s build better adult learning, together.</h2>
-<p class="lede">Open to research collaborations, doctoral research positions, workshops and conversations about AI in education.</p>
-<a class="btn btn-primary" href="mailto:digiedupath@outlook.com">Get in touch</a>
-</div>
-<dl class="contact-list">
-<dt>Email</dt><dd><a class="link pearl" href="mailto:digiedupath@outlook.com">digiedupath@outlook.com</a></dd>
-<dt>ORCID</dt><dd><a class="link pearl" href="https://orcid.org/0009-0008-9306-7058" target="_blank" rel="noopener">0009-0008-9306-7058</a></dd>
-<dt>Bluesky</dt><dd><a class="link pearl" href="https://bsky.app/profile/edupath.bsky.social" target="_blank" rel="noopener">@edupath.bsky.social</a></dd>
-<dt>GitHub</dt><dd><a class="link pearl" href="https://github.com/elena-paspel" target="_blank" rel="noopener">elena-paspel</a></dd>
-<dt>EPALE</dt><dd><a class="link pearl" href="https://epale.ec.europa.eu/en/blog/ai-enabled-teaching-and-learning-adult-education" target="_blank" rel="noopener">Read my blog post</a></dd>
-</dl>
-</div>
-<footer class="site-footer">
-<span>© 2026 Elena Paspel</span>
-<a class="link pearl" href="#top">Back to top</a>
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Elena Paspel</span>
+    <i>Eruditio et Potentia</i>
+    <a href="#top" style="color:var(--muted)">Back to top ↑</a>
+  </div>
 </footer>
-</div>
-</section>
-
-</main>
 
 <script>
-(function () {
-  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+(() => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('yr').textContent = new Date().getFullYear();
 
-  // Menu on small screens
-  var header = document.querySelector('.site-header');
-  var menuBtn = header.querySelector('.menu-btn');
-  function setMenu(open) {
-    header.classList.toggle('nav-open', open);
-    menuBtn.setAttribute('aria-expanded', String(open));
-    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  }
-  menuBtn.addEventListener('click', function () { setMenu(!header.classList.contains('nav-open')); });
-  header.querySelectorAll('.nav-list a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && header.classList.contains('nav-open')) { setMenu(false); menuBtn.focus(); }
+  /* Nav: background on scroll + active link + mobile menu */
+  const nav = document.getElementById('nav');
+  const menu = document.getElementById('menu');
+  const menuBtn = document.getElementById('menuBtn');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 30);
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  menuBtn.addEventListener('click', () => {
+    const open = menu.classList.toggle('open');
+    menuBtn.classList.toggle('x', open);
+    menuBtn.setAttribute('aria-expanded', open);
   });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    menu.classList.remove('open'); menuBtn.classList.remove('x'); menuBtn.setAttribute('aria-expanded', false);
+  }));
+  const links = [...menu.querySelectorAll('a')];
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+  }), {rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('section[id]').forEach(s => spy.observe(s));
 
-  // Mother-of-pearl hover follows the cursor
-  var frame = 0, last = null;
-  document.addEventListener('pointermove', function (e) {
-    var el = e.target.closest && e.target.closest('.pearl');
-    if (!el) return;
-    last = { el: el, x: e.clientX, y: e.clientY };
-    if (frame) return;
-    frame = requestAnimationFrame(function () {
-      frame = 0;
-      var r = last.el.getBoundingClientRect();
-      last.el.style.setProperty('--mx', ((last.x - r.left) / r.width * 100).toFixed(1) + '%');
-      last.el.style.setProperty('--my', ((last.y - r.top) / r.height * 100).toFixed(1) + '%');
-    });
-  }, { passive: true });
+  /* Scroll reveal */
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-  // Drawings wait until they scroll into view, then play once
-  var waiting = document.querySelectorAll('.await');
-  if (!reduce && 'IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.remove('await'); io.unobserve(en.target); }
-      });
-    }, { threshold: 0.35 });
-    waiting.forEach(function (el) { io.observe(el); });
-  } else {
-    waiting.forEach(function (el) { el.classList.remove('await'); });
+  /* Count-up stats */
+  const countIO = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target, target = +el.dataset.count, dur = 1600, t0 = performance.now();
+    const step = t => { const p = Math.min((t - t0) / dur, 1); el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); };
+    reduce ? el.textContent = target : requestAnimationFrame(step);
+    countIO.unobserve(el);
+  }), {threshold:.6});
+  document.querySelectorAll('[data-count]').forEach(el => countIO.observe(el));
+
+  /* Rotating research words (typewriter) */
+  const words = ['evidence-informed adult education','peer mentorship','digital & AI literacy','digital health communication','Socratic AI mentoring'];
+  const w = document.getElementById('rotWord');
+  if (!reduce) {
+    let i = 0, txt = words[0], del = true;
+    const tick = () => {
+      if (del) { txt = txt.slice(0, -1); if (!txt) { del = false; i = (i + 1) % words.length; } }
+      else { txt = words[i].slice(0, txt.length + 1); if (txt === words[i]) { del = true; w.textContent = txt; return setTimeout(tick, 2400); } }
+      w.textContent = txt || ' ';
+      setTimeout(tick, del ? 28 : 60);
+    };
+    setTimeout(tick, 2600);
   }
 
-  // Replay a drawing by swapping between two identical animations
-  function replay(t) {
-    var names = t.getAttribute('data-anim').split(' ');
-    var on = t.classList.contains(names[0]) ? 0 : 1;
-    t.classList.remove(names[on]);
-    t.classList.add(names[1 - on]);
-  }
-  document.querySelectorAll('[data-replay]').forEach(function (b) {
-    b.addEventListener('click', function () { replay(b.querySelector('[data-anim]')); });
-  });
-  var mentorArt = document.querySelector('[data-replay-target]');
-  var mentorBtn = document.querySelector('[data-replay-for="mentor"]');
-  if (mentorArt && mentorBtn) {
-    mentorBtn.addEventListener('click', function () { replay(mentorArt); });
-    mentorArt.addEventListener('click', function () { replay(mentorArt); });
-  }
+  /* Card spotlight follows cursor */
+  document.querySelectorAll('.card').forEach(c => c.addEventListener('pointermove', e => {
+    const r = c.getBoundingClientRect();
+    c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+    c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  }));
 
-  // Highlight the current section in the menu
-  if ('IntersectionObserver' in window) {
-    var links = Array.prototype.slice.call(document.querySelectorAll('.nav-list a[href^="#"]'));
-    var byId = {};
-    links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        links.forEach(function (l) { l.removeAttribute('aria-current'); });
-        if (byId[en.target.id]) byId[en.target.id].setAttribute('aria-current', 'true');
-      });
-    }, { rootMargin: '-45% 0px -50% 0px' });
-    Object.keys(byId).forEach(function (id) { var s = document.getElementById(id); if (s) spy.observe(s); });
-  }
+  /* Timeline progress line */
+  const tl = document.getElementById('timeline'), fill = document.getElementById('tlFill');
+  const tlUpdate = () => {
+    const r = tl.getBoundingClientRect(), vh = window.innerHeight;
+    const p = Math.min(Math.max((vh * .6 - r.top) / r.height, 0), 1);
+    fill.style.height = (p * (r.height - 12)) + 'px';
+  };
+  window.addEventListener('scroll', tlUpdate, {passive:true}); tlUpdate();
+
+  /* Video play/pause */
+  const v = document.getElementById('fbVideo'), vb = document.getElementById('vidBtn'), vi = document.getElementById('vidIcon');
+  const setIcon = () => { const paused = v.paused;
+    vi.innerHTML = paused ? '<path d="M8 5v14l11-7z"/>' : '<path d="M7 5h3v14H7zM14 5h3v14h-3z"/>';
+    vb.setAttribute('aria-label', paused ? 'Play video' : 'Pause video'); };
+  vb.addEventListener('click', () => { v.paused ? v.play().catch(()=>{}) : v.pause(); });
+  v.addEventListener('play', setIcon); v.addEventListener('pause', setIcon);
+  if (reduce) { v.removeAttribute('autoplay'); v.pause(); }
+  new IntersectionObserver(es => es.forEach(e => { if (!reduce) e.isIntersecting ? v.play().catch(()=>{}) : v.pause(); }), {threshold:.25}).observe(v);
+  setIcon();
+
+  /* Hero "citation network" canvas */
+  const cv = document.getElementById('network'), ctx = cv.getContext('2d');
+  let W, H, nodes = [], raf, running = true;
+  const DPR = Math.min(window.devicePixelRatio || 1, 2);
+  const colors = ['111,155,255','212,175,55','245,245,220','233,116,81'];
+  const resize = () => {
+    W = cv.clientWidth; H = cv.clientHeight; cv.width = W * DPR; cv.height = H * DPR; ctx.setTransform(DPR,0,0,DPR,0,0);
+    const n = Math.round(Math.min(70, W * H / 18000));
+    nodes = Array.from({length:n}, () => ({x:Math.random()*W, y:Math.random()*H, vx:(Math.random()-.5)*.25, vy:(Math.random()-.5)*.25, r:Math.random()*1.6+.6, c:colors[Math.random()<.65?0:Math.random()<.6?1:Math.random()<.5?2:3]}));
+  };
+  const mouse = {x:-999, y:-999};
+  cv.parentElement.addEventListener('pointermove', e => { const r = cv.getBoundingClientRect(); mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top; });
+  cv.parentElement.addEventListener('pointerleave', () => { mouse.x = mouse.y = -999; });
+  const draw = () => {
+    ctx.clearRect(0,0,W,H);
+    for (const p of nodes) {
+      if (!reduce) { p.x += p.vx; p.y += p.vy; if (p.x<0||p.x>W) p.vx*=-1; if (p.y<0||p.y>H) p.vy*=-1; }
+      const dm = Math.hypot(p.x-mouse.x, p.y-mouse.y);
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.r + (dm<120?1.2:0),0,Math.PI*2); ctx.fillStyle=`rgba(${p.c},${dm<120?.95:.7})`; ctx.fill();
+    }
+    for (let i=0;i<nodes.length;i++) for (let j=i+1;j<nodes.length;j++) {
+      const a=nodes[i], b=nodes[j], d=Math.hypot(a.x-b.x,a.y-b.y);
+      if (d<130) { ctx.strokeStyle=`rgba(111,155,255,${(1-d/130)*.22})`; ctx.lineWidth=.7; ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke(); }
+    }
+    for (const p of nodes) { const d=Math.hypot(p.x-mouse.x,p.y-mouse.y);
+      if (d<160) { ctx.strokeStyle=`rgba(212,175,55,${(1-d/160)*.45})`; ctx.beginPath(); ctx.moveTo(p.x,p.y); ctx.lineTo(mouse.x,mouse.y); ctx.stroke(); } }
+    if (running && !reduce) raf = requestAnimationFrame(draw);
+  };
+  resize(); draw();
+  window.addEventListener('resize', () => { resize(); if (reduce) draw(); });
+  new IntersectionObserver(es => es.forEach(e => { running = e.isIntersecting; cancelAnimationFrame(raf); if (running && !reduce) draw(); })).observe(cv);
 })();
 </script>
 </body>
